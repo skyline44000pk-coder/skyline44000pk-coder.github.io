@@ -1,17 +1,16 @@
 {
   "id": "/",
-  "name": "skyline",
-  "short_name": "skyline",
-  "description": "Find, buy, sell and rent property across Pakistan.",
-  "start_url": "/marketplace.html",
+  "name": "SKYLINE CONSTRUCTION & TRADING",
+  "short_name": "SKYLINE",
+  "description": "Construction information, civil works, daily material rates and property resources for Islamabad and Rawalpindi, Pakistan.",
+  "start_url": "/",
   "scope": "/",
   "display": "standalone",
   "orientation": "portrait-primary",
   "background_color": "#071a2d",
   "theme_color": "#071a2d",
   "categories": [
-    "business",
-    "lifestyle"
+    "business"
   ],
   "icons": [
     {
