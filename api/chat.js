@@ -19,7 +19,7 @@ export default async function handler(req, res) {
   const message = typeof req.body?.message === "string" ? req.body.message.trim() : "";
   const history = rawMessages
     .filter(x => x && ["user", "model"].includes(x.role) && typeof x.text === "string" && x.text.trim())
-    .slice(-12)
+    .slice(-8)
     .map(x => ({ role: x.role, parts: [{ text: x.text.trim().slice(0, 4000) }] }));
   if (!history.length && message) history.push({ role: "user", parts: [{ text: message }] });
   if (!history.length || history[history.length - 1].role !== "user") {
@@ -68,7 +68,7 @@ ANSWER QUALITY
 - If the visitor asks what you can do, briefly explain your broad capabilities and invite their question.
 - Do not claim you can answer literally every possible question; aim to help with as many as possible while being honest about limits.`;
 
-  const models = ["gemini-3.8-flash", "gemini-3.5-flash-lite"];
+  const models = ["gemini-3.5-flash-lite", "gemini-3.8-flash"];
   let lastStatus = 502;
   let lastDetail = "No response from the AI provider.";
   for (const model of models) {
@@ -79,7 +79,7 @@ ANSWER QUALITY
         body: JSON.stringify({
           systemInstruction: { parts: [{ text: system }] },
           contents: history,
-          generationConfig: { temperature: 0.45, maxOutputTokens: 1800 }
+          generationConfig: { temperature: 0.45, maxOutputTokens: 1200 }
         })
       });
       const data = await upstream.json().catch(() => ({}));
