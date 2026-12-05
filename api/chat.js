@@ -1,14 +1,11 @@
 export default async function handler(req, res) {
   res.setHeader("Cache-Control", "no-store");
   res.setHeader("Content-Type", "application/json; charset=utf-8");
-  const origin = req.headers.origin || "";
-  const allowedOrigins = ["https://skyline44000pk-coder.github.io", "https://skyline44000pk-codergithubio-sthd.vercel.app"];
-  if (allowedOrigins.includes(origin)) {
-    res.setHeader("Access-Control-Allow-Origin", origin);
-    res.setHeader("Vary", "Origin");
-    res.setHeader("Access-Control-Allow-Methods", "POST, OPTIONS");
-    res.setHeader("Access-Control-Allow-Headers", "Content-Type");
-  }
+  // Public chat endpoint: allow browser requests from the GitHub Pages site and its previews.
+  // No cookies or credentialed requests are used by this API.
+  res.setHeader("Access-Control-Allow-Origin", "*");
+  res.setHeader("Access-Control-Allow-Methods", "POST, OPTIONS");
+  res.setHeader("Access-Control-Allow-Headers", "Content-Type");
   if (req.method === "OPTIONS") return res.status(204).end();
   if (req.method !== "POST") return res.status(405).json({ error: "Method not allowed. Send a POST request." });
 
@@ -98,7 +95,8 @@ ANSWER QUALITY
       lastStatus = upstream.status;
       lastDetail = detail;
       const modelUnavailable = upstream.status === 404 || (upstream.status === 400 && /model|not found|not supported/i.test(detail));
-      if (!modelUnavailable) break;
+      const temporaryOrUnavailable = upstream.status === 429 || upstream.status === 503 || upstream.status === 502;
+      if (!modelUnavailable && !temporaryOrUnavailable) break;
     } catch (error) {
       console.error("Gemini connection failure:", model, error?.message || error);
       lastStatus = 502;
@@ -107,7 +105,8 @@ ANSWER QUALITY
     }
   }
 
-  if (lastStatus === 429) return res.status(503).json({ error: "AI usage limit reached. Please wait a little and try again." });
+  if (lastStatus === 429) return res.status(503).json({ error: "AI usage limit reached on available models. Please wait a little and try again." });
+  if (lastStatus === 503 || lastStatus === 502) return res.status(503).json({ error: "Google AI is temporarily unavailable on the selected models. Please try again shortly. Details: " + lastDetail });
   if (lastStatus === 401 || lastStatus === 403) return res.status(502).json({ error: "Google rejected the API key or its permissions. Please check GEMINI_API_KEY in Vercel without sharing the key publicly." });
   return res.status(502).json({ error: "AI provider error (HTTP " + lastStatus + "): " + lastDetail });
 }
