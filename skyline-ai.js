@@ -1,1 +1,79 @@
-(function(){if(document.getElementById("skyline-ai-launcher"))return;var s=document.createElement("style");s.textContent="#skyline-ai-launcher{position:fixed;right:18px;bottom:86px;z-index:99998;background:#071a2d;color:#fff;border:1px solid #e6c986;border-radius:30px;padding:13px 18px;font-weight:700;cursor:pointer}#skyline-ai-panel{display:none;position:fixed;right:16px;bottom:140px;z-index:99999;width:min(360px,calc(100vw - 32px));height:460px;background:white;border:1px solid #c9a45c;border-radius:14px;box-shadow:0 15px 50px #071a2d55;overflow:hidden;font:14px Arial}#skyline-ai-panel.open{display:flex;flex-direction:column}#skyline-ai-head{background:#071a2d;color:white;padding:14px;display:flex;justify-content:space-between}#skyline-ai-head b{color:#e6c986}#skyline-ai-log{padding:12px;overflow:auto;flex:1;background:#f7f8fa}#skyline-ai-log p{white-space:pre-wrap;background:white;border:1px solid #e5e9ee;border-radius:9px;padding:10px;line-height:1.5}#skyline-ai-log .me{background:#eaf0f5}#skyline-ai-form{display:flex;padding:10px;gap:8px}#skyline-ai-input{min-width:0;flex:1;padding:10px;border:1px solid #cbd5e1;border-radius:8px}#skyline-ai-form button{background:#c9a45c;border:0;border-radius:8px;padding:0 14px;font-weight:bold}";s.textContent += "#skyline-ai-panel{box-sizing:border-box!important;padding:0!important;margin:0!important;gap:0!important;align-items:stretch!important;justify-content:flex-start!important}#skyline-ai-panel.open{display:flex!important;flex-direction:column!important}#skyline-ai-head{flex:0 0 auto!important;min-height:64px!important;box-sizing:border-box!important;align-items:center!important}#skyline-ai-log{display:block!important;flex:1 1 auto!important;min-height:0!important;box-sizing:border-box!important}#skyline-ai-form{flex:0 0 auto!important;box-sizing:border-box!important;margin:0!important}#skyline-ai-panel>*{position:relative!important;top:auto!important;transform:none!important}";document.head.appendChild(s);var b=document.createElement("button");b.id="skyline-ai-launcher";b.textContent="✦ Ask SKYLINE AI";document.body.appendChild(b);var p=document.createElement("section");p.id="skyline-ai-panel";p.innerHTML="<div id=\"skyline-ai-head\"><span><b>SKYLINE AI</b><br>Urdu · English</span><button id=\"skyline-ai-close\">×</button></div><div id=\"skyline-ai-log\"><p>Assalam-o-Alaikum! How can I help you?</p></div><form id=\"skyline-ai-form\"><input id=\"skyline-ai-input\" maxlength=\"2000\" placeholder=\"Type your message…\" required><button>Send</button></form>";document.body.appendChild(p);var log=p.querySelector("#skyline-ai-log"),input=p.querySelector("input");b.onclick=function(){p.classList.add("open")};p.querySelector("#skyline-ai-close").onclick=function(){p.classList.remove("open")};p.querySelector("form").onsubmit=async function(e){e.preventDefault();var m=input.value.trim();if(!m)return;input.value="";var u=document.createElement("p");u.className="me";u.textContent=m;log.appendChild(u);var a=document.createElement("p");a.textContent="One moment…";log.appendChild(a);try{var r=await fetch("https://skyline44000pk-codergithubio-sthd.vercel.app/api/chat",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({message:m})});var d=await r.json();a.textContent=d.reply||d.error||"Please contact SKYLINE on WhatsApp."}catch{a.textContent="Connection error. WhatsApp: +92313-9826270"}log.scrollTop=log.scrollHeight};})();
+(function () {
+  if (document.getElementById("skyline-ai-launcher")) return;
+  var style = document.createElement("style");
+  style.textContent = `
+    #skyline-ai-launcher{position:fixed;right:18px;bottom:86px;z-index:99998;background:#071a2d;color:#fff;border:1px solid #e6c986;border-radius:30px;padding:13px 18px;font-weight:700;cursor:pointer}
+    #skyline-ai-panel{display:none;position:fixed;right:16px;bottom:140px;z-index:99999;width:min(380px,calc(100vw - 32px));height:min(520px,calc(100vh - 170px));background:white;border:1px solid #c9a45c;border-radius:14px;box-shadow:0 15px 50px #071a2d55;overflow:hidden;font:14px Arial;box-sizing:border-box}
+    #skyline-ai-panel.open{display:flex;flex-direction:column}
+    #skyline-ai-head{background:#071a2d;color:white;padding:14px;display:flex;justify-content:space-between;align-items:center;flex:0 0 auto}
+    #skyline-ai-head b{color:#e6c986}
+    #skyline-ai-log{padding:12px;overflow:auto;flex:1 1 auto;min-height:0;background:#f7f8fa}
+    #skyline-ai-log p{white-space:pre-wrap;overflow-wrap:anywhere;background:white;border:1px solid #e5e9ee;border-radius:9px;padding:10px;line-height:1.5;margin:0 0 9px}
+    #skyline-ai-log .me{background:#eaf0f5}
+    #skyline-ai-form{display:flex;padding:10px;gap:8px;flex:0 0 auto;border-top:1px solid #e5e9ee}
+    #skyline-ai-input{min-width:0;flex:1;padding:10px;border:1px solid #cbd5e1;border-radius:8px}
+    #skyline-ai-form button{background:#c9a45c;border:0;border-radius:8px;padding:0 14px;font-weight:bold}
+    #skyline-ai-form button:disabled{opacity:.6}
+  `;
+  document.head.appendChild(style);
+
+  var launcher = document.createElement("button");
+  launcher.id = "skyline-ai-launcher";
+  launcher.type = "button";
+  launcher.textContent = "✦ Ask SKYLINE AI";
+  document.body.appendChild(launcher);
+
+  var panel = document.createElement("section");
+  panel.id = "skyline-ai-panel";
+  panel.innerHTML = '<div id="skyline-ai-head"><span><b>SKYLINE AI</b><br>General Assistant · Urdu · English</span><button type="button" id="skyline-ai-close" aria-label="Close">×</button></div><div id="skyline-ai-log" aria-live="polite"><p>Assalam-o-Alaikum! I can help with general questions, education, writing, calculations, technology, construction, property and more. Aap kya poochna chahte hain?</p></div><form id="skyline-ai-form"><input id="skyline-ai-input" maxlength="2000" placeholder="Ask anything…" autocomplete="off" required><button type="submit">Send</button></form>';
+  document.body.appendChild(panel);
+
+  var log = panel.querySelector("#skyline-ai-log");
+  var input = panel.querySelector("#skyline-ai-input");
+  var form = panel.querySelector("#skyline-ai-form");
+  var send = form.querySelector("button");
+  var history = [];
+
+  launcher.onclick = function () { panel.classList.add("open"); input.focus(); };
+  panel.querySelector("#skyline-ai-close").onclick = function () { panel.classList.remove("open"); };
+
+  function addMessage(text, className) {
+    var item = document.createElement("p");
+    if (className) item.className = className;
+    item.textContent = text;
+    log.appendChild(item);
+    log.scrollTop = log.scrollHeight;
+    return item;
+  }
+
+  form.onsubmit = async function (event) {
+    event.preventDefault();
+    var message = input.value.trim();
+    if (!message || send.disabled) return;
+    input.value = "";
+    addMessage(message, "me");
+    var answer = addMessage("Thinking…");
+    send.disabled = true;
+    input.disabled = true;
+    try {
+      var nextHistory = history.concat([{ role: "user", text: message }]).slice(-12);
+      var response = await fetch("https://skyline44000pk-codergithubio-sthd.vercel.app/api/chat", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ messages: nextHistory })
+      });
+      var data = await response.json().catch(function () { return {}; });
+      if (!response.ok) throw new Error(data.error || ("Server returned HTTP " + response.status));
+      if (!data.reply) throw new Error(data.error || "AI did not return a reply.");
+      answer.textContent = data.reply;
+      history = nextHistory.concat([{ role: "model", text: data.reply }]).slice(-12);
+    } catch (error) {
+      answer.textContent = "Sorry, reply nahi aa saka. " + (error && error.message ? error.message : "Please try again.") + "\nWhatsApp support: +92313-9826270";
+    } finally {
+      send.disabled = false;
+      input.disabled = false;
+      input.focus();
+      log.scrollTop = log.scrollHeight;
+    }
+  };
+})();
