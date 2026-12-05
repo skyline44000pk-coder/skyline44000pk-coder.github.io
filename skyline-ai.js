@@ -20,6 +20,8 @@
   var launcher = document.createElement("button");
   launcher.id = "skyline-ai-launcher";
   launcher.type = "button";
+  launcher.setAttribute("aria-controls", "skyline-ai-panel");
+  launcher.setAttribute("aria-expanded", "false");
   launcher.textContent = "✦ Ask SKYLINE AI";
   document.body.appendChild(launcher);
 
@@ -34,8 +36,8 @@
   var send = form.querySelector("button");
   var history = [];
 
-  launcher.onclick = function () { panel.classList.add("open"); input.focus(); };
-  panel.querySelector("#skyline-ai-close").onclick = function () { panel.classList.remove("open"); };
+  launcher.onclick = function () { panel.classList.add("open"); launcher.setAttribute("aria-expanded", "true"); input.focus(); };
+  panel.querySelector("#skyline-ai-close").onclick = function () { panel.classList.remove("open"); launcher.setAttribute("aria-expanded", "false"); launcher.focus(); };
 
   function addMessage(text, className) {
     var item = document.createElement("p");
@@ -56,21 +58,29 @@
     send.disabled = true;
     input.disabled = true;
     try {
-      var nextHistory = history.concat([{ role: "user", text: message }]).slice(-12);
+      var nextHistory = history.concat([{ role: "user", text: message }]).slice(-8);
+      var controller = new AbortController();
+      var timeoutId = window.setTimeout(function () { controller.abort(); }, 35000);
+      send.textContent = "Sending…";
       var response = await fetch("https://skyline44000pk-codergithubio-sthd.vercel.app/api/chat", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ messages: nextHistory })
+        body: JSON.stringify({ messages: nextHistory }),
+        signal: controller.signal
       });
+      window.clearTimeout(timeoutId);
       var data = await response.json().catch(function () { return {}; });
       if (!response.ok) throw new Error(data.error || ("Server returned HTTP " + response.status));
       if (!data.reply) throw new Error(data.error || "AI did not return a reply.");
       answer.textContent = data.reply;
-      history = nextHistory.concat([{ role: "model", text: data.reply }]).slice(-12);
+      history = nextHistory.concat([{ role: "model", text: data.reply }]).slice(-8);
     } catch (error) {
-      answer.textContent = "Sorry, reply nahi aa saka. " + (error && error.message ? error.message : "Please try again.") + "\nWhatsApp support: +92313-9826270";
+      answer.textContent = error && error.name === "AbortError"
+        ? "Reply mein zyada waqt lag raha hai. Please dobara try karein. WhatsApp support: +92313-9826270"
+        : "Sorry, reply nahi aa saka. " + (error && error.message ? error.message : "Please try again.") + "\nWhatsApp support: +92313-9826270";
     } finally {
       send.disabled = false;
+      send.textContent = "Send";
       input.disabled = false;
       input.focus();
       log.scrollTop = log.scrollHeight;
