@@ -399,6 +399,21 @@ section{padding:78px 0}.section-head h2{letter-spacing:-1.4px}.about-grid{gap:55
 @media(max-width:540px){.feature-hub{padding:38px 0 46px}.feature-hub .section-head{text-align:left;margin-bottom:18px}.feature-hub-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.feature-hub-grid .hub-photo{height:96px}.feature-hub-grid .hub-card{gap:7px;padding-bottom:13px}.feature-hub-grid .hub-no,.feature-hub-grid .hub-icon,.feature-hub-grid .hub-card h3,.feature-hub-grid .hub-card p,.feature-hub-grid .hub-card>b{margin-left:10px;margin-right:10px}.feature-hub-grid .hub-card h3{font-size:13px}.feature-hub-grid .hub-card p{font-size:10px}.feature-hub-grid .hub-card>b{font-size:9px}}
 
 </style>
+<style id="skyline-portrait-video-fix">
+/* Portrait project videos: keep the Descript player at the same 9:16 shape as the source footage. */
+.skyline-construction-film .scf-media,
+.skyline-construction-film .scf-media iframe{
+  aspect-ratio:9/16!important;
+}
+.skyline-construction-film .scf-media iframe{
+  display:block!important;width:100%!important;height:100%!important;min-height:0!important;
+}
+@media(max-width:760px){
+  .skyline-construction-film .scf-media{
+    width:100%!important;max-width:none!important;margin:0!important;
+  }
+}
+</style>
 </head>
 <body>
 <div class="topbar"><div class="wrap"><span>ISLAMABAD & RAWALPINDI · PAKISTAN</span><span>Call / WhatsApp: <a href="tel:+923139826270">+92 313 9826270</a></span></div></div>
