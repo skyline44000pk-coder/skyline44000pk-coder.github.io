@@ -166,3 +166,17 @@ body .skyline-silent-guide .ssg-number,body .skyline-silent-guide .ssg-controls 
 body .skyline-feature-dock{background:rgba(9,13,17,.97)!important;border-color:#65717c!important}
 body .skyline-feature-dock a{color:#dce2e7!important}
 body .skyline-feature-dock a.sfd-primary{background:#f47721!important;color:#11161b!important}
+
+
+/* Premium SKYLINE palette: midnight navy, champagne gold, warm ivory */
+:root{--navy:#111a29!important;--navy2:#1c293b!important;--gold:#c6a56a!important;--gold2:#e4c991!important;--ink:#f1eee7!important;--muted:#b9b6ae!important;--paper:#f3f0e8!important;--white:#fffdf8!important;--line:#4a5360!important;color-scheme:dark}
+html,body{background:#101725!important;color:#f1eee7!important}body,main{color:#f1eee7!important}
+header,.site-header,.navbar,.nav,.topbar{background:rgba(12,19,31,.97)!important;color:#f3f0e8!important;border-color:rgba(198,165,106,.32)!important}
+header a,.navbar a,.nav a,.topbar a{color:#eee8dc!important}a{color:#d8b879!important}a:hover{color:#f0d7a5!important}
+h1,h2,h3,h4,h5,h6,.section-title,.page-title{color:#f1eee7!important}p,li,label,small,.muted,.description{color:#c4c1b9}
+section,main,.section,.content-section,.page-section{background-color:#111a29!important;color:#f1eee7!important}
+section:nth-of-type(even),.services,.details,.process,.faq,.contact,.home-hub,.materials-section,.resources-section,.guide-section{background-color:#172235!important}
+.card,.service,.hub-card,.material,.panel,.tool-card,.property-card,.listing-card,.resource-card,.faq-list details,.contact-box,.form-card,.calculator-card,.result-card,.content-card,.article-card{background:linear-gradient(145deg,#202d40,#151f30)!important;color:#f1eee7!important;border-color:rgba(198,165,106,.35)!important;box-shadow:0 16px 42px rgba(0,0,0,.28)!important}
+button,.btn,.button,input[type=submit]{background:linear-gradient(135deg,#d9bd83,#ad8950)!important;color:#171d27!important;border-color:#e7d3a8!important}
+input,select,textarea{background:#101a29!important;color:#f3f0e8!important;border-color:#687080!important}
+input::placeholder,textarea::placeholder{color:#a9a79f!important}footer{background:#0c1320!important;color:#e9e4d9!important;border-top:1px solid rgba(198,165,106,.3)!important}
