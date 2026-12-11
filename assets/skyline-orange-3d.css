@@ -20,3 +20,23 @@ table{border-color:#394650!important;color:#F2F4F6}th{background:#26333E!importa
 footer,.footer{background:#080D12!important;color:#B8C1C8!important;border-top:2px solid #FF6A00!important}footer a,.footer a{color:#FFB36F}
 @media(max-width:700px){header,nav,.navbar,.site-header{backdrop-filter:blur(10px)}.hero{background-position:center!important}.card,.service-card,.tool-card,.property-card,.listing-card,.material-card,.feature-card,.resource-card,.content-card{box-shadow:0 8px 20px rgba(0,0,0,.23)}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
+/* OFFICIAL SKYLINE LOGO PALETTE — global site-wide brand system */
+:root{--skyline-orange:#C9A45C!important;--skyline-orange-bright:#E6C986!important;--skyline-orange-deep:#96702F!important;--skyline-dark-orange:#7C5B25!important;--brand:#C9A45C!important;--accent:#E6C986!important;--navy:#071A2D!important;--navy2:#102D43!important;--gold:#C9A45C!important;--gold2:#E6C986!important;--ink:#172838!important;--muted:#66727C!important;--paper:#F4F2ED!important;--white:#FFFFFF!important;--line:#D9D4C9!important;--skyline-silver:#C8CDD2!important}
+html{background:#F4F2ED!important}body{background:#F4F2ED!important;color:#172838!important}
+::selection{background:#C9A45C!important;color:#071A2D!important}
+header,nav,.navbar,.site-header,.top,.topbar{background:rgba(7,26,45,.98)!important;color:#fff!important;border-bottom:1px solid rgba(201,164,92,.45)!important}
+header a,nav a,.navbar a,.site-header a,.top a,.topbar a{color:#F4F2ED!important}header a:hover,nav a:hover,.navbar a:hover,.site-header a:hover{color:#E6C986!important}
+.hero{background:radial-gradient(ellipse at 82% 28%,rgba(201,164,92,.16),transparent 36%),linear-gradient(125deg,#041321 0%,#071A2D 65%,#102D43 100%)!important;color:#fff!important;border-bottom:1px solid rgba(201,164,92,.32)!important}
+.hero h1,.hero h2,.hero h3,.hero p,.hero li{color:#F5F6F7!important}h1,h2,h3,h4,h5{color:#071A2D!important}p,li,label,small{color:inherit}
+a:hover{color:#96702F!important}
+button,.btn,a.button,input[type=submit],input[type=button]{background:linear-gradient(135deg,#E6C986 0%,#C9A45C 62%,#B89455 100%)!important;color:#071A2D!important;border:1px solid rgba(255,255,255,.35)!important;border-radius:5px;box-shadow:0 8px 22px rgba(201,164,92,.18)!important}
+button:hover,.btn:hover,a.button:hover,input[type=submit]:hover,input[type=button]:hover{box-shadow:0 15px 30px rgba(201,164,92,.28)!important;filter:brightness(1.04)}
+.card,.service-card,.tool-card,.property-card,.listing-card,.material-card,.feature-card,.resource-card,.content-card,.panel,.box,.stat-card,.step,.feature,.listing,.notice,.quick,.result,.filters,.featurebar,.agency-brand,.toc,.note,.callout,.section-title,.empty,.copy,.source,.field,.tablewrap,.stats,.stat,.purpose-tab,.tab,.chip,.band{background:#fff!important;color:#172838!important;border:1px solid #D9D4C9!important;box-shadow:0 10px 28px rgba(7,26,45,.08)!important}
+.card:hover,.service-card:hover,.tool-card:hover,.property-card:hover,.listing-card:hover,.material-card:hover,.feature-card:hover,.resource-card:hover,.content-card:hover,.step:hover{border-color:#C9A45C!important;box-shadow:0 22px 42px rgba(7,26,45,.13),0 4px 0 rgba(201,164,92,.18)!important}
+.section,.intro,.band,.content,.page-content,.faq,.contact,.section-wrap{color:#172838!important}.section:nth-of-type(even){background:#F4F2ED!important}
+.eyebrow,.section-label,.tag,.kicker,.accent,.highlight,.n,.num{color:#96702F!important}hr,.divider{border-color:rgba(201,164,92,.38)!important}
+input,select,textarea{background:#fff!important;color:#172838!important;border:1px solid #C8CDD2!important;accent-color:#C9A45C!important}input::placeholder,textarea::placeholder{color:#66727C!important}input:focus,select:focus,textarea:focus{outline:3px solid rgba(201,164,92,.2)!important;border-color:#C9A45C!important}select option{background:#fff;color:#172838}
+table{border-color:#D9D4C9!important;color:#172838!important}th{background:#102D43!important;color:#E6C986!important}td{border-color:#D9D4C9!important}
+footer,.footer{background:#041321!important;color:#C8CDD2!important;border-top:2px solid #C9A45C!important}footer a,.footer a{color:#E6C986!important}
+@media(max-width:700px){header,nav,.navbar,.site-header{backdrop-filter:blur(10px)}.hero{background-position:center!important}}
