@@ -234,3 +234,11 @@ body :where(footer a,.footer a){color:#E7CFA2!important}
  body :where(.links.open){background:#fff!important}
  body :where(.links.open a){color:#26332E!important}
 }
+
+/* Compact text-only SKYLINE fallback for headers that still contain a legacy image logo */
+body .brand:has(>img)::after,body .brand:has(img):not(:has(.brand-wordmark))::after{
+ content:"SKYLINE";display:inline-block;font-family:"Manrope",Arial,sans-serif;font-size:24px;font-weight:900;letter-spacing:-1.2px;line-height:1;color:#087A55
+}
+body .brand:has(img) img{display:none!important}
+body .brand:has(img) small{display:none!important}
+@media(max-width:700px){body .brand:has(img)::after{font-size:21px}}
