@@ -1,261 +1,83 @@
-/* SKYLINE charcoal / black / metallic steel / orange identity — Dec 2026 */
-:root{
- --navy:#101419!important;--navy2:#1b2229!important;--gold:#f47721!important;--gold2:#ff9a52!important;
- --ink:#e7ebef!important;--muted:#aeb8c2!important;--paper:#141a20!important;--white:#202830!important;
- --line:#39434d!important;--shadow:0 24px 70px rgba(0,0,0,.38)!important;
- color-scheme:dark;
-}
-html{background:#0d1116!important;scroll-behavior:smooth}
-body{background:#0d1116!important;color:#e7ebef!important}
-body,main{color:#e7ebef!important}
-header,.site-header,.navbar,.nav, .topbar{background:rgba(10,14,18,.97)!important;color:#edf1f4!important;border-color:#343d46!important}
-header a,.navbar a,.nav a,.topbar a{color:#dbe1e6!important}
-a{color:#ff9148}
-a:hover{color:#ffad70!important}
-h1,h2,h3,h4,h5,h6,.section-title,.page-title{color:#edf1f4!important}
-p,li,label,small,.muted,.description{color:#b8c1ca}
-section,main,.section,.content-section,.page-section{background-color:#11171d!important;color:#e7ebef!important}
-section:nth-of-type(even),.services,.details,.process,.faq,.contact,.home-hub,.materials-section,.resources-section,.guide-section{background-color:#151c23!important}
-.card,.service,.hub-card,.material,.panel,.tool-card,.property-card,.listing-card,.resource-card,.faq-list details,.contact-box,.form-card,.calculator-card,.result-card,.content-card,.article-card{
- background:#1b232b!important;color:#e7ebef!important;border-color:#3a444e!important;box-shadow:0 12px 32px rgba(0,0,0,.22)!important
-}
-.card p,.service p,.hub-card span,.material span,.panel p,.tool-card p,.property-card p,.listing-card p,.resource-card p,.faq-list details p{color:#b8c1ca!important}
-.service h3,.hub-card b,.material b,.card h3,.card h4,.tool-card h3{color:#f0f3f6!important}
-.hero,.banner,.page-hero,.why,.cta-section,.skyline-start{background-color:#0b1015!important;color:#f4f6f8!important}
-.hero{background-image:linear-gradient(105deg,rgba(5,8,11,.96),rgba(14,20,26,.83) 60%,rgba(24,31,38,.58)),var(--hero-image,none)!important}
-.hero p,.hero .hero-note,.why p{color:#c3ccd4!important}
-.eyebrow,.kicker,.section-kicker,.num,.detail small,.start-kicker{color:#ff9148!important}
-.btn,.nav-cta,.button,button,.scf-play,.quick-actions a:not(.toplink){background:#f47721!important;color:#11161b!important;border-color:#f47721!important}
-.btn:hover,.nav-cta:hover,.button:hover,button:hover{background:#ff9148!important;color:#0c1116!important}
-.btn.outline,.btn.secondary,.button.secondary{background:transparent!important;color:#f1f4f6!important;border:1px solid #75818c!important}
-input,select,textarea,.enquiry-form input,.enquiry-form select,.enquiry-form textarea{
- background:#11171d!important;color:#edf1f4!important;border:1px solid #4a5661!important
-}
-input::placeholder,textarea::placeholder{color:#8d99a4!important}
-table,thead,tbody,tr,td,th{border-color:#3a444e!important}
-th{background:#222b34!important;color:#f2f4f6!important}
-td{background:#171e25!important;color:#d6dde3!important}
-hr,.divider{border-color:#39434d!important}
-footer,.footer{background:#080c10!important;color:#aeb8c2!important}
-footer a,.footer a{color:#ff9a52!important}
-.stats{background:#1b232b!important;border:1px solid #39434d!important}
-.stat{border-color:#39434d!important}.stat strong{color:#ff9148!important}.stat small{color:#aeb8c2!important}
-.visual{background:linear-gradient(145deg,#161d24,#080c10)!important}
-.why{background:linear-gradient(120deg,#080c10,#1b232b)!important}
-.contact-details{background:#171e25!important}
-.topbar{background:#080c10!important}
-.brand img{background:#0d1116!important;border-color:#65717c!important}
-::selection{background:#f47721!important;color:#111!important}
-@media(prefers-reduced-motion:no-preference){
- .btn,.nav-cta,.service,.hub-card,.material,.card{transition:background .2s,border-color .2s,transform .2s,box-shadow .2s!important}
-}
-@media(max-width:850px){.links.open{background:#10171e!important}.nav{background:transparent!important}}
-
-/* FINAL GLOBAL DARK INDUSTRIAL OVERRIDE */
-:root{color-scheme:dark!important;--navy:#101419!important;--navy2:#1b2229!important;--gold:#f47721!important;--gold2:#ff9a52!important;--ink:#e7ebef!important;--muted:#aeb8c2!important;--paper:#141a20!important;--white:#202830!important;--line:#39434d!important}
-html,body{background:#0d1116!important;color:#e7ebef!important}body{background-color:#0d1116!important}
-header,header[style],.site-header,.navbar,.nav,.topbar{background:#0a0e12!important;color:#edf1f4!important;border-color:#39434d!important}
-.hero,.page-hero,.banner,.why,.cta-section,.skyline-start,.visual,.contact-details{background:#10171e!important;background-image:linear-gradient(125deg,#090d11 0%,#151d25 58%,#202a34 100%)!important;color:#f3f5f7!important}
-section,main,.section,.content-section,.page-section,.home-hub,.services,.details,.process,.faq,.contact,.materials-section,.resources-section,.guide-section{background-color:#11171d!important;color:#e7ebef!important}
-section:nth-of-type(even),.home-hub,.services,.process,.contact,.materials-section,.resources-section,.guide-section{background-color:#151c23!important}
-.stats,.card,.service,.hub-card,.material,.panel,.tool-card,.property-card,.listing-card,.resource-card,.contact-box,.form-card,.calculator-card,.result-card,.content-card,.article-card,.faq-list details{background:#1b232b!important;color:#e7ebef!important;border-color:#3a444e!important;box-shadow:0 12px 32px rgba(0,0,0,.28)!important}
-.card p,.service p,.hub-card span,.material span,.panel p,.tool-card p,.property-card p,.listing-card p,.resource-card p,.faq-list details p,.section-head p{color:#b8c1ca!important}
-h1,h2,h3,h4,h5,h6,.section-title,.page-title,.service h3,.hub-card b,.material b,.card h3,.card h4,.tool-card h3{color:#edf1f4!important}
-.eyebrow,.kicker,.section-kicker,.num,.detail small,.start-kicker{color:#ff9148!important}
-.btn,.nav-cta,.button,button,.scf-play,.quick-actions a:not(.toplink){background:#f47721!important;color:#11161b!important;border-color:#f47721!important}
-.btn.outline,.btn.secondary,.button.secondary{background:transparent!important;color:#f1f4f6!important;border:1px solid #75818c!important}
-input,select,textarea,.enquiry-form input,.enquiry-form select,.enquiry-form textarea{background:#11171d!important;color:#edf1f4!important;border:1px solid #4a5661!important}
-footer,.footer{background:#080c10!important;color:#aeb8c2!important}footer a,.footer a{color:#ff9a52!important}
-.stat strong{color:#ff9148!important}.stat small{color:#aeb8c2!important}
-.brand img{background:#0d1116!important;border-color:#65717c!important}
-@media(max-width:850px){.links.open{background:#10171e!important}.nav{background:transparent!important}}
-
-
-/* FINAL GLOBAL BRAND ENFORCEMENT — charcoal / black / metallic steel / orange */
-:root{
- color-scheme:dark!important;
- --brand:#f47721!important;--accent:#ff9a52!important;
- --skyline-orange:#f47721!important;--skyline-orange-bright:#ff9a52!important;
- --skyline-orange-deep:#d85d12!important;--skyline-dark-orange:#a94412!important;
- --skyline-charcoal:#0d1116!important;--skyline-silver:#aeb8c2!important;
- --navy:#101419!important;--navy2:#1b2229!important;--gold:#f47721!important;--gold2:#ff9a52!important;
- --ink:#e7ebef!important;--muted:#aeb8c2!important;--paper:#141a20!important;--white:#202830!important;--line:#65717c!important;
-}
-html,body{background:#0b0f13!important;color:#e7ebef!important}
-body,main,article,aside,section,.section,.content,.page-content,.page-section,.section-wrap,.intro,.details,.process,.faq,.contact,.home-hub,.services,.materials-section,.resources-section,.guide-section,.content-section,.main-content{background-color:#11171d!important;color:#e7ebef!important}
-section:nth-of-type(even),.home-hub,.services,.process,.contact,.materials-section,.resources-section,.guide-section{background-color:#151c23!important}
-header,nav,.navbar,.site-header,.top,.topbar,.mobile-menu,.links.open{background:#090d11!important;color:#edf1f4!important;border-color:#65717c!important}
-.hero,.page-hero,.banner,.why,.cta-section,.skyline-start,.visual,.contact-details{background:#0d1319!important;background-image:linear-gradient(125deg,#080c10 0%,#141c24 58%,#202a33 100%)!important;color:#f2f4f6!important}
-.hero h1,.hero h2,.hero h3,.hero p,.hero li,.page-hero h1,.page-hero h2{color:#f2f4f6!important}
-h1,h2,h3,h4,h5,h6,.section-title,.page-title,.service h3,.hub-card b,.material b,.card h3,.card h4,.tool-card h3{color:#c4cbd1!important;text-shadow:0 1px 0 rgba(255,255,255,.08)!important}
-p,li,label,small,.muted,.description,.section-head p{color:#b8c1ca}
-a{color:#ff9148!important}a:hover{color:#ffb078!important}
-.eyebrow,.section-label,.tag,.kicker,.accent,.highlight,.n,.num,.section-kicker,.detail small,.start-kicker{color:#ff9148!important}
-.card,.service,.service-card,.hub-card,.material,.material-card,.panel,.tool-card,.property-card,.listing-card,.resource-card,.feature-card,.content-card,.article-card,.contact-box,.form-card,.calculator-card,.result-card,.faq-list details,.stat-card,.step,.feature,.listing,.notice,.quick,.result,.filters,.featurebar,.agency-brand,.toc,.note,.callout,.empty,.copy,.source,.field,.tablewrap,.stats,.stat,.purpose-tab,.tab,.chip,.band,.box{background:#1b232b!important;color:#e7ebef!important;border:1px solid #596570!important;box-shadow:0 12px 32px rgba(0,0,0,.3)!important}
-.card p,.service p,.service-card p,.hub-card span,.material span,.panel p,.tool-card p,.property-card p,.listing-card p,.resource-card p,.faq-list details p{color:#b8c1ca!important}
-button,.btn,.button,a.button,.nav-cta,input[type=submit],input[type=button],.scf-play,.quick-actions a:not(.toplink){background:#f47721!important;color:#11161b!important;border:1px solid #ff9a52!important;box-shadow:0 8px 22px rgba(244,119,33,.2)!important}
-button:hover,.btn:hover,.button:hover,a.button:hover,.nav-cta:hover,input[type=submit]:hover,input[type=button]:hover{background:#ff9a52!important;color:#0b0f13!important}
-.btn.outline,.btn.secondary,.button.secondary{background:transparent!important;color:#e7ebef!important;border:1px solid #8b969f!important}
-input,select,textarea,.enquiry-form input,.enquiry-form select,.enquiry-form textarea{background:#10161c!important;color:#edf1f4!important;border:1px solid #65717c!important}
-input::placeholder,textarea::placeholder{color:#8d99a4!important}select option{background:#10161c!important;color:#edf1f4!important}
-table,thead,tbody,tr,td,th{border-color:#596570!important}th{background:#252f38!important;color:#d5dbe0!important}td{background:#171e25!important;color:#d6dde3!important}
-hr,.divider{border-color:#596570!important}
-footer,.footer{background:#070b0f!important;color:#aeb8c2!important;border-top:1px solid #65717c!important}footer a,.footer a{color:#ff9a52!important}
-.stat strong{color:#ff9148!important}.stat small{color:#aeb8c2!important}
-@media(max-width:850px){.links.open,.mobile-menu{background:#10171e!important}.nav{background:transparent!important}}
-
-
-/* PAGE-SPECIFIC FINAL FIX — homepage departments + service directory contrast */
-body #skyline-feature-hub.feature-hub{
- background:#0d1116!important;color:#e7ebef!important;
- border-top:1px solid #46515c!important;border-bottom:1px solid #46515c!important;
-}
-body #skyline-feature-hub.feature-hub .section-head .eyebrow,
-body #skyline-feature-hub.feature-hub .section-head .eyebrow:before{color:#ff9148!important}
-body #skyline-feature-hub.feature-hub .section-head h2{color:#cbd2d8!important;text-shadow:0 1px 0 rgba(255,255,255,.12)!important}
-body #skyline-feature-hub.feature-hub .section-head p{color:#c0c9d1!important}
-body #skyline-feature-hub.feature-hub .feature-hub-grid>.hub-card{
- background:linear-gradient(155deg,#202a33,#121920)!important;color:#e7ebef!important;
- border:1px solid #596570!important;box-shadow:0 14px 34px rgba(0,0,0,.38)!important;
-}
-body #skyline-feature-hub.feature-hub .feature-hub-grid>.hub-card h3{color:#d7dde2!important}
-body #skyline-feature-hub.feature-hub .feature-hub-grid>.hub-card p{color:#b8c2cb!important}
-body #skyline-feature-hub.feature-hub .feature-hub-grid>.hub-card .hub-no,
-body #skyline-feature-hub.feature-hub .feature-hub-grid>.hub-card .hub-icon,
-body #skyline-feature-hub.feature-hub .feature-hub-grid>.hub-card>b{color:#ff9148!important}
-body #skyline-feature-hub.feature-hub .feature-hub-grid>.hub-card:hover{border-color:#ff9148!important;box-shadow:0 20px 42px rgba(0,0,0,.48)!important}
-body #skyline-feature-hub.feature-hub .hub-note{color:#aeb8c2!important}
-
-/* Homepage construction + development showcase */
-body .sx-services{background:#0b1015!important;color:#e7ebef!important;border-top:1px solid #46515c!important}
-body .sx-services .sx-head .sx-kicker{color:#ff9148!important}
-body .sx-services .sx-head h2,
-body .sx-services .sx-head h2 em{color:#cbd2d8!important}
-body .sx-services .sx-service-grid a{color:#d7dde2!important;border-color:#596570!important}
-body .sx-services .sx-service-grid a b,
-body .sx-services .sx-service-grid a span{color:#ff9148!important}
-body .sx-services .sx-service-grid a strong{color:#e2e7eb!important}
-body .sx-services .sx-service-grid a:hover strong{color:#ffad70!important}
-
-/* Dedicated Services page: readable dark cards, labels, paragraphs and navigation */
-body .skyline-section-nav{background:#10171e!important;border-color:#596570!important}
-body .skyline-section-nav a{color:#d5dce2!important}
-body .skyline-section-nav a:hover,body .skyline-section-nav a:focus-visible{background:#f47721!important;color:#11161b!important}
-body main .intro h2,body main .section-title{color:#cbd2d8!important}
-body main .intro p,body main .muted,body main .note{color:#b8c2cb!important}
-body main .grid>.card,body main article.card{
- background:#1b232b!important;color:#e7ebef!important;border-color:#596570!important;
- box-shadow:0 12px 32px rgba(0,0,0,.32)!important;
-}
-body main .grid>.card h3,body main article.card h3{color:#d9e0e5!important}
-body main .grid>.card p,body main article.card p{color:#bac4cd!important}
-body main .grid>.card ul,body main .grid>.card li,
-body main article.card ul,body main article.card li{color:#c0c9d1!important}
-body main .grid>.card .tag,body main article.card .tag{color:#ff9a52!important}
-body main .band{background:#151c23!important;color:#e7ebef!important}
-body main .band h2,body main .band h3{color:#cbd2d8!important}
-body main .band p,body main .band li{color:#bac4cd!important}
-body main .toc a,body main .quick a{background:#1b232b!important;color:#d5dce2!important;border-color:#596570!important}
-body main .callout{background:#202a33!important;color:#e7ebef!important;border-left-color:#f47721!important}
-body main .callout p{color:#c4cdd5!important}
-body .skyline-silent-guide{background:linear-gradient(130deg,#10161c,#202a33)!important;border-color:#65717c!important;color:#e7ebef!important}
-body .skyline-silent-guide h2,body .skyline-silent-guide .ssg-copy b{color:#dce2e7!important}
-body .skyline-silent-guide .ssg-sub,body .skyline-silent-guide .ssg-copy p{color:#c0c9d1!important}
-body .skyline-silent-guide .ssg-kicker,body .skyline-silent-guide .ssg-status{color:#ff9a52!important}
-body .skyline-silent-guide .ssg-number,body .skyline-silent-guide .ssg-controls button.primary{background:#f47721!important;color:#11161b!important;border-color:#f47721!important}
-body .skyline-feature-dock{background:rgba(9,13,17,.97)!important;border-color:#65717c!important}
-body .skyline-feature-dock a{color:#dce2e7!important}
-body .skyline-feature-dock a.sfd-primary{background:#f47721!important;color:#11161b!important}
-
-
-/* Premium SKYLINE palette: midnight navy, champagne gold, warm ivory */
-:root{--navy:#111a29!important;--navy2:#1c293b!important;--gold:#c6a56a!important;--gold2:#e4c991!important;--ink:#f1eee7!important;--muted:#b9b6ae!important;--paper:#f3f0e8!important;--white:#fffdf8!important;--line:#4a5360!important;color-scheme:dark}
-html,body{background:#101725!important;color:#f1eee7!important}body,main{color:#f1eee7!important}
-header,.site-header,.navbar,.nav,.topbar{background:rgba(12,19,31,.97)!important;color:#f3f0e8!important;border-color:rgba(198,165,106,.32)!important}
-header a,.navbar a,.nav a,.topbar a{color:#eee8dc!important}a{color:#d8b879!important}a:hover{color:#f0d7a5!important}
-h1,h2,h3,h4,h5,h6,.section-title,.page-title{color:#f1eee7!important}p,li,label,small,.muted,.description{color:#c4c1b9}
-section,main,.section,.content-section,.page-section{background-color:#111a29!important;color:#f1eee7!important}
-section:nth-of-type(even),.services,.details,.process,.faq,.contact,.home-hub,.materials-section,.resources-section,.guide-section{background-color:#172235!important}
-.card,.service,.hub-card,.material,.panel,.tool-card,.property-card,.listing-card,.resource-card,.faq-list details,.contact-box,.form-card,.calculator-card,.result-card,.content-card,.article-card{background:linear-gradient(145deg,#202d40,#151f30)!important;color:#f1eee7!important;border-color:rgba(198,165,106,.35)!important;box-shadow:0 16px 42px rgba(0,0,0,.28)!important}
-button,.btn,.button,input[type=submit]{background:linear-gradient(135deg,#d9bd83,#ad8950)!important;color:#171d27!important;border-color:#e7d3a8!important}
-input,select,textarea{background:#101a29!important;color:#f3f0e8!important;border-color:#687080!important}
-input::placeholder,textarea::placeholder{color:#a9a79f!important}footer{background:#0c1320!important;color:#e9e4d9!important;border-top:1px solid rgba(198,165,106,.3)!important}
-
-
-/* FINAL SKYLINE PEARL WHITE + EMERALD LIGHT THEME — Dec 2026 */
+/* SKYLINE MASTER BRAND THEME — PEARL WHITE / EMERALD / CHAMPAGNE / SILVER
+   Loaded last on every public HTML page to neutralize legacy page-level palettes. */
 :root{
  color-scheme:light!important;
- --navy:#123b32!important;--navy2:#1d5949!important;--gold:#b99a58!important;--gold2:#d7bd80!important;
- --ink:#26332f!important;--muted:#68756f!important;--paper:#f7f8f4!important;--white:#ffffff!important;
- --line:#dce5df!important;--brand:#176b50!important;--accent:#b99a58!important;
+ --brand:#087A55!important;--accent:#0A9368!important;--skyline-emerald:#087A55!important;
+ --skyline-emerald-bright:#13A477!important;--skyline-champagne:#C5A46D!important;
+ --skyline-silver:#D8DEE2!important;--navy:#15352D!important;--navy2:#EAF3EE!important;
+ --gold:#C5A46D!important;--gold2:#D8BD91!important;--ink:#26332E!important;
+ --muted:#66736D!important;--paper:#F6F8F6!important;--white:#FFFFFF!important;
+ --line:#DCE4DF!important;--shadow:0 18px 48px rgba(27,55,43,.09)!important;
+ accent-color:#087A55!important;
 }
-html,body{background:#f7f8f4!important;color:#26332f!important}
-body,main,article,aside,section,.section,.content,.page-content,.page-section,.section-wrap,.intro,.details,.process,.faq,.contact,.home-hub,.services,.materials-section,.resources-section,.guide-section,.content-section,.main-content{
- background-color:#f7f8f4!important;color:#26332f!important
+html,body{background:#F8FAF8!important;color:#26332E!important}
+body{font-family:"DM Sans",Arial,sans-serif!important}
+body :where(p,li,label,small,figcaption,dd,dt,.description,.muted,.lead,.note){color:#66736D!important}
+body :where(h1,h2,h3,h4,h5,h6,.section-title,.page-title,.card-title){color:#26332E!important;text-shadow:none!important}
+body a{color:#087A55!important}
+body a:hover,body a:focus-visible{color:#075D43!important}
+body :where(header,.site-header,.navbar,.topbar,.nav,.mobile-menu,.links.open){
+ background:#FFFFFF!important;color:#26332E!important;border-color:#DCE4DF!important;
+ box-shadow:0 5px 22px rgba(27,55,43,.06)!important
 }
-section:nth-of-type(even),.home-hub,.services,.process,.contact,.materials-section,.resources-section,.guide-section{background-color:#eef3ee!important}
-header,nav,.navbar,.site-header,.top,.topbar,.mobile-menu,.links.open{
- background:rgba(255,255,255,.97)!important;color:#183c31!important;border-color:#dce5df!important;
- box-shadow:0 5px 24px rgba(24,59,46,.06)!important
+body :where(header,header *, .site-header,.site-header *, .navbar,.navbar *, .nav,.nav *, .topbar,.topbar *){color:#26332E!important}
+body :where(.brand,.brand strong,.brand a){color:#15352D!important}
+body :where(.brand small){color:#66736D!important}
+body :where(.hero,.page-hero,.banner,.why,.cta-section,.skyline-start,.projects-box,.callout,.contact-details){
+ background-color:#EDF4EF!important;color:#26332E!important;border-color:#DCE4DF!important
 }
-header a,nav a,.navbar a,.site-header a,.topbar a,.links a{color:#214d3e!important}
-.hero,.page-hero,.banner,.why,.cta-section,.skyline-start,.visual,.contact-details{
- background:linear-gradient(125deg,#fdfefb 0%,#edf4ee 58%,#e2eee6 100%)!important;color:#26332f!important
+body :where(.hero,.page-hero,.banner,.why,.cta-section,.skyline-start,.projects-box,.callout,.contact-details) :where(h1,h2,h3,h4,p,li,span,b,strong,small){color:#26332E!important;text-shadow:none!important}
+body :where(.hero .eyebrow,.hero .kicker,.eyebrow,.kicker,.section-kicker,.section-label,.tag,.num,.detail small){color:#087A55!important}
+body :where(section,.section,.content-section,.page-section,.main-content,.page-content,.home-hub,.services,.details,.process,.faq,.contact,.materials-section,.resources-section,.guide-section,.skyline-construction-film){
+ background-color:#F8FAF8!important;color:#26332E!important
 }
-.hero h1,.hero h2,.hero h3,.hero p,.hero li,.page-hero h1,.page-hero h2{color:#203d32!important}
-h1,h2,h3,h4,h5,h6,.section-title,.page-title,.service h3,.hub-card b,.material b,.card h3,.card h4,.tool-card h3{
- color:#173f32!important;text-shadow:none!important
+body :where(section:nth-of-type(even),.home-hub,.services,.process,.materials-section,.resources-section,.guide-section,.band){
+ background-color:#F0F5F1!important
 }
-p,li,label,small,.muted,.description,.section-head p{color:#64736b}
-a{color:#176b50!important}a:hover{color:#a17f3e!important}
-.eyebrow,.section-label,.tag,.kicker,.accent,.highlight,.n,.num,.section-kicker,.detail small,.start-kicker{color:#a17f3e!important}
-.card,.service,.service-card,.hub-card,.material,.material-card,.panel,.tool-card,.property-card,.listing-card,.resource-card,.feature-card,.content-card,.article-card,.contact-box,.form-card,.calculator-card,.result-card,.faq-list details,.stat-card,.step,.feature,.listing,.notice,.quick,.result,.filters,.featurebar,.agency-brand,.toc,.note,.callout,.empty,.copy,.source,.field,.tablewrap,.stats,.stat,.purpose-tab,.tab,.chip,.band,.box{
- background:#ffffff!important;color:#26332f!important;border:1px solid #dce5df!important;
- box-shadow:0 12px 32px rgba(28,70,52,.07)!important
+body :where(.card,.service,.service-card,.hub-card,.material,.material-card,.panel,.tool-card,.property-card,.listing-card,.resource-card,.feature-card,.content-card,.article-card,.contact-box,.form-card,.calculator-card,.result-card,.faq-list details,.stat-card,.step,.feature,.listing,.notice,.quick,.result,.filters,.featurebar,.toc,.note,.field,.tablewrap,.stats,.stat,.purpose-tab,.tab,.chip,.box){
+ background:#FFFFFF!important;color:#26332E!important;border:1px solid #DCE4DF!important;
+ box-shadow:0 10px 28px rgba(27,55,43,.07)!important
 }
-.card p,.service p,.service-card p,.hub-card span,.material span,.panel p,.tool-card p,.property-card p,.listing-card p,.resource-card p,.faq-list details p{color:#64736b!important}
-button,.btn,.button,a.button,.nav-cta,input[type=submit],input[type=button],.scf-play,.quick-actions a:not(.toplink){
- background:linear-gradient(135deg,#1b7657,#12533f)!important;color:#ffffff!important;border:1px solid #2c805f!important;
- box-shadow:0 8px 22px rgba(23,107,80,.16)!important
+body :where(.card,.service,.service-card,.hub-card,.material,.material-card,.panel,.tool-card,.property-card,.listing-card,.resource-card,.feature-card,.content-card,.article-card,.contact-box,.form-card,.calculator-card,.result-card,.faq-list details,.stat-card,.step,.feature,.listing,.notice,.quick,.result,.filters,.featurebar,.toc,.note,.field,.tablewrap,.stats,.stat,.purpose-tab,.tab,.chip,.box) :where(h1,h2,h3,h4,h5,b,strong){color:#26332E!important}
+body :where(.card,.service,.service-card,.hub-card,.material,.material-card,.panel,.tool-card,.property-card,.listing-card,.resource-card,.feature-card,.content-card,.article-card,.contact-box,.form-card,.calculator-card,.result-card,.faq-list details,.stat-card,.step,.feature,.listing,.notice,.quick,.result,.filters,.featurebar,.toc,.note,.field,.tablewrap,.stats,.stat,.purpose-tab,.tab,.chip,.box) :where(p,span,li,small,label){color:#66736D!important}
+body :where(.hub-card.primary,.primary-card,.feature-primary){background:#E7F2EB!important;border-color:#BBD7C7!important}
+body :where(.hub-card.primary,.primary-card,.feature-primary) :where(h2,h3,b,strong,p,span,em){color:#15352D!important}
+body :where(button,.btn,.button,a.button,.nav-cta,input[type=submit],input[type=button],.scf-play){
+ background:#087A55!important;color:#FFFFFF!important;border:1px solid #087A55!important;
+ box-shadow:0 7px 18px rgba(8,122,85,.16)!important
 }
-button:hover,.btn:hover,.button:hover,a.button:hover,.nav-cta:hover,input[type=submit]:hover,input[type=button]:hover{
- background:#b99a58!important;color:#172f26!important
+body :where(button:hover,.btn:hover,.button:hover,a.button:hover,.nav-cta:hover,input[type=submit]:hover,input[type=button]:hover){
+ background:#075D43!important;color:#FFFFFF!important;border-color:#075D43!important
 }
-.btn.outline,.btn.secondary,.button.secondary{background:transparent!important;color:#176b50!important;border:1px solid #8eaa9a!important}
-input,select,textarea,.enquiry-form input,.enquiry-form select,.enquiry-form textarea{
- background:#ffffff!important;color:#26332f!important;border:1px solid #cbd9d0!important
+body :where(.btn.outline,.btn.secondary,.button.secondary,.btn-outline){
+ background:transparent!important;color:#087A55!important;border:1px solid #087A55!important;box-shadow:none!important
 }
-input::placeholder,textarea::placeholder{color:#8b9890!important}select option{background:#ffffff!important;color:#26332f!important}
-table,thead,tbody,tr,td,th{border-color:#dce5df!important}th{background:#eaf1eb!important;color:#214d3e!important}td{background:#ffffff!important;color:#34443c!important}
-hr,.divider{border-color:#dce5df!important}
-footer,.footer{background:#123b32!important;color:#e9f0eb!important;border-top:1px solid #b99a58!important}
-footer p,footer li,.footer p,.footer li{color:#d3e0d7!important}footer a,.footer a{color:#e4ca8b!important}
-.stat strong{color:#176b50!important}.stat small{color:#64736b!important}
-.brand img{background:#ffffff!important;border-color:#dce5df!important}
-body #skyline-feature-hub.feature-hub,body .sx-services,body .sx-experience{
- background:linear-gradient(180deg,#f7f8f4,#edf3ed)!important;color:#26332f!important;border-color:#dce5df!important
+body :where(input,select,textarea){
+ background:#FFFFFF!important;color:#26332E!important;border:1px solid #C9D5CE!important;accent-color:#087A55!important
 }
-body #skyline-feature-hub .section-head h2,body .sx-services .sx-head h2,body .sx-services .sx-head h2 em,
-body .sx-experience h2,body .sx-experience h3{color:#173f32!important}
-body #skyline-feature-hub .section-head p,body .sx-experience p{color:#64736b!important}
-body #skyline-feature-hub .feature-hub-grid>.hub-card,body .sx-services .sx-service-grid a,
-body .sx-experience .sx-hero-machine,body .sx-experience .sx-portal,body .sx-experience .sx-building-wrap,body .sx-experience .sx-timeline-visual{
- background:linear-gradient(145deg,#ffffff,#eef4ee)!important;color:#26332f!important;border:1px solid #dce5df!important;
- box-shadow:0 16px 38px rgba(28,70,52,.08)!important
+body :where(input::placeholder,textarea::placeholder){color:#87938D!important}
+body :where(input:focus,select:focus,textarea:focus){outline:3px solid rgba(8,122,85,.14)!important;border-color:#087A55!important}
+body select option{background:#FFFFFF!important;color:#26332E!important}
+body :where(table,thead,tbody,tr,td,th){border-color:#DCE4DF!important}
+body th{background:#E7F0E9!important;color:#15352D!important}
+body td{background:#FFFFFF!important;color:#46564E!important}
+body :where(footer,.footer){background:#15352D!important;color:#EAF2EC!important;border-top:3px solid #C5A46D!important}
+body :where(footer,.footer) :where(p,span,b,strong,small,a){color:#EAF2EC!important}
+body :where(footer,.footer) a:hover{color:#D8BD91!important}
+body :where(.stat strong,.stats strong){color:#087A55!important}
+body :where(.stat small,.stats small){color:#66736D!important}
+body :where(.visual,.logo-panel,.skyline-silent-guide){background:linear-gradient(145deg,#E8F1EB,#DCE9E0)!important;border-color:#C5A46D!important}
+body :where(.visual-label,.visual-label span,.visual-label b,.skyline-silent-guide h2,.skyline-silent-guide p,.skyline-silent-guide b){color:#15352D!important}
+body :where(.skyline-section-nav){background:#FFFFFF!important;border-color:#DCE4DF!important}
+body :where(.skyline-section-nav a){color:#15352D!important}
+body :where(.skyline-section-nav a:hover){background:#E7F2EB!important;color:#087A55!important}
+body :where(.quick-actions a,.float-wa){background:#087A55!important;color:#FFFFFF!important}
+body :where(hr,.divider){border-color:#DCE4DF!important}
+body ::selection{background:#087A55!important;color:#FFFFFF!important}
+@media(max-width:850px){
+ body :where(.links.open,.mobile-menu){background:#FFFFFF!important;color:#26332E!important}
+ body :where(.links.open a,.mobile-menu a){color:#26332E!important}
 }
-body #skyline-feature-hub .feature-hub-grid>.hub-card h3,body .sx-services .sx-service-grid a strong{color:#173f32!important}
-body #skyline-feature-hub .feature-hub-grid>.hub-card p,body .sx-services .sx-service-grid a{color:#64736b!important}
-body .sx-experience .sx-road-panel,body .sx-experience .sx-road-top,body .sx-experience .sx-phase{background:#eaf1eb!important;color:#26332f!important}
-body .sx-experience .sx-building button{background:#ffffff!important;color:#176b50!important;border-color:#b9cbbf!important}
-body .sx-experience .sx-building button.selected,body .sx-experience .sx-building button:hover{background:#176b50!important;color:#ffffff!important}
-body main .band{background:#edf3ed!important;color:#26332f!important}
-body main .band h2,body main .band h3{color:#173f32!important}
-body main .band p,body main .band li{color:#64736b!important}
-body main .toc a,body main .quick a{background:#ffffff!important;color:#176b50!important;border-color:#dce5df!important}
-body main .callout{background:#edf3ed!important;color:#26332f!important;border-left-color:#b99a58!important}
-body .skyline-silent-guide{background:linear-gradient(130deg,#fdfefb,#eaf2eb)!important;border-color:#dce5df!important;color:#26332f!important}
-body .skyline-feature-dock{background:rgba(255,255,255,.97)!important;border-color:#dce5df!important}
-body .skyline-feature-dock a{color:#214d3e!important}
-body .skyline-feature-dock a.sfd-primary{background:#176b50!important;color:#ffffff!important}
-::selection{background:#b99a58!important;color:#173f32!important}
-@media(max-width:850px){.links.open,.mobile-menu{background:#ffffff!important}.nav{background:transparent!important}}
+@media(prefers-reduced-motion:no-preference){
+ body :where(.btn,.button,.service,.hub-card,.material,.card){transition:background .2s,border-color .2s,transform .2s,box-shadow .2s!important}
+}
