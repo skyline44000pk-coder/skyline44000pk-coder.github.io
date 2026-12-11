@@ -81,3 +81,27 @@ body ::selection{background:#087A55!important;color:#FFFFFF!important}
 @media(prefers-reduced-motion:no-preference){
  body :where(.btn,.button,.service,.hub-card,.material,.card){transition:background .2s,border-color .2s,transform .2s,box-shadow .2s!important}
 }
+
+
+/* HIGH-SPECIFICITY LAST-WORD OVERRIDES */
+html body,html body main,html body article,html body aside{background-color:#F8FAF8!important;color:#26332E!important}
+html body h1,html body h2,html body h3,html body h4,html body h5,html body h6,html body .section-title,html body .page-title,html body .section-head h2,html body .about-copy h2,html body .service h3,html body .card h3{color:#26332E!important;text-shadow:none!important}
+html body p,html body li,html body label,html body small,html body .section-head p,html body .service p,html body .card p,html body .hub-card span,html body .material span{color:#66736D!important}
+html body header,html body nav,html body .navbar,html body .site-header,html body .topbar,html body .links.open{background:#FFFFFF!important;color:#26332E!important;border-color:#DCE4DF!important}
+html body header a,html body nav a,html body .navbar a,html body .site-header a,html body .topbar a,html body .links.open a{color:#26332E!important}
+html body .hero,html body .page-hero,html body .banner,html body .why,html body .cta-section,html body .skyline-start,html body .projects-box,html body .callout,html body .contact-details,html body .visual,html body .logo-panel{background-color:#EDF4EF!important;color:#26332E!important}
+html body .hero h1,html body .hero h2,html body .hero h3,html body .hero p,html body .hero li,html body .why h2,html body .why p,html body .projects-box h2,html body .projects-box p,html body .contact-details p,html body .contact-details a,html body .visual-label,html body .visual-label b,html body .visual-label span{color:#26332E!important}
+html body .eyebrow,html body .section-head .eyebrow,html body .kicker,html body .section-kicker,html body .section-label,html body .tag,html body .num,html body .service .num,html body .detail small{color:#087A55!important}
+html body section,html body .section,html body .content-section,html body .page-section,html body .home-hub,html body .services,html body .details,html body .process,html body .faq,html body .contact,html body .materials-section,html body .resources-section,html body .guide-section,html body .skyline-construction-film{background-color:#F8FAF8!important;color:#26332E!important}
+html body .home-hub,html body .services,html body .process,html body .materials-section,html body .resources-section,html body .guide-section,html body .band{background-color:#F0F5F1!important}
+html body .card,html body .service,html body .service-card,html body .hub-card,html body .material,html body .material-card,html body .panel,html body .tool-card,html body .property-card,html body .listing-card,html body .resource-card,html body .feature-card,html body .content-card,html body .article-card,html body .contact-box,html body .form-card,html body .calculator-card,html body .result-card,html body .faq-list details,html body .stat-card,html body .step,html body .feature,html body .listing,html body .notice,html body .quick,html body .result,html body .filters,html body .featurebar,html body .toc,html body .field,html body .tablewrap,html body .stats,html body .stat,html body .purpose-tab,html body .tab,html body .chip,html body .box{background:#FFFFFF!important;color:#26332E!important;border:1px solid #DCE4DF!important;box-shadow:0 10px 28px rgba(27,55,43,.07)!important}
+html body .card h3,html body .service h3,html body .hub-card b,html body .material b,html body .card h4,html body .tool-card h3{color:#26332E!important}
+html body button,html body .btn,html body .button,html body a.button,html body .nav-cta,html body input[type=submit],html body input[type=button],html body .scf-play{background:#087A55!important;color:#FFFFFF!important;border-color:#087A55!important}
+html body .btn.outline,html body .btn.secondary,html body .button.secondary,html body .btn-outline{background:transparent!important;color:#087A55!important;border:1px solid #087A55!important}
+html body input,html body select,html body textarea{background:#FFFFFF!important;color:#26332E!important;border-color:#C9D5CE!important}
+html body th{background:#E7F0E9!important;color:#15352D!important}html body td{background:#FFFFFF!important;color:#46564E!important}
+html body footer,html body .footer{background:#15352D!important;color:#EAF2EC!important;border-top:3px solid #C5A46D!important}
+html body footer a,html body .footer a,html body footer p,html body .footer p,html body footer span,html body .footer span,html body footer b,html body .footer b{color:#EAF2EC!important}
+html body #skyline-feature-hub.feature-hub{background:#F0F5F1!important;color:#26332E!important;border-color:#DCE4DF!important}
+html body #skyline-feature-hub.feature-hub .section-head h2,html body #skyline-feature-hub.feature-hub .section-head p,html body #skyline-feature-hub.feature-hub .feature-hub-grid>.hub-card h3,html body #skyline-feature-hub.feature-hub .feature-hub-grid>.hub-card span{color:#26332E!important}
+html body #skyline-feature-hub.feature-hub .feature-hub-grid>.hub-card{background:#FFFFFF!important;color:#26332E!important;border-color:#DCE4DF!important}
