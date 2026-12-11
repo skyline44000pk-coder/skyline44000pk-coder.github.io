@@ -1252,6 +1252,42 @@ header,.topbar,.footer{background:#071A2D!important;border-color:rgba(201,164,92
 .live-video-panel{border-color:#C9A45C!important}.footer{border-top:2px solid #C9A45C!important}
 @media(max-width:650px){.hero{background:linear-gradient(120deg,#071A2D,#102D43 68%,#071A2D)!important}}
 </style>
+
+<style id="skyline-mobile-layout-and-contrast-fix">
+/* Mobile layout correction based on the supplied screenshot */
+@media (max-width:760px){
+  .wrap{width:min(100% - 32px, 620px)!important}
+  section{padding:56px 0!important}
+  .about-grid{grid-template-columns:minmax(0,1fr)!important;gap:28px!important}
+  .visual{min-height:0!important;height:260px!important;padding:25px!important}
+  .visual:before{inset:14px!important}
+  .visual:after{right:-85px!important;top:8px!important;width:190px!important;height:230px!important}
+  .visual-label{max-width:250px!important}
+  .visual-label b{font-size:34px!important}
+  .visual-label span{font-size:13px!important;line-height:1.55!important}
+  .about-copy h2{font-size:clamp(27px,6vw,36px)!important;line-height:1.16!important;letter-spacing:-1px!important;margin:13px 0!important}
+  .about-copy p{font-size:15px!important;line-height:1.72!important;color:#586775!important}
+  .checks{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:12px 14px!important;margin:20px 0!important}
+  .checks span{font-size:12px!important;line-height:1.4!important;color:#425466!important;align-items:flex-start!important}
+  .checks i{color:#B78B3F!important;flex:0 0 auto!important}
+  .about-copy .btn{min-height:48px!important;padding:13px 16px!important}
+  .section-head h2,.why h2{font-size:clamp(27px,6vw,38px)!important;line-height:1.18!important}
+  .section-head p,.why p{font-size:14px!important;line-height:1.7!important}
+  .cards{grid-template-columns:minmax(0,1fr)!important;gap:14px!important}
+  .materials-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px!important}
+  .service{padding:22px 20px!important;min-height:0!important}
+  .contact-box{grid-template-columns:minmax(0,1fr)!important}
+  #skyline-ai-launcher{right:12px!important;bottom:68px!important;padding:10px 14px!important;font-size:12px!important;box-shadow:0 5px 18px #071a2d33!important}
+  #skyline-floating-whatsapp{right:12px!important;bottom:12px!important;min-height:42px!important;padding:10px 13px!important;font-size:11px!important;gap:7px!important}
+  #skyline-floating-whatsapp svg{width:19px!important;height:19px!important}
+}
+@media(max-width:420px){
+  .checks{grid-template-columns:1fr!important;gap:9px!important}
+  .materials-grid{grid-template-columns:1fr 1fr!important}
+  .visual{height:230px!important}
+}
+</style>
+
 </body></html>
 
 <!-- SKYLINE Pages publish refresh: 2026-12-09 -->
