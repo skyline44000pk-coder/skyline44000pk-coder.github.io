@@ -69,3 +69,37 @@ footer,.footer{background:#080c10!important;color:#aeb8c2!important}footer a,.fo
 .stat strong{color:#ff9148!important}.stat small{color:#aeb8c2!important}
 .brand img{background:#0d1116!important;border-color:#65717c!important}
 @media(max-width:850px){.links.open{background:#10171e!important}.nav{background:transparent!important}}
+
+
+/* FINAL GLOBAL BRAND ENFORCEMENT — charcoal / black / metallic steel / orange */
+:root{
+ color-scheme:dark!important;
+ --brand:#f47721!important;--accent:#ff9a52!important;
+ --skyline-orange:#f47721!important;--skyline-orange-bright:#ff9a52!important;
+ --skyline-orange-deep:#d85d12!important;--skyline-dark-orange:#a94412!important;
+ --skyline-charcoal:#0d1116!important;--skyline-silver:#aeb8c2!important;
+ --navy:#101419!important;--navy2:#1b2229!important;--gold:#f47721!important;--gold2:#ff9a52!important;
+ --ink:#e7ebef!important;--muted:#aeb8c2!important;--paper:#141a20!important;--white:#202830!important;--line:#65717c!important;
+}
+html,body{background:#0b0f13!important;color:#e7ebef!important}
+body,main,article,aside,section,.section,.content,.page-content,.page-section,.section-wrap,.intro,.details,.process,.faq,.contact,.home-hub,.services,.materials-section,.resources-section,.guide-section,.content-section,.main-content{background-color:#11171d!important;color:#e7ebef!important}
+section:nth-of-type(even),.home-hub,.services,.process,.contact,.materials-section,.resources-section,.guide-section{background-color:#151c23!important}
+header,nav,.navbar,.site-header,.top,.topbar,.mobile-menu,.links.open{background:#090d11!important;color:#edf1f4!important;border-color:#65717c!important}
+.hero,.page-hero,.banner,.why,.cta-section,.skyline-start,.visual,.contact-details{background:#0d1319!important;background-image:linear-gradient(125deg,#080c10 0%,#141c24 58%,#202a33 100%)!important;color:#f2f4f6!important}
+.hero h1,.hero h2,.hero h3,.hero p,.hero li,.page-hero h1,.page-hero h2{color:#f2f4f6!important}
+h1,h2,h3,h4,h5,h6,.section-title,.page-title,.service h3,.hub-card b,.material b,.card h3,.card h4,.tool-card h3{color:#c4cbd1!important;text-shadow:0 1px 0 rgba(255,255,255,.08)!important}
+p,li,label,small,.muted,.description,.section-head p{color:#b8c1ca}
+a{color:#ff9148!important}a:hover{color:#ffb078!important}
+.eyebrow,.section-label,.tag,.kicker,.accent,.highlight,.n,.num,.section-kicker,.detail small,.start-kicker{color:#ff9148!important}
+.card,.service,.service-card,.hub-card,.material,.material-card,.panel,.tool-card,.property-card,.listing-card,.resource-card,.feature-card,.content-card,.article-card,.contact-box,.form-card,.calculator-card,.result-card,.faq-list details,.stat-card,.step,.feature,.listing,.notice,.quick,.result,.filters,.featurebar,.agency-brand,.toc,.note,.callout,.empty,.copy,.source,.field,.tablewrap,.stats,.stat,.purpose-tab,.tab,.chip,.band,.box{background:#1b232b!important;color:#e7ebef!important;border:1px solid #596570!important;box-shadow:0 12px 32px rgba(0,0,0,.3)!important}
+.card p,.service p,.service-card p,.hub-card span,.material span,.panel p,.tool-card p,.property-card p,.listing-card p,.resource-card p,.faq-list details p{color:#b8c1ca!important}
+button,.btn,.button,a.button,.nav-cta,input[type=submit],input[type=button],.scf-play,.quick-actions a:not(.toplink){background:#f47721!important;color:#11161b!important;border:1px solid #ff9a52!important;box-shadow:0 8px 22px rgba(244,119,33,.2)!important}
+button:hover,.btn:hover,.button:hover,a.button:hover,.nav-cta:hover,input[type=submit]:hover,input[type=button]:hover{background:#ff9a52!important;color:#0b0f13!important}
+.btn.outline,.btn.secondary,.button.secondary{background:transparent!important;color:#e7ebef!important;border:1px solid #8b969f!important}
+input,select,textarea,.enquiry-form input,.enquiry-form select,.enquiry-form textarea{background:#10161c!important;color:#edf1f4!important;border:1px solid #65717c!important}
+input::placeholder,textarea::placeholder{color:#8d99a4!important}select option{background:#10161c!important;color:#edf1f4!important}
+table,thead,tbody,tr,td,th{border-color:#596570!important}th{background:#252f38!important;color:#d5dbe0!important}td{background:#171e25!important;color:#d6dde3!important}
+hr,.divider{border-color:#596570!important}
+footer,.footer{background:#070b0f!important;color:#aeb8c2!important;border-top:1px solid #65717c!important}footer a,.footer a{color:#ff9a52!important}
+.stat strong{color:#ff9148!important}.stat small{color:#aeb8c2!important}
+@media(max-width:850px){.links.open,.mobile-menu{background:#10171e!important}.nav{background:transparent!important}}
