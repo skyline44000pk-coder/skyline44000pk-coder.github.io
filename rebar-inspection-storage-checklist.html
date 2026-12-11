@@ -64,4 +64,5 @@
 function updateCounts(){document.querySelectorAll('[data-count]').forEach(el=>{const id=el.getAttribute('data-count'),checks=document.querySelectorAll('#'+id+' input[type=checkbox]'),done=[...checks].filter(x=>x.checked).length;el.textContent=done+' of '+checks.length+' completed';});}
 document.querySelectorAll('input[type=checkbox]').forEach(x=>x.addEventListener('change',updateCounts));updateCounts();
 </script>
+<link rel="stylesheet" href="/assets/skyline-charcoal-steel.css?v=20261211-pearl-emerald">
 </body></html>
