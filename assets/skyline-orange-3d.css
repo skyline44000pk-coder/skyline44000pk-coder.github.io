@@ -40,3 +40,49 @@ input,select,textarea{background:#fff!important;color:#172838!important;border:1
 table{border-color:#D9D4C9!important;color:#172838!important}th{background:#102D43!important;color:#E6C986!important}td{border-color:#D9D4C9!important}
 footer,.footer{background:#041321!important;color:#C8CDD2!important;border-top:2px solid #C9A45C!important}footer a,.footer a{color:#E6C986!important}
 @media(max-width:700px){header,nav,.navbar,.site-header{backdrop-filter:blur(10px)}.hero{background-position:center!important}}
+
+/* GLOBAL PAGE SIZE & RESPONSIVE LAYOUT NORMALIZATION — all linked pages */
+*,*::before,*::after{box-sizing:border-box}
+html{font-size:16px!important;scroll-padding-top:88px}
+body{margin:0!important;min-width:320px;font-size:clamp(15px,1.05vw,17px)!important;line-height:1.65!important;overflow-x:hidden}
+img,video,iframe,svg{max-width:100%}
+img,video{height:auto}
+iframe{display:block;width:100%;max-width:100%;border:0}
+.container,.wrap,.wrapper,.shell,.page-wrap,.page-container,.content-wrap,.main-wrap,.inner,.section-inner,.section-container,.layout,.site-container{width:min(1180px,calc(100% - 48px))!important;max-width:1180px!important;margin-left:auto!important;margin-right:auto!important}
+main{width:100%;max-width:100%;min-width:0}
+section{scroll-margin-top:96px}
+.section,.section-wrap,.page-section{padding-block:clamp(42px,6vw,84px)!important}
+.hero{padding-block:clamp(58px,8vw,112px)!important}
+h1{font-size:clamp(2.15rem,5vw,4.35rem)!important;line-height:1.08!important;letter-spacing:-.035em!important;margin-top:0}
+h2{font-size:clamp(1.65rem,3.5vw,2.65rem)!important;line-height:1.16!important;letter-spacing:-.025em!important}
+h3{font-size:clamp(1.15rem,2.1vw,1.55rem)!important;line-height:1.25!important}
+h4{font-size:clamp(1.02rem,1.5vw,1.2rem)!important;line-height:1.35!important}
+p,li{max-width:75ch}
+p{margin-block:.65em 1em}
+button,.btn,a.button,input[type=submit],input[type=button]{min-height:44px;padding:11px 20px!important;font-size:.92rem!important;line-height:1.25!important}
+input,select,textarea{width:100%;max-width:100%;min-height:44px;padding:10px 13px!important;font:inherit!important}
+textarea{min-height:120px;resize:vertical}
+.card,.service-card,.tool-card,.property-card,.listing-card,.material-card,.feature-card,.resource-card,.content-card,.panel,.box,.stat-card,.step,.feature,.listing,.notice,.quick,.result,.filters,.featurebar,.agency-brand,.toc,.note,.callout,.section-title,.empty,.copy,.source,.field,.tablewrap,.stats,.stat,.purpose-tab,.tab,.chip,.band{min-width:0;max-width:100%;border-radius:12px!important;padding:clamp(16px,2.2vw,26px)!important}
+.grid,.cards,.card-grid,.services-grid,.tools-grid,.property-grid,.materials-grid,.features-grid,.listings-grid,.resource-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:clamp(14px,2vw,24px)}
+table{width:100%;max-width:100%;border-collapse:collapse}
+.tablewrap{overflow-x:auto}
+th,td{padding:11px 13px!important;vertical-align:top}
+header,nav,.navbar,.site-header{max-width:100%;z-index:1000}
+footer{padding:32px 24px!important}
+@media(max-width:900px){
+ .container,.wrap,.wrapper,.shell,.page-wrap,.page-container,.content-wrap,.main-wrap,.inner,.section-inner,.section-container,.layout,.site-container{width:calc(100% - 36px)!important}
+ .section,.section-wrap,.page-section{padding-block:42px!important}
+}
+@media(max-width:600px){
+ html{font-size:15px!important}
+ body{font-size:15px!important;line-height:1.6!important}
+ .container,.wrap,.wrapper,.shell,.page-wrap,.page-container,.content-wrap,.main-wrap,.inner,.section-inner,.section-container,.layout,.site-container{width:calc(100% - 28px)!important}
+ .hero{padding:54px 0!important}
+ h1{font-size:clamp(2rem,9vw,2.8rem)!important}
+ h2{font-size:clamp(1.5rem,7vw,2rem)!important}
+ .section,.section-wrap,.page-section{padding-block:34px!important}
+ .card,.service-card,.tool-card,.property-card,.listing-card,.material-card,.feature-card,.resource-card,.content-card,.panel,.box,.stat-card,.step,.feature,.listing,.notice,.quick,.result,.filters,.featurebar,.agency-brand,.toc,.note,.callout,.section-title,.empty,.copy,.source,.field,.tablewrap,.stats,.stat,.purpose-tab,.tab,.chip,.band{padding:16px!important}
+ button,.btn,a.button,input[type=submit],input[type=button]{min-height:44px;padding:10px 15px!important}
+ table{font-size:.88rem}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}}
