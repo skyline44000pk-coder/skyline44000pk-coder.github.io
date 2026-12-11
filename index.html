@@ -1845,6 +1845,56 @@ const container=root.querySelector('.sx-container'),portal=root.querySelector('.
 const labels=['Roof & plant coordination','Mechanical and electrical services','Façade and envelope systems','Interior planning and finishes','Structural frame coordination'];root.querySelectorAll('.sx-building button').forEach(btn=>btn.addEventListener('click',()=>{root.querySelectorAll('.sx-building button').forEach(x=>x.classList.remove('selected'));btn.classList.add('selected');const n=+btn.dataset.level;root.querySelector('#sx-level-title').textContent='LEVEL '+String(n).padStart(2,'0');root.querySelector('#sx-level-desc').textContent=labels[(n-1)%labels.length]+'. Explore the planned coordination and delivery details for this level.'}));
 let ticking=false;function scrollTruck(){if(ticking)return;ticking=true;requestAnimationFrame(()=>{const box=root.querySelector('.sx-road-panel').getBoundingClientRect();const progress=Math.max(0,Math.min(1,(innerHeight-box.top)/(innerHeight+box.height)));const truck=root.querySelector('.sx-truck');truck.style.transform='translateX('+(-12+progress*24)+'px)';ticking=false})}addEventListener('scroll',scrollTruck,{passive:true});scrollTruck();updateTimeline(1);
 })();
-</script></body></html>
+</script>
+<style id="skyline-homepage-final-section-enforcement">
+/* Final homepage section enforcement: charcoal / black / steel / orange */
+html body main .hero,html body main .hero .wrap{background-color:#0b0f13!important;color:#e7ebef!important}
+html body main .hero .eyebrow,html body main .hero .eyebrow *{color:#ff9148!important}
+html body main .hero h1,html body main .hero h1 span{color:#d5dce2!important}
+html body main .hero p{color:#c0c9d1!important}
+html body main .sx-experience,html body main .sx-experience .sx-services{background:#0b0f13!important;color:#e7ebef!important}
+html body main .sx-experience .sx-head h2,html body main .sx-experience .sx-head h2 em,html body main .sx-experience .sx-machine-copy h3,html body main .sx-experience .sx-road-top h3,html body main .sx-experience .sx-portal h3{color:#d0d7dd!important}
+html body main .sx-experience .sx-head p,html body main .sx-experience .sx-machine-copy p,html body main .sx-experience .sx-portal p,html body main .sx-experience .sx-level-info p{color:#bdc6ce!important}
+html body main .sx-experience .sx-kicker,html body main .sx-experience .sx-index,html body main .sx-experience .sx-day small,html body main .sx-experience .sx-day strong,html body main .sx-experience .sx-level-info strong{color:#ff9148!important}
+html body main .sx-experience .sx-hero-machine,html body main .sx-experience .sx-portal,html body main .sx-experience .sx-building-wrap,html body main .sx-experience .sx-timeline-visual{background:#151c23!important;border-color:#596570!important}
+html body main .sx-experience .sx-road-panel{background:#1b232b!important;color:#d5dce2!important}
+html body main .sx-experience .sx-road-top{background:#1b232b!important}
+html body main .sx-experience .sx-road{background:#10161c!important;color:#ff9a52!important}
+html body main .sx-experience .sx-phase{background:#202a33!important;color:#e7ebef!important;border-color:#596570!important}
+html body main .sx-experience .sx-phase strong{color:#d5dce2!important}
+html body main .sx-experience .sx-phase small,html body main .sx-experience .sx-day span{color:#b8c2cb!important}
+html body main .sx-experience .sx-phase.active{background:#303a43!important;border-color:#ff9148!important}
+html body main .sx-experience .sx-building-wrap{background:#151c23!important}
+html body main .sx-experience .sx-building button{background:#202a33!important;color:#d5dce2!important;border-color:#65717c!important}
+html body main .sx-experience .sx-building button.selected,html body main .sx-experience .sx-building button:hover{background:#f47721!important;color:#11161b!important}
+html body main .sx-experience .sx-service-grid{border-color:#596570!important}
+html body main .sx-experience .sx-service-grid a{background:#151c23!important;color:#d5dce2!important;border-color:#596570!important}
+html body main .sx-experience .sx-service-grid a b,html body main .sx-experience .sx-service-grid a span{color:#ff9148!important}
+html body main .sx-experience .sx-service-grid a strong{color:#e2e7eb!important}
+html body main #skyline-feature-hub{background:#0d1116!important;color:#e7ebef!important;border-color:#596570!important}
+html body main #skyline-feature-hub .section-head h2{color:#d0d7dd!important}
+html body main #skyline-feature-hub .section-head p{color:#bdc6ce!important}
+html body main #skyline-feature-hub .hub-card{background:#1b232b!important;color:#e7ebef!important;border:1px solid #596570!important}
+html body main #skyline-feature-hub .hub-card h3{color:#d5dce2!important}
+html body main #skyline-feature-hub .hub-card p{color:#bdc6ce!important}
+html body main #skyline-feature-hub .hub-card .hub-no,html body main #skyline-feature-hub .hub-card .hub-icon{color:#ff9148!important}
+html body main .skyline-construction-film{background:#0b0f13!important;color:#e7ebef!important;border-color:#596570!important}
+html body main .skyline-construction-film .cia-heading h2{color:#d0d7dd!important}
+html body main .skyline-construction-film .cia-heading p{color:#bdc6ce!important}
+html body main .skyline-construction-film .cia-heading .scf-kicker{color:#ff9148!important}
+html body main .skyline-construction-film .cia-card{background:#1b232b!important;color:#e7ebef!important;border:1px solid #596570!important}
+html body main .skyline-construction-film .cia-card h3{color:#d5dce2!important}
+html body main .skyline-construction-film .cia-card p{color:#bdc6ce!important}
+html body main .skyline-construction-film .cia-card .scf-kicker,html body main .skyline-construction-film .cia-card .scf-credit{color:#ff9a52!important}
+html body main .services,html body main #materials,html body main .faq,html body main .contact{background:#11171d!important;color:#e7ebef!important}
+html body main .section-head h2,html body main .contact h2{color:#d0d7dd!important}
+html body main .section-head p,html body main .faq p,html body main .contact p{color:#bdc6ce!important}
+html body main .service,html body main .material,html body main .faq-list details,html body main .contact-box,html body main .contact-details{background:#1b232b!important;color:#e7ebef!important;border-color:#596570!important}
+html body main .service h3,html body main .material b,html body main .faq-list summary{color:#d5dce2!important}
+html body main .service p,html body main .material span,html body main .faq-list details p{color:#bdc6ce!important}
+html body main .contact label,html body main .contact .form-note{color:#c4cdd5!important}
+html body main .contact input,html body main .contact select,html body main .contact textarea{background:#10161c!important;color:#edf1f4!important;border-color:#65717c!important}
+</style>
+</body></html>
 
 <!-- SKYLINE Pages publish refresh: 2026-12-09 -->
