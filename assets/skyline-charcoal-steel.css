@@ -105,3 +105,18 @@ html body footer a,html body .footer a,html body footer p,html body .footer p,ht
 html body #skyline-feature-hub.feature-hub{background:#F0F5F1!important;color:#26332E!important;border-color:#DCE4DF!important}
 html body #skyline-feature-hub.feature-hub .section-head h2,html body #skyline-feature-hub.feature-hub .section-head p,html body #skyline-feature-hub.feature-hub .feature-hub-grid>.hub-card h3,html body #skyline-feature-hub.feature-hub .feature-hub-grid>.hub-card span{color:#26332E!important}
 html body #skyline-feature-hub.feature-hub .feature-hub-grid>.hub-card{background:#FFFFFF!important;color:#26332E!important;border-color:#DCE4DF!important}
+
+/* SITE-WIDE PEARL + EMERALD NORMALIZATION — 12 DEC 2026 */
+:root{--navy:#15352D!important;--navy2:#EAF3EE!important;--gold:#C5A46D!important;--gold2:#D8BD91!important;--paper:#F8FAF8!important;--cream:#F8FAF8!important;--ink:#26332E!important;--muted:#66736D!important;--line:#DCE4DF!important;--primary:#087A55!important;--secondary:#EAF3EE!important}
+html,body{background:#F8FAF8!important;color:#26332E!important}
+body :where(.hero,.hero-section,.hero-content,.page-hero,.inner-hero,.main-hero,.banner,.intro,.intro-section,.about,.about-section,.why,.why-us,.cta,.cta-section,.contact-hero,.top-banner,.feature-band,.dark-section,.dark-panel,.nav-wrap,.topbar,.navbar,header){background-color:#EDF4EF!important;color:#26332E!important;border-color:#DCE4DF!important}
+body :where(.hero,.hero-section,.hero-content,.page-hero,.inner-hero,.main-hero,.banner,.intro,.intro-section,.about,.about-section,.why,.why-us,.cta,.cta-section,.contact-hero,.top-banner,.feature-band,.dark-section,.dark-panel,.nav-wrap,.topbar,.navbar,header) :where(h1,h2,h3,h4,p,span,b,strong,small,li,a,label){color:#26332E!important;text-shadow:none!important}
+body :where(.hero,.hero-section,.page-hero,.inner-hero,.main-hero,.banner,.intro,.about,.why,.cta,.cta-section) :where(.eyebrow,.kicker,.tag,.label){color:#087A55!important}
+body :where(.card,.service-card,.service,.hub-card,.feature-card,.material-card,.tool-card,.property-card,.listing-card,.resource-card,.panel,.box,.tile,.item-card,.department-card,.calculator,.calculator-card,.form-panel,.content-panel,.info-card,.faq-item,.step-card){background:#FFFFFF!important;color:#26332E!important;border-color:#DCE4DF!important}
+body :where(.card,.service-card,.service,.hub-card,.feature-card,.material-card,.tool-card,.property-card,.listing-card,.resource-card,.panel,.box,.tile,.item-card,.department-card,.calculator,.calculator-card,.form-panel,.content-panel,.info-card,.faq-item,.step-card) :where(h1,h2,h3,h4,b,strong){color:#26332E!important}
+body :where(.card,.service-card,.service,.hub-card,.feature-card,.material-card,.tool-card,.property-card,.listing-card,.resource-card,.panel,.box,.tile,.item-card,.department-card,.calculator,.calculator-card,.form-panel,.content-panel,.info-card,.faq-item,.step-card) :where(p,span,small,li,label){color:#66736D!important}
+body :where(.btn,.button,.primary,.primary-btn,.cta-button,.submit-btn,.nav-cta,a.btn,button,input[type=submit]){background:#087A55!important;color:#FFFFFF!important;border-color:#087A55!important}
+body :where(.secondary,.outline,.btn-outline,.button-outline){background:transparent!important;color:#087A55!important;border-color:#087A55!important}
+body :where(input,select,textarea){background:#FFFFFF!important;color:#26332E!important;border-color:#C9D5CE!important}
+body :where(footer,.footer,.site-footer){background:#15352D!important;color:#F4F8F5!important}
+body :where(footer,.footer,.site-footer) :where(a,p,span,b,strong,small){color:#F4F8F5!important}
