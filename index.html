@@ -1067,6 +1067,11 @@ html{scroll-behavior:smooth}
 @media(max-width:850px){#skyline-3d-stage{right:-8%;top:6%;width:65%;height:82%;opacity:.48}}
 @media(max-width:650px){#skyline-3d-stage{right:-16%;top:2%;width:78%;height:60%;opacity:.27}#skyline-3d-stage canvas{mask-image:linear-gradient(to left,black 45%,transparent 100%)}}
 @media(prefers-reduced-motion:reduce){.brand img{transition:none}}
+
+#skyline-3d-stage.sx-3d-fallback{background:radial-gradient(ellipse at 60% 45%,rgba(201,164,92,.16),transparent 60%),linear-gradient(135deg,transparent 20%,rgba(16,45,67,.18));}
+#skyline-3d-stage.sx-3d-fallback:before{content:"";position:absolute;left:18%;bottom:7%;width:18%;height:48%;border:2px solid #c9a45c;background:repeating-linear-gradient(0deg,transparent 0 24px,rgba(230,201,134,.7) 25px 27px),linear-gradient(90deg,#102d43,#31536a);box-shadow:115px -72px 0 -10px #17364e,115px -72px 0 -7px #c9a45c,225px -18px 0 -8px #102d43,225px -18px 0 -5px #c9a45c;opacity:.9}
+#skyline-3d-stage.sx-3d-fallback:after{content:"";position:absolute;right:8%;top:16%;width:78%;height:7px;background:linear-gradient(90deg,#8d7448,#e6c986,#8d7448);transform:rotate(-5deg);transform-origin:right center;box-shadow:0 10px 0 -3px rgba(230,201,134,.7)}
+@media(max-width:650px){#skyline-3d-stage.sx-3d-fallback{opacity:.35!important}}
 </style>
 
 <script type="module">
@@ -1152,7 +1157,7 @@ html{scroll-behavior:smooth}
   const reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const tick=()=>{if(!reduced){group.rotation.y+=(pointerX+Math.sin(performance.now()*.00022)*.055-group.rotation.y)*.018;group.rotation.x+=(-pointerY-group.rotation.x)*.018;ring.rotation.z+=.0018;ring2.rotation.y-=.0012;movingCranes.forEach((crane,i)=>{crane.rotation.y=Math.sin(performance.now()*.00032+i*1.8)*.13});dustMesh.rotation.y+=.0005}renderer.render(scene,camera);if(!reduced)requestAnimationFrame(tick)};
   tick();
- }catch(err){host.style.opacity='.12';console.warn('SKYLINE 3D scene unavailable; continuing with lightweight design.',err)}
+ }catch(err){host.classList.add('sx-3d-fallback');console.warn('SKYLINE 3D scene unavailable; using the CSS construction-scene fallback.',err)}
 })();
 </script>
 
@@ -1723,7 +1728,7 @@ section{scroll-margin-top:90px}
 const range=root.querySelector('.sx-progress'),day=root.querySelector('#sx-day-count'),caption=root.querySelector('#sx-phase-caption'),tower=root.querySelector('.sx-site-tower');
 const phases=[{day:1,title:'PHASE 01 — PLANNING & DESIGN',height:18},{day:160,title:'PHASE 02 — FOUNDATION & STRUCTURE',height:38},{day:360,title:'PHASE 03 — CONSTRUCTION & FINISHES',height:66},{day:640,title:'PHASE 04 — INSPECTION & HANDOVER',height:88}];
 function updateTimeline(v){range.value=v;day.textContent=String(v).padStart(3,'0');let p=phases[0];phases.forEach(x=>{if(v>=x.day)p=x});caption.textContent=p.title;tower.style.height=p.height+'%';root.querySelectorAll('.sx-phase').forEach((b,i)=>b.classList.toggle('active',phases[i]===p))}
-range.addEventListener('input',e=>updateTimeline(+e.target.value));root.querySelectorAll('.sx-phase').forEach((b,i)=>b.addEventListener('click',()=>updateTimeline(phases[i].day)));
+range.addEventListener('input',e=>updateTimeline(+e.target.value));root.querySelectorAll('.sx-phase').forEach((b,i)=>b.addEventListener('click',()=>updateTimeline(phases[i].day)));const initialFloor=root.querySelector('.sx-building button[data-level="07"]');if(initialFloor)initialFloor.classList.add('selected');
 const container=root.querySelector('.sx-container'),portal=root.querySelector('.sx-portal-btn');portal.addEventListener('click',()=>{const open=container.classList.toggle('open');portal.setAttribute('aria-expanded',String(open));portal.innerHTML=open?'CLOSE THE PORTAL <b>−</b>':'OPEN THE CONTAINER <b>＋</b>'});
 const labels=['Roof & plant coordination','Mechanical and electrical services','Façade and envelope systems','Interior planning and finishes','Structural frame coordination'];root.querySelectorAll('.sx-building button').forEach(btn=>btn.addEventListener('click',()=>{root.querySelectorAll('.sx-building button').forEach(x=>x.classList.remove('selected'));btn.classList.add('selected');const n=+btn.dataset.level;root.querySelector('#sx-level-title').textContent='LEVEL '+String(n).padStart(2,'0');root.querySelector('#sx-level-desc').textContent=labels[(n-1)%labels.length]+'. Explore the planned coordination and delivery details for this level.'}));
 let ticking=false;function scrollTruck(){if(ticking)return;ticking=true;requestAnimationFrame(()=>{const box=root.querySelector('.sx-road-panel').getBoundingClientRect();const progress=Math.max(0,Math.min(1,(innerHeight-box.top)/(innerHeight+box.height)));const truck=root.querySelector('.sx-truck');truck.style.transform='translateX('+(-12+progress*24)+'px)';ticking=false})}addEventListener('scroll',scrollTruck,{passive:true});scrollTruck();updateTimeline(1);
