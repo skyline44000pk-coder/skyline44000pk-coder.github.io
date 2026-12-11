@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="t d">
+<title id="t">SKYLINE Emerald and Gold Emblem</title><desc id="d">Metallic emerald S monogram rising around architectural towers with champagne-gold and silver detailing.</desc>
+<defs>
+ <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#DCC18B"/><stop offset=".32" stop-color="#A77B37"/><stop offset=".55" stop-color="#F0D9A7"/><stop offset="1" stop-color="#8C642B"/></linearGradient>
+ <linearGradient id="e" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#16A879"/><stop offset=".48" stop-color="#087A55"/><stop offset="1" stop-color="#06442F"/></linearGradient>
+ <linearGradient id="s" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F7FAF8"/><stop offset=".45" stop-color="#AEBDB5"/><stop offset="1" stop-color="#60756B"/></linearGradient>
+ <filter id="sh" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="8"/></filter>
+</defs>
+<ellipse cx="256" cy="448" rx="172" ry="24" fill="#15352D" opacity=".12" filter="url(#sh)"/>
+<g stroke-linejoin="round">
+ <path d="M103 367V188l54-44v223z" fill="url(#e)" stroke="url(#g)" stroke-width="7"/>
+ <path d="M169 367V92l62-52v327z" fill="url(#s)" stroke="url(#g)" stroke-width="7"/>
+ <path d="M244 367V125l65-57v299z" fill="url(#e)" stroke="url(#g)" stroke-width="7"/>
+ <path d="M322 367V172l57-46v241z" fill="url(#s)" stroke="url(#g)" stroke-width="7"/>
+ <g stroke="#DCC18B" stroke-width="4" opacity=".8"><path d="M117 220h27m-27 31h27m-27 31h27m-27 31h27M185 131h31m-31 34h31m-31 34h31m-31 34h31m-31 34h31m-31 34h31M260 163h34m-34 34h34m-34 34h34m-34 34h34m-34 34h34M337 209h27m-27 31h27m-27 31h27m-27 31h27"/></g>
+ <path d="M83 325c56-68 115-104 183-103 58 1 99 29 161 91-49-22-86-28-124-20-53 12-91 50-145 75-29 13-57 19-87 15 26-14 45-31 58-49" fill="url(#e)" stroke="url(#g)" stroke-width="10"/>
+ <path d="M98 352c56-9 99-45 141-69 59-35 105-37 170-14" fill="none" stroke="url(#s)" stroke-width="9" stroke-linecap="round"/>
+ <path d="M91 390h330" stroke="url(#g)" stroke-width="8" stroke-linecap="round"/>
+</g>
+</svg>
