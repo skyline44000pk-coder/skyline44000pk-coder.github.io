@@ -200,3 +200,37 @@ html body .sk-home-hero{position:relative!important;overflow:hidden!important;mi
 
 /* Replace legacy logo image across all shared brand headers */
 header .brand img,.brand img[src*="skyline-logo"]{content:url("/assets/skyline-emerald-gold.svg")!important;object-fit:contain!important;background:transparent!important;border:0!important}
+
+
+/* FINAL SITE-WIDE PEARL / EMERALD NORMALIZATION — DEC 2026 */
+:root{--brand:#087A55;--accent:#087A55;--gold:#C5A46D;--ink:#26332E;--muted:#66736D;--paper:#F8FAF8;--line:#DCE4DF}
+html,body{background:#F8FAF8!important;color:#26332E!important}
+body{font-family:"DM Sans",Arial,sans-serif!important}
+body :where(h1,h2,h3,h4,h5,h6){color:#26332E}
+body :where(p,li,label,small,figcaption,dd,dt){color:#59675F}
+body :where(input,select,textarea){background:#fff!important;color:#26332E!important;border:1px solid #C8D6CD!important}
+body :where(input,select,textarea)::placeholder{color:#87948C!important;opacity:1}
+body :where(header,.site-header,.navbar,.topbar,.mobile-menu,.links.open){background:#fff!important;color:#26332E!important;border-color:#DCE4DF!important}
+body :where(header a,.site-header a,.navbar a,.topbar a){color:#26332E!important}
+body :where(.brand img){display:none!important}
+body :where(.brand,.brand-wordmark){display:flex!important;align-items:center!important;text-decoration:none!important}
+body :where(.brand-wordmark strong,.brand strong){font-family:"Manrope","Arial",sans-serif!important;font-size:clamp(20px,2vw,26px)!important;font-weight:900!important;letter-spacing:-1.15px!important;color:#087A55!important;line-height:1!important}
+body :where(.brand-accent){color:#C5A46D!important}
+body :where(.brand small,.brand-wordmark small){display:none!important}
+body :where(.btn,.button,button[type=submit],.nav-cta){background:#087A55!important;color:#fff!important;border:1px solid #087A55!important}
+body :where(.btn:hover,.button:hover,button[type=submit]:hover,.nav-cta:hover){background:#075D43!important;color:#fff!important}
+body :where(.card,.service,.hub-card,.panel,.tool-card,.property-card,.listing-card,.faq-list details){background:#fff!important;color:#26332E!important;border-color:#DCE4DF!important}
+body :where(.card h1,.card h2,.card h3,.service h3,.hub-card h3,.tool-card h3){color:#173F32!important}
+body :where(.card p,.service p,.hub-card p,.tool-card p){color:#66736D!important}
+body :where(.hero,.page-hero,.banner,.cta-section,.skyline-start){background-color:#EDF4EF!important;color:#26332E!important}
+body :where(.hero h1,.hero h2,.hero h3,.page-hero h1,.page-hero h2){color:#173F32!important}
+body :where(.hero p,.page-hero p){color:#53665B!important}
+body :where(.eyebrow,.kicker,.section-kicker,.section-label){color:#087A55!important}
+body :where(footer,.footer){background:#173F32!important;color:#F8FAF8!important}
+body :where(footer p,footer li,footer small,.footer p,.footer li,.footer small){color:#DCE8E0!important}
+body :where(footer a,.footer a){color:#E7CFA2!important}
+@media(max-width:700px){
+ body :where(.brand-wordmark strong,.brand strong){font-size:21px!important}
+ body :where(.links.open){background:#fff!important}
+ body :where(.links.open a){color:#26332E!important}
+}
