@@ -715,23 +715,11 @@ body main a:not(.btn):not(.button){color:var(--sk-deep)}
 @media(max-width:760px){body>header{margin:7px 8px;border-radius:13px}body>header .nav{height:64px}body>header .nav-cta{display:none!important}#home.sk-home-hero{padding:24px 0 34px!important}#home .sk-hero-grid{grid-template-columns:1fr!important;gap:14px!important}#home .sk-hero-copy{padding:24px 0 8px!important}#home h1{font-size:clamp(35px,9vw,48px)!important}#home .sk-hero-visual{min-height:300px!important}#home .sk-hero-image-frame{inset:0 0 5% 0!important}#home .sk-floating-note{right:0!important;bottom:0!important;padding:11px 13px!important}#home .sk-floating-note strong,#home .sk-floating-note span{font-size:9px!important}#home .sk-ai-prompt{align-items:flex-start;flex-direction:column}#services .sk-five-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}#services .sk-service-card{min-height:280px!important}}
 @media(max-width:420px){#services .sk-five-grid{grid-template-columns:1fr!important}#services .sk-service-card{min-height:0!important}#services .sk-service-card .photo{height:170px!important}}
 </style>
-<style id="skyline-user-logo">
-.sk-logo-lockup{display:flex!important;align-items:center!important;gap:9px!important;text-decoration:none!important;flex-shrink:0}
-.sk-logo-emblem{width:43px!important;height:43px!important;object-fit:contain!important;border-radius:8px!important;mix-blend-mode:multiply}
-.sk-logo-type{display:flex;flex-direction:column;line-height:1}
-.sk-logo-type strong{font-family:Georgia,serif;font-size:23px;letter-spacing:.4px;color:#075B40!important}
-.sk-logo-type small{font-size:8px;font-weight:800;letter-spacing:.35px;color:#52635A!important;margin-top:4px}
-.sk-footer-brand{display:inline-flex;align-items:center;gap:10px}
-.sk-footer-brand img{width:44px;height:44px;object-fit:contain;border-radius:7px;mix-blend-mode:multiply}
-.sk-footer-brand span{display:flex;flex-direction:column;gap:3px}
-.sk-footer-brand small{font-size:11px;color:#647069}
-@media(max-width:760px){.sk-logo-emblem{width:36px!important;height:36px!important}.sk-logo-type strong{font-size:19px}.sk-logo-type small{font-size:7px}}
-</style>
 </head>
 <body>
 <div class="topbar"><div class="wrap"><span>ISLAMABAD & RAWALPINDI · PAKISTAN</span><span>Call / WhatsApp: <a href="tel:+923139826270">+92 313 9826270</a></span></div></div>
 <header><div class="wrap nav">
-<a class="brand sk-logo-lockup" href="#home" aria-label="SKYLINE home"><img class="sk-logo-emblem" src="/assets/skyline-logo-emblem.jpg" alt="SKYLINE rising skyline emblem"><span class="sk-logo-type"><strong>SKYLINE</strong><small>CONSTRUCTION &amp; TRADING</small></span></a>
+<a class="brand" href="#home" aria-label="SKYLINE home"><img class="brand-wordmark" src="/assets/skyline-wordmark.svg" alt="SKYLINE Construction & Trading" width="190" height="36"></a>
 <nav class="links" id="navlinks"><a href="#home">Home</a><a href="#services">Services</a><a href="#construction-in-action">Projects</a><a href="#materials">Trading &amp; Materials</a><a href="#about">About</a><a href="resources.html">Insights</a></nav>
 <a class="nav-cta skyline-channel-cta" href="#contact">Get Consultation</a><a class="nav-cta skyline-ai-nav" href="https://whatsapp.com/channel/0029VbDsOAG96H4TxhWKRo0v" target="_blank" rel="noopener noreferrer">Follow WhatsApp Channel</a><button class="menu" aria-label="Open menu" onclick="document.getElementById('navlinks').classList.toggle('open')">☰</button>
 </div></header>
@@ -947,7 +935,7 @@ body main a:not(.btn):not(.button){color:var(--sk-deep)}
 
 <section class="skyline-ai-invite" aria-label="Ask Skyline AI"><div class="wrap"><div><span class="ai-kicker">YOUR DIGITAL HELPDESK</span><h2>Have a question? <em>Ask SKYLINE AI.</em></h2><p>Get help with construction, materials, property, calculations and general questions in English or Urdu.</p></div><button type="button" onclick="window.document.getElementById('skyline-ai-launcher') && window.document.getElementById('skyline-ai-launcher').click()">✦ Open Ask SKYLINE AI</button></div></section>
 <section class="skyline-community-bar" aria-label="SKYLINE community"><div class="wrap"><div><span class="community-kicker">STAY CONNECTED</span><h2>Follow the SKYLINE community.</h2><p>Get construction updates, material information and project highlights.</p></div><a href="https://whatsapp.com/channel/0029VbDsOAG96H4TxhWKRo0v" target="_blank" rel="noopener noreferrer">Join our WhatsApp Channel ↗</a></div></section>
-<footer class="footer"><div class="wrap"><span class="sk-footer-brand"><img src="/assets/skyline-logo-emblem.jpg" alt="SKYLINE logo"><span><b>SKYLINE CONSTRUCTION &amp; TRADING</b><small>Building with confidence.</small></span></span><span><a href="marketplace.html">Free Property Marketplace</a> · <a href="resources.html">Construction Resource Centre</a> · <a href="public-tools.html">Free Public Tools</a> · <a href="pakistan-guide.html">Pakistan Guide</a> · <a href="government-services.html">Official Government Links</a> · <a href="property-tax.html">Property Tax</a> · <a href="mailto:skyline44000.pk@gmail.com">Email us</a></span><span>© <span id="year"></span> SKYLINE. All rights reserved.</span></div></footer>
+<footer class="footer"><div class="wrap"><span><b>SKYLINE CONSTRUCTION & TRADING</b> · Building with confidence.</span><span><a href="marketplace.html">Free Property Marketplace</a> · <a href="resources.html">Construction Resource Centre</a> · <a href="public-tools.html">Free Public Tools</a> · <a href="pakistan-guide.html">Pakistan Guide</a> · <a href="government-services.html">Official Government Links</a> · <a href="property-tax.html">Property Tax</a> · <a href="mailto:skyline44000.pk@gmail.com">Email us</a></span><span>© <span id="year"></span> SKYLINE. All rights reserved.</span></div></footer>
 <script>document.getElementById('year').textContent=new Date().getFullYear();
 if('serviceWorker' in navigator){window.addEventListener('load',()=>navigator.serviceWorker.register('/sw.js').catch(()=>{}));}
 let installPrompt=null;const installBar=document.getElementById('appInstallBar');const installBtn=document.getElementById('installAppBtn');const dismissInstall=document.getElementById('dismissInstall');window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();installPrompt=e;installBar.style.display='flex';});installBtn.addEventListener('click',async()=>{if(!installPrompt)return;installPrompt.prompt();await installPrompt.userChoice;installPrompt=null;installBar.style.display='none';});dismissInstall.addEventListener('click',()=>installBar.style.display='none');window.addEventListener('appinstalled',()=>installBar.style.display='none');
