@@ -69,3 +69,7 @@ html{scroll-padding-top:100px}
 a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--skyline-gold)!important;outline-offset:3px}
 @media(max-width:850px){body :where(.links.open,.mobile-menu){background:var(--skyline-emerald-dark)!important;color:#fff!important}body :where(.links.open a,.mobile-menu a){color:#fff!important}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
+
+/* Wordmark sizing: preserve the clean horizontal text logo in every header. */
+body :where(.brand img,.logo img,.site-logo img){width:160px!important;height:52px!important;max-width:42vw!important;object-fit:contain!important;border:0!important;border-radius:0!important;padding:0!important}
+@media(max-width:540px){body :where(.brand img,.logo img,.site-logo img){width:128px!important;height:42px!important;max-width:40vw!important}}
