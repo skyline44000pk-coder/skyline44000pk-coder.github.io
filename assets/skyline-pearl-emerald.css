@@ -117,3 +117,45 @@ img,video,iframe{max-width:100%}
  body{overflow-x:hidden}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
+
+
+/* FINAL GLOBAL CONTRAST PASS — Pearl White & Emerald */
+html body{background:#F8F7F2!important;color:#292D2B!important}
+html body main{color:#292D2B!important}
+html body main :is(h1,h2,h3,h4,h5,h6,.page-title,.section-title){color:#075B40!important;-webkit-text-fill-color:#075B40!important;opacity:1!important;text-shadow:none!important}
+html body main :is(p,li,label,small,figcaption,dd,dt,td,th,legend,summary){color:#46554E!important;-webkit-text-fill-color:#46554E!important;opacity:1!important}
+html body main :is(span,strong,b,em){opacity:1!important}
+html body main :is(.card,.service,.service-card,.hub-card,.material,.material-card,.panel,.tool-card,.property-card,.listing-card,.resource-card,.feature-card,.content-card,.article-card,.contact-box,.form-card,.calculator-card,.result-card,.stat-card,.step,.feature,.listing,.notice,.quick,.result,.filters,details){background:#fff!important;color:#292D2B!important;border-color:#D7DDDA!important}
+html body main :is(.card,.service,.service-card,.hub-card,.material,.material-card,.panel,.tool-card,.property-card,.listing-card,.resource-card,.feature-card,.content-card,.article-card,.contact-box,.form-card,.calculator-card,.result-card,.stat-card,.step,.feature,.listing,.notice,.quick,.result,.filters,details) :is(h1,h2,h3,h4,h5,h6,strong,b,span){color:#075B40!important;-webkit-text-fill-color:#075B40!important}
+html body main :is(.card,.service,.service-card,.hub-card,.material,.material-card,.panel,.tool-card,.property-card,.listing-card,.resource-card,.feature-card,.content-card,.article-card,.contact-box,.form-card,.calculator-card,.result-card,.stat-card,.step,.feature,.listing,.notice,.quick,.result,.filters,details) :is(p,li,small,label){color:#46554E!important;-webkit-text-fill-color:#46554E!important}
+html body main :is(button,.btn,.button,a.button,input[type=submit],input[type=button]){background:#087A55!important;color:#fff!important;-webkit-text-fill-color:#fff!important;border-color:#087A55!important;opacity:1!important;text-shadow:none!important}
+html body main :is(button,.btn,.button,a.button,input[type=submit],input[type=button]) :is(span,strong,b,small){color:inherit!important;-webkit-text-fill-color:currentColor!important}
+html body main :is(.btn.outline,.btn.secondary,.button.secondary,.btn-outline,.outline-button){background:#fff!important;color:#075B40!important;-webkit-text-fill-color:#075B40!important;border:1px solid #087A55!important}
+html body main :is(input,select,textarea){background:#fff!important;color:#292D2B!important;-webkit-text-fill-color:#292D2B!important;border:1px solid #AEBDB4!important;opacity:1!important}
+html body main :is(input,textarea)::placeholder{color:#758179!important;-webkit-text-fill-color:#758179!important;opacity:1!important}
+html body :is(header,.site-header,.navbar){background:#fff!important;color:#292D2B!important}
+html body :is(header,.site-header,.navbar) :is(a,span,strong,b,small){color:#292D2B!important;-webkit-text-fill-color:#292D2B!important}
+html body :is(.topbar,.top,.announcement-bar,footer,.footer){background:#075B40!important;color:#fff!important}
+html body :is(.topbar,.top,.announcement-bar,footer,.footer) :is(h1,h2,h3,h4,h5,h6,p,li,span,strong,b,small,a){color:#fff!important;-webkit-text-fill-color:#fff!important}
+html body :is(.hero,.page-hero,.banner,.callout,.cta-section,.skyline-start) :is(h1,h2,h3,h4,p,li,small){color:#075B40!important;-webkit-text-fill-color:#075B40!important}
+html body :is(.dark,.dark-section,.dark-panel,.hero-dark,.bg-dark,[data-theme=dark]) :is(h1,h2,h3,h4,h5,h6,p,li,label,small,span,strong,b,a){color:#F8F7F2!important;-webkit-text-fill-color:#F8F7F2!important}
+html body .sx-experience{background:linear-gradient(180deg,#10231e 0%,#142b24 48%,#0d1c18 100%)!important;color:#F8F7F2!important}
+html body .sx-experience :is(h1,h2,h3,h4,h5,h6){color:#F8F7F2!important;-webkit-text-fill-color:#F8F7F2!important}
+html body .sx-experience :is(p,li,label,small,span,strong,b){color:#D5E1DA!important;-webkit-text-fill-color:#D5E1DA!important}
+html body .sx-experience .sx-kicker,html body .sx-experience .sx-index,html body .sx-experience .sx-day strong,html body .sx-experience .sx-level-info strong{color:#D9BD83!important;-webkit-text-fill-color:#D9BD83!important}
+html body .sx-experience .sx-road-panel,html body .sx-experience .sx-road-top{background:#F8F7F2!important}
+html body .sx-experience .sx-road-top :is(h1,h2,h3,h4,p,span,small){color:#075B40!important;-webkit-text-fill-color:#075B40!important}
+html body .sx-experience .sx-road{background:#075B40!important}
+html body .sx-experience .sx-road span{color:#F0DDB6!important;-webkit-text-fill-color:#F0DDB6!important}
+html body .sx-experience .sx-phase{background:#203D32!important;border-color:#648073!important}
+html body .sx-experience .sx-phase :is(strong,small,b){color:#F8F7F2!important;-webkit-text-fill-color:#F8F7F2!important}
+html body .sx-experience .sx-phase.active{background:#28513F!important;border-color:#D9BD83!important}
+html body .sx-experience .sx-building button{background:#F8F7F2!important;color:#075B40!important;-webkit-text-fill-color:#075B40!important}
+html body .sx-experience .sx-building button.selected{background:#087A55!important;color:#fff!important;-webkit-text-fill-color:#fff!important}
+html body .sx-experience .sx-portal-btn{background:#C5A66A!important;color:#17251F!important;-webkit-text-fill-color:#17251F!important}
+html body .sx-experience .sx-service-grid a{background:#1B3A30!important}
+html body .sx-experience .sx-service-grid a :is(strong,b,span){color:#F0DDB6!important;-webkit-text-fill-color:#F0DDB6!important}
+html body .sk-home-hero{background:linear-gradient(115deg,#F8F7F2 0%,#F0F5EF 60%,#E8F3ED 100%)!important}
+html body .sk-home-hero :is(h1,h2,h3,p,span,small){color:#292D2B!important;-webkit-text-fill-color:#292D2B!important}
+html body .sk-home-hero h1 em{color:#087A55!important;-webkit-text-fill-color:#087A55!important}
+html body .sk-home-hero .btn{color:#fff!important;-webkit-text-fill-color:#fff!important}
