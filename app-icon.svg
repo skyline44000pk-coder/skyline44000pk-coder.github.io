@@ -1,1 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><rect width="512" height="512" rx="112" fill="#071a2d"/><path d="M90 365V250l70-55v170M180 365V150l76-55v270M276 365V220l65-45v190M360 365V125l62-42v282" fill="none" stroke="#c5a46d" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/><path d="M70 390h372" stroke="#f2dfb9" stroke-width="18" stroke-linecap="round"/><text x="256" y="452" font-family="Arial,sans-serif" font-size="42" font-weight="700" fill="#fff" text-anchor="middle">skyline</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="t">
+<title id="t">SKYLINE</title>
+<rect width="512" height="512" rx="112" fill="#F8F7F2"/>
+<text x="256" y="268" font-family="Arial,Helvetica,sans-serif" font-size="70" font-weight="800" letter-spacing="1" fill="#087A55" text-anchor="middle">SKYLINE</text>
+<path d="M105 302H407" stroke="#C5A66A" stroke-width="8" stroke-linecap="round"/>
+<text x="256" y="354" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="700" letter-spacing="2" fill="#292D2B" text-anchor="middle">CONSTRUCTION</text>
+<text x="256" y="383" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="700" letter-spacing="4" fill="#292D2B" text-anchor="middle">&amp; TRADING</text>
+</svg>
