@@ -1,75 +1,119 @@
-/* SKYLINE — PEARL WHITE & EMERALD GLOBAL BRAND SYSTEM
-   Shared site-wide override for desktop, mobile, inner pages, tools, forms and marketplace. */
+/* SKYLINE | Pearl White & Emerald — premium global design system
+   Palette: pearl #F8F7F2, emerald #087A55, muted gold #C5A66A,
+   soft silver #D7DDDA, deep charcoal #292D2B.
+   Intentionally preserves page-specific layout and functionality. */
 :root{
  --skyline-pearl:#F8F7F2;--skyline-emerald:#087A55;--skyline-emerald-dark:#075B40;
  --skyline-emerald-soft:#E8F3ED;--skyline-gold:#C5A66A;--skyline-silver:#D7DDDA;
  --skyline-charcoal:#292D2B;--skyline-muted:#65716B;--skyline-white:#FFFFFF;
- --brand:var(--skyline-emerald)!important;--accent:var(--skyline-gold)!important;
- --navy:var(--skyline-emerald-dark)!important;--navy2:var(--skyline-emerald)!important;
- --gold:var(--skyline-gold)!important;--gold2:#D6B77C!important;
- --ink:var(--skyline-charcoal)!important;--muted:var(--skyline-muted)!important;
- --paper:var(--skyline-pearl)!important;--white:#fff!important;
- --line:var(--skyline-silver)!important;--shadow:0 14px 38px rgba(27,58,44,.09)!important;
+ --brand:var(--skyline-emerald);--accent:var(--skyline-gold);
+ --navy:var(--skyline-emerald-dark);--navy2:var(--skyline-emerald);
+ --gold:var(--skyline-gold);--gold2:#D6B77C;--ink:var(--skyline-charcoal);
+ --muted:var(--skyline-muted);--paper:var(--skyline-pearl);--white:#fff;
+ --line:var(--skyline-silver);--shadow:0 16px 42px rgba(34,62,49,.09);
  color-scheme:light;accent-color:var(--skyline-emerald);
 }
-html,body{background:var(--skyline-pearl)!important;color:var(--skyline-charcoal)!important}
-body{font-family:"DM Sans",Arial,sans-serif!important}
-body :where(main,article,aside,.main,.content,.page-content){color:var(--skyline-charcoal)!important}
-body :where(p,li,label,small,figcaption,dd,dt,.description,.muted,.lead,.note,.subtitle){color:var(--skyline-muted)!important}
-body :where(h1,h2,h3,h4,h5,h6,.section-title,.page-title,.card-title){color:var(--skyline-charcoal)!important;text-shadow:none!important}
-body a{color:var(--skyline-emerald)!important}
-body a:hover,body a:focus-visible{color:var(--skyline-gold)!important}
-body :where(header,.site-header,.navbar,nav,.topbar,.nav){
- background:var(--skyline-emerald-dark)!important;color:#fff!important;border-color:rgba(255,255,255,.18)!important;
- box-shadow:0 5px 22px rgba(18,60,42,.10)!important
-}
-body :where(header,header *,nav,nav *, .site-header,.site-header *, .navbar,.navbar *, .nav,.nav *, .topbar,.topbar *){color:#fff!important}
-body :where(.brand,.brand strong,.brand a){color:#fff!important}
-body :where(.brand small){color:#E4EEE8!important}
-body :where(.brand img,.logo img,.site-logo img){background:transparent!important;border-color:var(--skyline-gold)!important}
-body :where(.hero,.page-hero,.banner,.why,.cta-section,.skyline-start,.projects-box,.callout,.contact-details,.visual,.logo-panel){
- background:linear-gradient(135deg,#E8F3ED 0%,#F8F7F2 62%,#F1EBDD 100%)!important;color:var(--skyline-charcoal)!important;border-color:var(--skyline-silver)!important
-}
-body :where(.hero,.page-hero,.banner,.why,.cta-section,.skyline-start,.projects-box,.callout,.contact-details,.visual,.logo-panel) :where(h1,h2,h3,h4,p,li,span,b,strong,small){color:var(--skyline-charcoal)!important;text-shadow:none!important}
-body :where(.hero .eyebrow,.hero .kicker,.eyebrow,.kicker,.section-kicker,.section-label,.tag,.num,.detail small){color:var(--skyline-emerald)!important}
-body :where(section,.section,.content-section,.page-section,.main-content,.page-content,.home-hub,.services,.details,.process,.faq,.contact,.materials-section,.resources-section,.guide-section,.skyline-construction-film,.band){
- background-color:var(--skyline-pearl)!important;color:var(--skyline-charcoal)!important
-}
-body :where(section:nth-of-type(even),.home-hub,.services,.process,.materials-section,.resources-section,.guide-section,.band){background-color:#F1F4EF!important}
-body :where(.card,.service,.service-card,.hub-card,.material,.material-card,.panel,.tool-card,.property-card,.listing-card,.resource-card,.feature-card,.content-card,.article-card,.contact-box,.form-card,.calculator-card,.result-card,.faq-list details,.stat-card,.step,.feature,.listing,.notice,.quick,.result,.filters,.featurebar,.toc,.note,.field,.tablewrap,.stats,.stat,.purpose-tab,.tab,.chip,.box){
- background:#fff!important;color:var(--skyline-charcoal)!important;border:1px solid var(--skyline-silver)!important;box-shadow:0 10px 28px rgba(27,58,44,.07)!important
-}
-body :where(.card,.service,.service-card,.hub-card,.material,.material-card,.panel,.tool-card,.property-card,.listing-card,.resource-card,.feature-card,.content-card,.article-card,.contact-box,.form-card,.calculator-card,.result-card,.faq-list details,.stat-card,.step,.feature,.listing,.notice,.quick,.result,.filters,.featurebar,.toc,.note,.field,.tablewrap,.stats,.stat,.purpose-tab,.tab,.chip,.box) :where(h1,h2,h3,h4,h5,b,strong){color:var(--skyline-charcoal)!important}
-body :where(.card,.service,.service-card,.hub-card,.material,.material-card,.panel,.tool-card,.property-card,.listing-card,.resource-card,.feature-card,.content-card,.article-card,.contact-box,.form-card,.calculator-card,.result-card,.faq-list details,.stat-card,.step,.feature,.listing,.notice,.quick,.result,.filters,.featurebar,.toc,.note,.field,.tablewrap,.stats,.stat,.purpose-tab,.tab,.chip,.box) :where(p,span,li,small,label){color:var(--skyline-muted)!important}
-body :where(.hub-card.primary,.primary-card,.feature-primary,.why,.contact-details){background:var(--skyline-emerald-dark)!important;border-color:var(--skyline-gold)!important;color:#fff!important}
-body :where(.hub-card.primary,.primary-card,.feature-primary,.why,.contact-details) :where(h1,h2,h3,h4,b,strong,p,span,em,small,a){color:#fff!important}
-body :where(button,.btn,.button,a.button,.nav-cta,input[type=submit],input[type=button],.scf-play){
- background:var(--skyline-emerald)!important;color:#fff!important;border:1px solid var(--skyline-emerald)!important;box-shadow:0 7px 18px rgba(8,122,85,.16)!important
-}
-body :where(button:hover,.btn:hover,.button:hover,a.button:hover,.nav-cta:hover,input[type=submit]:hover,input[type=button]:hover){background:var(--skyline-emerald-dark)!important;color:#fff!important;border-color:var(--skyline-gold)!important}
-body :where(.btn.outline,.btn.secondary,.button.secondary,.btn-outline){background:transparent!important;color:var(--skyline-emerald)!important;border:1px solid var(--skyline-emerald)!important;box-shadow:none!important}
-body :where(input,select,textarea){background:#fff!important;color:var(--skyline-charcoal)!important;border:1px solid #BFCBC4!important;accent-color:var(--skyline-emerald)!important}
-body :where(input::placeholder,textarea::placeholder){color:#87928C!important}
-body :where(input:focus,select:focus,textarea:focus){outline:3px solid rgba(8,122,85,.14)!important;border-color:var(--skyline-emerald)!important}
-body select option{background:#fff!important;color:var(--skyline-charcoal)!important}
-body :where(table,thead,tbody,tr,td,th){border-color:var(--skyline-silver)!important}
-body th{background:#E8F3ED!important;color:var(--skyline-charcoal)!important}body td{background:#fff!important;color:var(--skyline-charcoal)!important}
-body :where(footer,.footer){background:var(--skyline-emerald-dark)!important;color:#fff!important;border-top:3px solid var(--skyline-gold)!important}
-body :where(footer,.footer) :where(p,span,b,strong,small,a){color:#F4F7F5!important}
-body :where(footer,.footer) a:hover{color:#E8D6B2!important}
-body :where(.stat strong,.stats strong){color:var(--skyline-emerald)!important}body :where(.stat small,.stats small){color:var(--skyline-muted)!important}
-body :where(.visual-label,.visual-label span,.visual-label b){color:var(--skyline-charcoal)!important}
-body :where(.skyline-section-nav){background:#fff!important;border-color:var(--skyline-silver)!important}
-body :where(.skyline-section-nav a){color:var(--skyline-emerald)!important}
-body :where(.skyline-section-nav a:hover){background:var(--skyline-emerald-soft)!important;color:var(--skyline-emerald-dark)!important}
-body :where(.quick-actions a,.float-wa){background:var(--skyline-emerald)!important;color:#fff!important}
-body :where(hr,.divider){border-color:var(--skyline-silver)!important}
-body ::selection{background:var(--skyline-emerald)!important;color:#fff!important}
-html{scroll-padding-top:100px}
-a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--skyline-gold)!important;outline-offset:3px}
-@media(max-width:850px){body :where(.links.open,.mobile-menu){background:var(--skyline-emerald-dark)!important;color:#fff!important}body :where(.links.open a,.mobile-menu a){color:#fff!important}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
+*{box-sizing:border-box}
+html{background:var(--skyline-pearl);scroll-behavior:smooth;scroll-padding-top:100px}
+body{background:var(--skyline-pearl);color:var(--skyline-charcoal);font-family:"DM Sans","Manrope",Arial,sans-serif}
+h1,h2,h3,h4,h5,h6,.section-title,.page-title{font-family:"Manrope","DM Sans",Arial,sans-serif;color:var(--skyline-charcoal);letter-spacing:-.025em}
+p,li,label,small,figcaption,dd,dt{color:var(--skyline-muted)}
+a{color:var(--skyline-emerald);text-decoration:none;transition:color .2s ease,background-color .2s ease}
+a:hover{color:#9B7B45}
+::selection{background:var(--skyline-emerald);color:#fff}
+:focus-visible{outline:3px solid rgba(197,166,106,.72);outline-offset:3px}
 
-/* Wordmark sizing: preserve the clean horizontal text logo in every header. */
-body :where(.brand img,.logo img,.site-logo img){width:160px!important;height:52px!important;max-width:42vw!important;object-fit:contain!important;border:0!important;border-radius:0!important;padding:0!important}
-@media(max-width:540px){body :where(.brand img,.logo img,.site-logo img){width:128px!important;height:42px!important;max-width:40vw!important}}
+/* Brand bars and navigation */
+.topbar,.top,.announcement-bar{background:var(--skyline-emerald-dark);color:#fff}
+.topbar a,.top a,.announcement-bar a{color:#F4E9D2}
+header,.site-header,.navbar{background:rgba(255,255,255,.96);color:var(--skyline-charcoal);border-bottom:1px solid var(--skyline-silver);box-shadow:0 5px 24px rgba(32,58,44,.06);backdrop-filter:blur(14px)}
+header a,.site-header a,.navbar a{color:var(--skyline-charcoal)}
+header a:hover,.site-header a:hover,.navbar a:hover{color:var(--skyline-emerald)}
+header .brand,.site-header .brand,.navbar .brand{color:var(--skyline-emerald)}
+.brand-wordmark{display:block;max-width:100%;height:auto;object-fit:contain}
+.brand img,.logo img,.site-logo img{display:block!important;width:166px!important;height:52px!important;max-width:44vw!important;object-fit:contain!important;border:0!important;border-radius:0!important;padding:0!important;background:transparent!important}
+.nav-cta,.topbar .nav-cta{background:var(--skyline-emerald)!important;color:#fff!important;border:1px solid var(--skyline-emerald)!important}
+.nav-cta:hover{background:var(--skyline-emerald-dark)!important;color:#fff!important}
+
+/* Page surfaces: keep existing image composition and structural layout */
+main{color:var(--skyline-charcoal)}
+main>section,.section,.content-section,.page-section,.main-content,.page-content{color:var(--skyline-charcoal)}
+main>section:nth-of-type(even),.section:nth-of-type(even),.content-section:nth-of-type(even){background-color:#F1F4EF}
+.hero,.page-hero,.banner,.skyline-start,.callout,.cta-section{
+ background-color:var(--skyline-pearl);color:var(--skyline-charcoal);border-color:var(--skyline-silver)
+}
+.hero h1,.hero h2,.hero h3,.hero p,.hero li,.page-hero h1,.page-hero h2{color:var(--skyline-charcoal)}
+.hero .eyebrow,.hero .kicker,.eyebrow,.kicker,.section-kicker,.section-label,.tag,.num{color:var(--skyline-emerald)}
+.hero em,.hero strong,.accent,.highlight{color:var(--skyline-emerald)}
+.sk-home-hero{background:linear-gradient(115deg,#F8F7F2 0%,#F0F5EF 60%,#E8F3ED 100%)!important}
+.sk-hero-copy h1{color:var(--skyline-charcoal)!important}
+.sk-hero-copy h1 em{color:var(--skyline-emerald)!important}
+.sk-hero-copy p{color:#59665F!important}
+.sk-blueprint-grid{opacity:.12}
+.sk-visual-label{background:rgba(248,247,242,.92);color:var(--skyline-charcoal);border:1px solid var(--skyline-silver)}
+.sk-visual-label b{color:var(--skyline-emerald)}
+.sk-trust-row strong{color:var(--skyline-emerald)}
+.sk-whatsapp-link{color:var(--skyline-emerald)!important}
+
+/* Cards, service tiles and content panels */
+.card,.service,.service-card,.hub-card,.material,.material-card,.panel,.tool-card,
+.property-card,.listing-card,.resource-card,.feature-card,.content-card,.article-card,
+.contact-box,.form-card,.calculator-card,.result-card,.stat-card,.step,.feature,.listing,
+.notice,.quick,.result,.filters,.featurebar,.toc,.tablewrap,.stat{
+ background:#fff;color:var(--skyline-charcoal);border:1px solid var(--skyline-silver);
+ box-shadow:0 10px 28px rgba(34,62,49,.065)
+}
+.card h1,.card h2,.card h3,.service h2,.service h3,.service-card h2,.service-card h3,
+.hub-card h2,.hub-card h3,.material h2,.material h3,.tool-card h2,.tool-card h3,
+.property-card h2,.property-card h3{color:var(--skyline-charcoal)}
+.card p,.service p,.service-card p,.hub-card p,.material p,.tool-card p,
+.property-card p,.listing-card p{color:var(--skyline-muted)}
+.card:hover,.service:hover,.service-card:hover,.hub-card:hover,.material-card:hover,
+.tool-card:hover,.property-card:hover,.listing-card:hover,.feature-card:hover{
+ border-color:rgba(8,122,85,.42);box-shadow:0 18px 38px rgba(34,62,49,.11)
+}
+.hub-card.primary,.primary-card,.feature-primary{background:var(--skyline-emerald-dark)!important;border-color:var(--skyline-gold)!important;color:#fff}
+.hub-card.primary :is(h1,h2,h3,p,span,b,strong,small),.primary-card :is(h1,h2,h3,p,span,b,strong,small){color:#fff}
+
+/* Buttons */
+button,.btn,.button,a.button,input[type=submit],input[type=button],.scf-play{
+ background:var(--skyline-emerald);color:#fff;border:1px solid var(--skyline-emerald);
+ box-shadow:0 7px 18px rgba(8,122,85,.13);transition:transform .2s ease,box-shadow .2s ease,background .2s ease
+}
+button:hover,.btn:hover,.button:hover,a.button:hover,input[type=submit]:hover,input[type=button]:hover,.scf-play:hover{
+ background:var(--skyline-emerald-dark);color:#fff;border-color:var(--skyline-gold);box-shadow:0 11px 24px rgba(8,122,85,.18)
+}
+.btn.gold,.button.gold,.btn-primary{background:var(--skyline-emerald)!important;color:#fff!important;border-color:var(--skyline-emerald)!important}
+.btn.outline,.btn.secondary,.button.secondary,.btn-outline{background:transparent!important;color:var(--skyline-emerald)!important;border:1px solid var(--skyline-emerald)!important;box-shadow:none!important}
+.btn.outline:hover,.btn.secondary:hover,.button.secondary:hover,.btn-outline:hover{background:var(--skyline-emerald-soft)!important;color:var(--skyline-emerald-dark)!important}
+
+/* Forms, tables, notices */
+input,select,textarea{background:#fff;color:var(--skyline-charcoal);border:1px solid #C5CEC8;accent-color:var(--skyline-emerald)}
+input::placeholder,textarea::placeholder{color:#87928C}
+input:focus,select:focus,textarea:focus{outline:3px solid rgba(8,122,85,.13);border-color:var(--skyline-emerald)}
+select option{background:#fff;color:var(--skyline-charcoal)}
+table,th,td{border-color:var(--skyline-silver)}
+th{background:var(--skyline-emerald-soft);color:var(--skyline-charcoal)}
+td{background:#fff;color:var(--skyline-charcoal)}
+hr,.divider{border-color:var(--skyline-silver)}
+.badge,.pill,.status-badge{border-color:var(--skyline-silver)}
+
+/* Footer */
+footer,.footer{background:var(--skyline-emerald-dark);color:#fff;border-top:3px solid var(--skyline-gold)}
+footer :is(p,span,b,strong,small,li),.footer :is(p,span,b,strong,small,li){color:#F1F5F2}
+footer a,.footer a{color:#F4E9D2}
+footer a:hover,.footer a:hover{color:#fff}
+.quick-actions a,.float-wa{background:var(--skyline-emerald)!important;color:#fff!important}
+
+/* Mobile: preserve layout, improve tap targets and prevent horizontal overflow */
+img,video,iframe{max-width:100%}
+@media(max-width:850px){
+ .links.open,.mobile-menu{background:#fff!important;color:var(--skyline-charcoal)!important;border:1px solid var(--skyline-silver);box-shadow:0 16px 34px rgba(34,62,49,.14)}
+ .links.open a,.mobile-menu a{color:var(--skyline-charcoal)!important}
+ .links.open a:hover,.mobile-menu a:hover{color:var(--skyline-emerald)!important;background:var(--skyline-emerald-soft)}
+}
+@media(max-width:540px){
+ .brand img,.logo img,.site-logo img{width:132px!important;height:44px!important;max-width:40vw!important}
+ body{overflow-x:hidden}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
