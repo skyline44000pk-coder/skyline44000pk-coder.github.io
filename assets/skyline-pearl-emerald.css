@@ -376,3 +376,124 @@ html body main .sx-experience .sx-road,html body main .sx-experience .sx-buildin
   background:#087A55!important;color:#FFFFFF!important;-webkit-text-fill-color:#FFFFFF!important;
 }
 html body main .sx-experience .sx-phase.active {background:#E8F3ED!important;border-color:#C5A66A!important}
+
+
+/* =========================================================
+   SKYLINE SITE-WIDE PALETTE ENFORCEMENT — 2026-12-12
+   Exact approved Pearl White & Emerald system.
+   Preserve layout, content and functionality; normalize visuals.
+   ========================================================= */
+:root{
+  --skyline-pearl:#F8F7F2;
+  --skyline-emerald:#087A55;
+  --skyline-deep-emerald:#075B40;
+  --skyline-gold:#C5A66A;
+  --skyline-silver:#D7DDDA;
+  --skyline-text:#292D2B;
+}
+html,body{
+  background:#F8F7F2!important;
+  color:#292D2B!important;
+}
+body :is(header,.site-header,.navbar,.nav,.topbar,.top,.announcement-bar,footer,.footer){
+  background:#F8F7F2!important;
+  background-image:none!important;
+  color:#292D2B!important;
+  border-color:#D7DDDA!important;
+}
+body :is(header,.site-header,.navbar,.nav,.topbar,.top,.announcement-bar,footer,.footer) :is(a,p,li,span,strong,b,small){
+  color:#075B40!important;
+  -webkit-text-fill-color:#075B40!important;
+}
+/* All primary page/section surfaces are Pearl White; remove legacy dark/orange fills. */
+body :is(main,#app,#root,.page,.page-wrap,.site-main,.content,.content-wrap){
+  background:#F8F7F2!important;
+  background-image:none!important;
+  color:#292D2B!important;
+}
+body main :is(section,article,.section,.section-wrap,.content-section,.page-section,.hero,.page-hero,.dark,.dark-section,.dark-panel,.hero-dark,.bg-dark,[data-theme="dark"]){
+  background-color:#F8F7F2!important;
+  background-image:none!important;
+  color:#292D2B!important;
+  border-color:#D7DDDA!important;
+  box-shadow:none;
+}
+/* Normalize legacy text colors and preserve a clear hierarchy. */
+body main :is(p,li,label,small,figcaption,dd,dt,legend,summary,blockquote){
+  color:#292D2B!important;
+  -webkit-text-fill-color:#292D2B!important;
+  text-shadow:none!important;
+}
+body main :is(h1,h2,h3,h4,h5,h6,.section-title,.page-title,.eyebrow,.kicker){
+  color:#075B40!important;
+  -webkit-text-fill-color:#075B40!important;
+  text-shadow:none!important;
+}
+body main a:not(.btn):not(.button):not([role="button"]){
+  color:#087A55!important;
+  -webkit-text-fill-color:#087A55!important;
+}
+/* Cards and content panels remain distinct, clean and legible. */
+body main :is(.card,.service,.service-card,.hub-card,.material,.material-card,.panel,.tool-card,.property-card,.listing-card,.resource-card,.feature-card,.content-card,.article-card,.form-card,.calculator-card,.result-card,.stat-card,.step,.feature,.listing,.notice,.quick,.result,.filters,.tile,.info-card,.faq details,.accordion-item,.modal-content,.dropdown-menu){
+  background:#FFFFFF!important;
+  background-image:none!important;
+  color:#292D2B!important;
+  border:1px solid #D7DDDA!important;
+  box-shadow:0 8px 24px rgba(7,91,64,.07)!important;
+}
+body main :is(.card,.service,.service-card,.hub-card,.material,.material-card,.panel,.tool-card,.property-card,.listing-card,.resource-card,.feature-card,.content-card,.article-card,.form-card,.calculator-card,.result-card,.stat-card,.step,.feature,.listing,.notice,.quick,.result,.filters,.tile,.info-card,.faq details,.accordion-item,.modal-content,.dropdown-menu) :is(h1,h2,h3,h4,h5,h6,strong,b){
+  color:#075B40!important;
+  -webkit-text-fill-color:#075B40!important;
+}
+body main :is(button,.btn,.button,a.button,input[type="submit"],input[type="button"],.whatsapp-btn,.nav-cta,[role="button"]){
+  background:#087A55!important;
+  background-image:none!important;
+  color:#FFFFFF!important;
+  -webkit-text-fill-color:#FFFFFF!important;
+  border:1px solid #087A55!important;
+  box-shadow:0 7px 18px rgba(8,122,85,.14)!important;
+}
+body main :is(.active,[aria-current="page"],.selected,.is-active,.highlight-option,[aria-selected="true"],.tab.active,.filter.active){
+  background:#087A55!important;
+  color:#FFFFFF!important;
+  -webkit-text-fill-color:#FFFFFF!important;
+  border-color:#087A55!important;
+}
+body main :is(.badge,.pill,.tag,.eyebrow-badge,.premium-badge){
+  border-color:#C5A66A!important;
+}
+body main :is(hr,.divider,.separator,.card-divider){
+  border-color:#D7DDDA!important;
+  background-color:#D7DDDA!important;
+}
+body main :is(input,select,textarea){
+  background:#FFFFFF!important;
+  color:#292D2B!important;
+  -webkit-text-fill-color:#292D2B!important;
+  border:1px solid #D7DDDA!important;
+}
+body main :is(input,textarea)::placeholder{
+  color:#65716B!important;
+  -webkit-text-fill-color:#65716B!important;
+  opacity:1!important;
+}
+body main :is(.sx-experience,.sx-experience .sx-road-panel,.sx-experience .sx-road-top,.sx-experience .sx-timeline,.sx-experience .sx-explorer,.sx-experience .sx-phase,.sx-experience .sx-service-grid a){
+  background:#FFFFFF!important;
+  background-image:none!important;
+  color:#292D2B!important;
+  border-color:#D7DDDA!important;
+}
+body main .sx-experience :is(h1,h2,h3,h4,h5,h6,strong,b,.sx-kicker,.sx-index){
+  color:#075B40!important;
+  -webkit-text-fill-color:#075B40!important;
+}
+body main .sx-experience :is(p,li,label,small,span){
+  color:#292D2B!important;
+  -webkit-text-fill-color:#292D2B!important;
+}
+body main .sx-experience .sx-road,
+body main .sx-experience .sx-building button.selected{
+  background:#087A55!important;
+  color:#FFFFFF!important;
+  -webkit-text-fill-color:#FFFFFF!important;
+}
