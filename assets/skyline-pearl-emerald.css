@@ -308,3 +308,71 @@ html body main .sx-experience .sx-service-grid a :is(strong,b,span){color:#075B4
   transform:translateY(-3px);box-shadow:0 18px 38px rgba(7,91,64,.12)!important;border-color:#C5A66A!important
  }
 }
+
+
+/* TRUE SITE-WIDE PEARL WHITE FINISH — loaded last on every HTML page */
+html,html body,html body #app,html body main,html body main>*,html body main>section,
+html body main>article,html body main>div,html body .page,html body .page-content,
+html body .page-section,html body .content-section,html body .section-wrap,
+html body .hero,html body .page-hero,html body .banner,html body .dark,
+html body .dark-section,html body .dark-panel,html body .hero-dark,
+html body .bg-dark,html body [data-theme="dark"],html body .sx-experience,
+html body .why,html body .visual,html body .callout,html body .skyline-feature-dock {
+  background-color:#F8F7F2!important;
+  background-image:none!important;
+  color:#292D2B!important;
+  border-color:#D7DDDA!important;
+  box-shadow:none;
+}
+html body main :is(h1,h2,h3,h4,h5,h6,.section-title,.page-title,.eyebrow,.kicker,.section-kicker,.section-label) {
+  color:#075B40!important;-webkit-text-fill-color:#075B40!important;text-shadow:none!important;opacity:1!important;
+}
+html body main :is(p,li,label,small,figcaption,dd,dt,legend,summary,span,strong,b,em) {
+  color:#292D2B!important;-webkit-text-fill-color:#292D2B!important;opacity:1!important;text-shadow:none!important;
+}
+html body main a:not(.btn):not(.button):not([class*="whatsapp"]):not(.float-wa) {
+  color:#087A55!important;-webkit-text-fill-color:#087A55!important;
+}
+html body main :is(.card,.service-card,.hub-card,.material-card,.panel,.tool-card,
+.property-card,.listing-card,.resource-card,.feature-card,.content-card,.article-card,
+.contact-box,.form-card,.calculator-card,.result-card,.stat-card,.step,.feature,
+.listing,.notice,.quick,.result,.filters,.faq details,details,[class*="card"],
+[class*="tile"],[class*="panel"],[class*="box"],[class*="feature"]):not(.sx-experience) {
+  background:#FFFFFF!important;background-image:none!important;color:#292D2B!important;
+  border-color:#D7DDDA!important;box-shadow:0 8px 24px rgba(7,91,64,.07)!important;
+}
+html body main :is(button,.btn,.button,a.button,input[type=submit],input[type=button],.whatsapp-btn,.nav-cta,.scf-play) {
+  background:#087A55!important;background-image:none!important;color:#FFFFFF!important;
+  -webkit-text-fill-color:#FFFFFF!important;border:1px solid #087A55!important;
+  box-shadow:0 7px 18px rgba(8,122,85,.14)!important;
+}
+html body main :is(.active,[aria-current="page"],.selected,.is-active,.highlight-option) {
+  background-color:#E8F3ED!important;color:#075B40!important;-webkit-text-fill-color:#075B40!important;
+  border-color:#087A55!important;
+}
+html body main :is(input,select,textarea) {
+  background:#FFFFFF!important;color:#292D2B!important;-webkit-text-fill-color:#292D2B!important;
+  border:1px solid #AEBDB4!important;
+}
+html body main :is(input,textarea)::placeholder {color:#758179!important;-webkit-text-fill-color:#758179!important;opacity:1!important}
+html body :is(header,.site-header,.navbar,.topbar,.top,.announcement-bar,footer,.footer) {
+  background:#F8F7F2!important;background-image:none!important;color:#292D2B!important;
+  border-color:#D7DDDA!important;box-shadow:0 4px 18px rgba(7,91,64,.05)!important;
+}
+html body :is(header,.site-header,.navbar,.topbar,.top,.announcement-bar,footer,.footer) :is(a,p,li,span,strong,b,small,h1,h2,h3,h4,h5,h6) {
+  color:#075B40!important;-webkit-text-fill-color:#075B40!important;
+}
+html body :is(header,.site-header,.navbar) :is(.nav-cta,.btn,.button) {
+  background:#087A55!important;color:#FFFFFF!important;-webkit-text-fill-color:#FFFFFF!important;
+}
+html body main .sx-experience,html body main .sx-experience :is(.sx-road-panel,.sx-road-top,.sx-timeline,.sx-explorer,.sx-phase,.sx-service-grid a) {
+  background:#FFFFFF!important;background-image:none!important;color:#292D2B!important;border-color:#D7DDDA!important;
+}
+html body main .sx-experience :is(h1,h2,h3,h4,h5,h6,strong,b,.sx-kicker,.sx-index) {
+  color:#075B40!important;-webkit-text-fill-color:#075B40!important;
+}
+html body main .sx-experience :is(p,li,label,small,span) {color:#292D2B!important;-webkit-text-fill-color:#292D2B!important}
+html body main .sx-experience .sx-road,html body main .sx-experience .sx-building button.selected {
+  background:#087A55!important;color:#FFFFFF!important;-webkit-text-fill-color:#FFFFFF!important;
+}
+html body main .sx-experience .sx-phase.active {background:#E8F3ED!important;border-color:#C5A66A!important}
