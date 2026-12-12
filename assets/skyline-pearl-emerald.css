@@ -1,0 +1,71 @@
+/* SKYLINE — PEARL WHITE & EMERALD GLOBAL BRAND SYSTEM
+   Shared site-wide override for desktop, mobile, inner pages, tools, forms and marketplace. */
+:root{
+ --skyline-pearl:#F8F7F2;--skyline-emerald:#087A55;--skyline-emerald-dark:#075B40;
+ --skyline-emerald-soft:#E8F3ED;--skyline-gold:#C5A66A;--skyline-silver:#D7DDDA;
+ --skyline-charcoal:#292D2B;--skyline-muted:#65716B;--skyline-white:#FFFFFF;
+ --brand:var(--skyline-emerald)!important;--accent:var(--skyline-gold)!important;
+ --navy:var(--skyline-emerald-dark)!important;--navy2:var(--skyline-emerald)!important;
+ --gold:var(--skyline-gold)!important;--gold2:#D6B77C!important;
+ --ink:var(--skyline-charcoal)!important;--muted:var(--skyline-muted)!important;
+ --paper:var(--skyline-pearl)!important;--white:#fff!important;
+ --line:var(--skyline-silver)!important;--shadow:0 14px 38px rgba(27,58,44,.09)!important;
+ color-scheme:light;accent-color:var(--skyline-emerald);
+}
+html,body{background:var(--skyline-pearl)!important;color:var(--skyline-charcoal)!important}
+body{font-family:"DM Sans",Arial,sans-serif!important}
+body :where(main,article,aside,.main,.content,.page-content){color:var(--skyline-charcoal)!important}
+body :where(p,li,label,small,figcaption,dd,dt,.description,.muted,.lead,.note,.subtitle){color:var(--skyline-muted)!important}
+body :where(h1,h2,h3,h4,h5,h6,.section-title,.page-title,.card-title){color:var(--skyline-charcoal)!important;text-shadow:none!important}
+body a{color:var(--skyline-emerald)!important}
+body a:hover,body a:focus-visible{color:var(--skyline-gold)!important}
+body :where(header,.site-header,.navbar,nav,.topbar,.nav){
+ background:var(--skyline-emerald-dark)!important;color:#fff!important;border-color:rgba(255,255,255,.18)!important;
+ box-shadow:0 5px 22px rgba(18,60,42,.10)!important
+}
+body :where(header,header *,nav,nav *, .site-header,.site-header *, .navbar,.navbar *, .nav,.nav *, .topbar,.topbar *){color:#fff!important}
+body :where(.brand,.brand strong,.brand a){color:#fff!important}
+body :where(.brand small){color:#E4EEE8!important}
+body :where(.brand img,.logo img,.site-logo img){background:transparent!important;border-color:var(--skyline-gold)!important}
+body :where(.hero,.page-hero,.banner,.why,.cta-section,.skyline-start,.projects-box,.callout,.contact-details,.visual,.logo-panel){
+ background:linear-gradient(135deg,#E8F3ED 0%,#F8F7F2 62%,#F1EBDD 100%)!important;color:var(--skyline-charcoal)!important;border-color:var(--skyline-silver)!important
+}
+body :where(.hero,.page-hero,.banner,.why,.cta-section,.skyline-start,.projects-box,.callout,.contact-details,.visual,.logo-panel) :where(h1,h2,h3,h4,p,li,span,b,strong,small){color:var(--skyline-charcoal)!important;text-shadow:none!important}
+body :where(.hero .eyebrow,.hero .kicker,.eyebrow,.kicker,.section-kicker,.section-label,.tag,.num,.detail small){color:var(--skyline-emerald)!important}
+body :where(section,.section,.content-section,.page-section,.main-content,.page-content,.home-hub,.services,.details,.process,.faq,.contact,.materials-section,.resources-section,.guide-section,.skyline-construction-film,.band){
+ background-color:var(--skyline-pearl)!important;color:var(--skyline-charcoal)!important
+}
+body :where(section:nth-of-type(even),.home-hub,.services,.process,.materials-section,.resources-section,.guide-section,.band){background-color:#F1F4EF!important}
+body :where(.card,.service,.service-card,.hub-card,.material,.material-card,.panel,.tool-card,.property-card,.listing-card,.resource-card,.feature-card,.content-card,.article-card,.contact-box,.form-card,.calculator-card,.result-card,.faq-list details,.stat-card,.step,.feature,.listing,.notice,.quick,.result,.filters,.featurebar,.toc,.note,.field,.tablewrap,.stats,.stat,.purpose-tab,.tab,.chip,.box){
+ background:#fff!important;color:var(--skyline-charcoal)!important;border:1px solid var(--skyline-silver)!important;box-shadow:0 10px 28px rgba(27,58,44,.07)!important
+}
+body :where(.card,.service,.service-card,.hub-card,.material,.material-card,.panel,.tool-card,.property-card,.listing-card,.resource-card,.feature-card,.content-card,.article-card,.contact-box,.form-card,.calculator-card,.result-card,.faq-list details,.stat-card,.step,.feature,.listing,.notice,.quick,.result,.filters,.featurebar,.toc,.note,.field,.tablewrap,.stats,.stat,.purpose-tab,.tab,.chip,.box) :where(h1,h2,h3,h4,h5,b,strong){color:var(--skyline-charcoal)!important}
+body :where(.card,.service,.service-card,.hub-card,.material,.material-card,.panel,.tool-card,.property-card,.listing-card,.resource-card,.feature-card,.content-card,.article-card,.contact-box,.form-card,.calculator-card,.result-card,.faq-list details,.stat-card,.step,.feature,.listing,.notice,.quick,.result,.filters,.featurebar,.toc,.note,.field,.tablewrap,.stats,.stat,.purpose-tab,.tab,.chip,.box) :where(p,span,li,small,label){color:var(--skyline-muted)!important}
+body :where(.hub-card.primary,.primary-card,.feature-primary,.why,.contact-details){background:var(--skyline-emerald-dark)!important;border-color:var(--skyline-gold)!important;color:#fff!important}
+body :where(.hub-card.primary,.primary-card,.feature-primary,.why,.contact-details) :where(h1,h2,h3,h4,b,strong,p,span,em,small,a){color:#fff!important}
+body :where(button,.btn,.button,a.button,.nav-cta,input[type=submit],input[type=button],.scf-play){
+ background:var(--skyline-emerald)!important;color:#fff!important;border:1px solid var(--skyline-emerald)!important;box-shadow:0 7px 18px rgba(8,122,85,.16)!important
+}
+body :where(button:hover,.btn:hover,.button:hover,a.button:hover,.nav-cta:hover,input[type=submit]:hover,input[type=button]:hover){background:var(--skyline-emerald-dark)!important;color:#fff!important;border-color:var(--skyline-gold)!important}
+body :where(.btn.outline,.btn.secondary,.button.secondary,.btn-outline){background:transparent!important;color:var(--skyline-emerald)!important;border:1px solid var(--skyline-emerald)!important;box-shadow:none!important}
+body :where(input,select,textarea){background:#fff!important;color:var(--skyline-charcoal)!important;border:1px solid #BFCBC4!important;accent-color:var(--skyline-emerald)!important}
+body :where(input::placeholder,textarea::placeholder){color:#87928C!important}
+body :where(input:focus,select:focus,textarea:focus){outline:3px solid rgba(8,122,85,.14)!important;border-color:var(--skyline-emerald)!important}
+body select option{background:#fff!important;color:var(--skyline-charcoal)!important}
+body :where(table,thead,tbody,tr,td,th){border-color:var(--skyline-silver)!important}
+body th{background:#E8F3ED!important;color:var(--skyline-charcoal)!important}body td{background:#fff!important;color:var(--skyline-charcoal)!important}
+body :where(footer,.footer){background:var(--skyline-emerald-dark)!important;color:#fff!important;border-top:3px solid var(--skyline-gold)!important}
+body :where(footer,.footer) :where(p,span,b,strong,small,a){color:#F4F7F5!important}
+body :where(footer,.footer) a:hover{color:#E8D6B2!important}
+body :where(.stat strong,.stats strong){color:var(--skyline-emerald)!important}body :where(.stat small,.stats small){color:var(--skyline-muted)!important}
+body :where(.visual-label,.visual-label span,.visual-label b){color:var(--skyline-charcoal)!important}
+body :where(.skyline-section-nav){background:#fff!important;border-color:var(--skyline-silver)!important}
+body :where(.skyline-section-nav a){color:var(--skyline-emerald)!important}
+body :where(.skyline-section-nav a:hover){background:var(--skyline-emerald-soft)!important;color:var(--skyline-emerald-dark)!important}
+body :where(.quick-actions a,.float-wa){background:var(--skyline-emerald)!important;color:#fff!important}
+body :where(hr,.divider){border-color:var(--skyline-silver)!important}
+body ::selection{background:var(--skyline-emerald)!important;color:#fff!important}
+html{scroll-padding-top:100px}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--skyline-gold)!important;outline-offset:3px}
+@media(max-width:850px){body :where(.links.open,.mobile-menu){background:var(--skyline-emerald-dark)!important;color:#fff!important}body :where(.links.open a,.mobile-menu a){color:#fff!important}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
