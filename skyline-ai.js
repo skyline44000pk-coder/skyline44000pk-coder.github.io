@@ -2,17 +2,17 @@
   if (document.getElementById("skyline-ai-launcher")) return;
   var style = document.createElement("style");
   style.textContent = `
-    #skyline-ai-launcher{position:fixed;right:18px;bottom:86px;z-index:99998;background:#071a2d;color:#fff;border:1px solid #e6c986;border-radius:30px;padding:13px 18px;font-weight:700;cursor:pointer}
-    #skyline-ai-panel{display:none;position:fixed;right:16px;bottom:140px;z-index:99999;width:min(380px,calc(100vw - 32px));height:min(520px,calc(100vh - 170px));background:white;border:1px solid #c9a45c;border-radius:14px;box-shadow:0 15px 50px #071a2d55;overflow:hidden;font:14px Arial;box-sizing:border-box}
+    #skyline-ai-launcher{position:fixed;right:18px;bottom:86px;z-index:99998;background:#087A55;color:#F8F7F2;border:1px solid #C5A66A;border-radius:30px;padding:13px 18px;font-weight:700;cursor:pointer}
+    #skyline-ai-panel{display:none;position:fixed;right:16px;bottom:140px;z-index:99999;width:min(380px,calc(100vw - 32px));height:min(520px,calc(100vh - 170px));background:white;border:1px solid #087A55;border-radius:14px;box-shadow:0 15px 50px #292D2B24;overflow:hidden;font:14px Arial;box-sizing:border-box}
     #skyline-ai-panel.open{display:flex;flex-direction:column}
-    #skyline-ai-head{background:#071a2d;color:white;padding:14px;display:flex;justify-content:space-between;align-items:center;flex:0 0 auto}
-    #skyline-ai-head b{color:#e6c986}
-    #skyline-ai-log{padding:12px;overflow:auto;flex:1 1 auto;min-height:0;background:#f7f8fa}
-    #skyline-ai-log p{white-space:pre-wrap;overflow-wrap:anywhere;background:white;border:1px solid #e5e9ee;border-radius:9px;padding:10px;line-height:1.5;margin:0 0 9px}
-    #skyline-ai-log .me{background:#eaf0f5}
-    #skyline-ai-form{display:flex;padding:10px;gap:8px;flex:0 0 auto;border-top:1px solid #e5e9ee}
-    #skyline-ai-input{min-width:0;flex:1;padding:10px;border:1px solid #cbd5e1;border-radius:8px}
-    #skyline-ai-form button{background:#c9a45c;border:0;border-radius:8px;padding:0 14px;font-weight:bold}
+    #skyline-ai-head{background:#087A55;color:white;padding:14px;display:flex;justify-content:space-between;align-items:center;flex:0 0 auto}
+    #skyline-ai-head b{color:#C5A66A}
+    #skyline-ai-log{padding:12px;overflow:auto;flex:1 1 auto;min-height:0;background:#F8F7F2}
+    #skyline-ai-log p{white-space:pre-wrap;overflow-wrap:anywhere;background:white;border:1px solid #D7DDDA;border-radius:9px;padding:10px;line-height:1.5;margin:0 0 9px}
+    #skyline-ai-log .me{background:#D7DDDA}
+    #skyline-ai-form{display:flex;padding:10px;gap:8px;flex:0 0 auto;border-top:1px solid #D7DDDA}
+    #skyline-ai-input{min-width:0;flex:1;padding:10px;border:1px solid #D7DDDA;border-radius:8px}
+    #skyline-ai-form button{background:#087A55;border:0;border-radius:8px;padding:0 14px;font-weight:bold}
     #skyline-ai-form button:disabled{opacity:.6}
   `;
   document.head.appendChild(style);
