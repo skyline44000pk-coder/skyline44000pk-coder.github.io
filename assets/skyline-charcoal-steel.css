@@ -2,76 +2,76 @@
    Applied consistently across homepage, inner pages, tools, forms and marketplace. */
 :root{
  color-scheme:dark!important;
- --brand:#F47721!important;--accent:#FF914D!important;--skyline-orange:#F47721!important;
- --skyline-steel:#B8C0C8!important;--skyline-silver:#DCE1E6!important;
- --navy:#111418!important;--navy2:#1B2026!important;--gold:#F47721!important;--gold2:#FF9A52!important;
- --ink:#F1F3F5!important;--muted:#B5BDC5!important;--paper:#171B20!important;--white:#F4F5F6!important;
- --line:#39414A!important;--shadow:0 18px 48px rgba(0,0,0,.38)!important;accent-color:#F47721!important
+ --brand:#C5A66A!important;--accent:#C5A66A!important;--skyline-orange:#C5A66A!important;
+ --skyline-steel:#D7DDDA!important;--skyline-silver:#D7DDDA!important;
+ --navy:#292D2B!important;--navy2:#292D2B!important;--gold:#C5A66A!important;--gold2:#C5A66A!important;
+ --ink:#F8F7F2!important;--muted:#D7DDDA!important;--paper:#292D2B!important;--white:#F8F7F2!important;
+ --line:#292D2B!important;--shadow:0 18px 48px rgba(0,0,0,.38)!important;accent-color:#C5A66A!important
 }
-html,body{background:#101317!important;color:#F1F3F5!important}
+html,body{background:#292D2B!important;color:#F8F7F2!important}
 body{font-family:"DM Sans",Arial,sans-serif!important}
-body :where(main,article,aside,.main,.content,.page-content){background-color:transparent!important;color:#F1F3F5!important}
-body :where(p,li,label,small,figcaption,dd,dt,.description,.muted,.lead,.note,.subtitle){color:#B5BDC5!important}
-body :where(h1,h2,h3,h4,h5,h6,.section-title,.page-title,.card-title){color:#E3E7EB!important;text-shadow:none!important}
-body a{color:#FF914D!important}body a:hover,body a:focus-visible{color:#FFC08F!important}
+body :where(main,article,aside,.main,.content,.page-content){background-color:transparent!important;color:#F8F7F2!important}
+body :where(p,li,label,small,figcaption,dd,dt,.description,.muted,.lead,.note,.subtitle){color:#D7DDDA!important}
+body :where(h1,h2,h3,h4,h5,h6,.section-title,.page-title,.card-title){color:#D7DDDA!important;text-shadow:none!important}
+body a{color:#C5A66A!important}body a:hover,body a:focus-visible{color:#C5A66A!important}
 body :where(header,.site-header,.navbar,.topbar,.nav,.mobile-menu,.links.open){
- background:#090B0E!important;color:#F1F3F5!important;border-color:#343B43!important;box-shadow:0 5px 22px rgba(0,0,0,.35)!important
+ background:#292D2B!important;color:#F8F7F2!important;border-color:#292D2B!important;box-shadow:0 5px 22px rgba(0,0,0,.35)!important
 }
-body :where(header,header *, .site-header,.site-header *, .navbar,.navbar *, .nav,.nav *, .topbar,.topbar *){color:#E4E8EC!important}
-body :where(.brand,.brand strong,.brand a){color:#F4F5F6!important}
-body :where(.brand small){color:#AEB7C0!important}
+body :where(header,header *, .site-header,.site-header *, .navbar,.navbar *, .nav,.nav *, .topbar,.topbar *){color:#D7DDDA!important}
+body :where(.brand,.brand strong,.brand a){color:#F8F7F2!important}
+body :where(.brand small){color:#C5A66A!important}
 body :where(.brand img,.logo img,.site-logo img){display:none!important}
 body :where(.hero,.page-hero,.banner,.why,.cta-section,.skyline-start,.projects-box,.callout,.contact-details,.visual,.logo-panel){
- background:linear-gradient(135deg,#171C22 0%,#0C0F12 100%)!important;color:#F1F3F5!important;border-color:#59636D!important
+ background:linear-gradient(135deg,#292D2B 0%,#292D2B 100%)!important;color:#F8F7F2!important;border-color:#075B40!important
 }
-body :where(.hero,.page-hero,.banner,.why,.cta-section,.skyline-start,.projects-box,.callout,.contact-details,.visual,.logo-panel) :where(h1,h2,h3,h4,p,li,span,b,strong,small){color:#E8EBEE!important;text-shadow:none!important}
-body :where(.hero .eyebrow,.hero .kicker,.eyebrow,.kicker,.section-kicker,.section-label,.tag,.num,.detail small){color:#FF914D!important}
+body :where(.hero,.page-hero,.banner,.why,.cta-section,.skyline-start,.projects-box,.callout,.contact-details,.visual,.logo-panel) :where(h1,h2,h3,h4,p,li,span,b,strong,small){color:#F8F7F2!important;text-shadow:none!important}
+body :where(.hero .eyebrow,.hero .kicker,.eyebrow,.kicker,.section-kicker,.section-label,.tag,.num,.detail small){color:#C5A66A!important}
 body :where(section,.section,.content-section,.page-section,.main-content,.page-content,.home-hub,.services,.details,.process,.faq,.contact,.materials-section,.resources-section,.guide-section,.skyline-construction-film,.band){
- background-color:#14181D!important;color:#E8EBEE!important
+ background-color:#292D2B!important;color:#F8F7F2!important
 }
-body :where(section:nth-of-type(even),.home-hub,.services,.process,.materials-section,.resources-section,.guide-section,.band){background-color:#1A1F25!important}
+body :where(section:nth-of-type(even),.home-hub,.services,.process,.materials-section,.resources-section,.guide-section,.band){background-color:#292D2B!important}
 body :where(.card,.service,.service-card,.hub-card,.material,.material-card,.panel,.tool-card,.property-card,.listing-card,.resource-card,.feature-card,.content-card,.article-card,.contact-box,.form-card,.calculator-card,.result-card,.faq-list details,.stat-card,.step,.feature,.listing,.notice,.quick,.result,.filters,.featurebar,.toc,.note,.field,.tablewrap,.stats,.stat,.purpose-tab,.tab,.chip,.box){
- background:#20262D!important;color:#E7EAED!important;border:1px solid #424B55!important;box-shadow:0 10px 28px rgba(0,0,0,.28)!important
+ background:#292D2B!important;color:#F8F7F2!important;border:1px solid #292D2B!important;box-shadow:0 10px 28px rgba(0,0,0,.28)!important
 }
-body :where(.card,.service,.service-card,.hub-card,.material,.material-card,.panel,.tool-card,.property-card,.listing-card,.resource-card,.feature-card,.content-card,.article-card,.contact-box,.form-card,.calculator-card,.result-card,.faq-list details,.stat-card,.step,.feature,.listing,.notice,.quick,.result,.filters,.featurebar,.toc,.note,.field,.tablewrap,.stats,.stat,.purpose-tab,.tab,.chip,.box) :where(h1,h2,h3,h4,h5,b,strong){color:#E8EBEE!important}
-body :where(.card,.service,.service-card,.hub-card,.material,.material-card,.panel,.tool-card,.property-card,.listing-card,.resource-card,.feature-card,.content-card,.article-card,.contact-box,.form-card,.calculator-card,.result-card,.faq-list details,.stat-card,.step,.feature,.listing,.notice,.quick,.result,.filters,.featurebar,.toc,.note,.field,.tablewrap,.stats,.stat,.purpose-tab,.tab,.chip,.box) :where(p,span,li,small,label){color:#B5BDC5!important}
-body :where(.hub-card.primary,.primary-card,.feature-primary){background:#292F36!important;border-color:#F47721!important}
-body :where(.hub-card.primary,.primary-card,.feature-primary) :where(h2,h3,b,strong,p,span,em){color:#F1F3F5!important}
+body :where(.card,.service,.service-card,.hub-card,.material,.material-card,.panel,.tool-card,.property-card,.listing-card,.resource-card,.feature-card,.content-card,.article-card,.contact-box,.form-card,.calculator-card,.result-card,.faq-list details,.stat-card,.step,.feature,.listing,.notice,.quick,.result,.filters,.featurebar,.toc,.note,.field,.tablewrap,.stats,.stat,.purpose-tab,.tab,.chip,.box) :where(h1,h2,h3,h4,h5,b,strong){color:#F8F7F2!important}
+body :where(.card,.service,.service-card,.hub-card,.material,.material-card,.panel,.tool-card,.property-card,.listing-card,.resource-card,.feature-card,.content-card,.article-card,.contact-box,.form-card,.calculator-card,.result-card,.faq-list details,.stat-card,.step,.feature,.listing,.notice,.quick,.result,.filters,.featurebar,.toc,.note,.field,.tablewrap,.stats,.stat,.purpose-tab,.tab,.chip,.box) :where(p,span,li,small,label){color:#D7DDDA!important}
+body :where(.hub-card.primary,.primary-card,.feature-primary){background:#292D2B!important;border-color:#C5A66A!important}
+body :where(.hub-card.primary,.primary-card,.feature-primary) :where(h2,h3,b,strong,p,span,em){color:#F8F7F2!important}
 body :where(button,.btn,.button,a.button,.nav-cta,input[type=submit],input[type=button],.scf-play){
- background:#F47721!important;color:#101317!important;border:1px solid #F47721!important;box-shadow:0 7px 18px rgba(244,119,33,.18)!important
+ background:#C5A66A!important;color:#292D2B!important;border:1px solid #C5A66A!important;box-shadow:0 7px 18px rgba(244,119,33,.18)!important
 }
-body :where(button:hover,.btn:hover,.button:hover,a.button:hover,.nav-cta:hover,input[type=submit]:hover,input[type=button]:hover){background:#FF914D!important;color:#101317!important;border-color:#FF914D!important}
-body :where(.btn.outline,.btn.secondary,.button.secondary,.btn-outline){background:transparent!important;color:#FF914D!important;border:1px solid #FF914D!important;box-shadow:none!important}
-body :where(input,select,textarea){background:#171C22!important;color:#F1F3F5!important;border:1px solid #59636D!important;accent-color:#F47721!important}
-body :where(input::placeholder,textarea::placeholder){color:#8F99A3!important}
-body :where(input:focus,select:focus,textarea:focus){outline:3px solid rgba(244,119,33,.18)!important;border-color:#F47721!important}
-body select option{background:#171C22!important;color:#F1F3F5!important}
-body :where(table,thead,tbody,tr,td,th){border-color:#424B55!important}
-body th{background:#292F36!important;color:#E8EBEE!important}body td{background:#1B2026!important;color:#C7CDD3!important}
-body :where(footer,.footer){background:#080A0D!important;color:#E8EBEE!important;border-top:3px solid #F47721!important}
-body :where(footer,.footer) :where(p,span,b,strong,small,a){color:#D4D9DE!important}
-body :where(footer,.footer) a:hover{color:#FF914D!important}
-body :where(.stat strong,.stats strong){color:#FF914D!important}body :where(.stat small,.stats small){color:#B5BDC5!important}
-body :where(.visual-label,.visual-label span,.visual-label b,.skyline-silent-guide h2,.skyline-silent-guide p,.skyline-silent-guide b){color:#E8EBEE!important}
-body :where(.skyline-section-nav){background:#20262D!important;border-color:#424B55!important}
-body :where(.skyline-section-nav a){color:#E8EBEE!important}
-body :where(.skyline-section-nav a:hover){background:#303841!important;color:#FF914D!important}
-body :where(.quick-actions a,.float-wa){background:#F47721!important;color:#101317!important}
-body :where(hr,.divider){border-color:#424B55!important}body ::selection{background:#F47721!important;color:#101317!important}
-html body,html body main,html body article,html body aside{background-color:#101317!important;color:#E8EBEE!important}
-html body h1,html body h2,html body h3,html body h4,html body h5,html body h6,html body .section-title,html body .page-title,html body .section-head h2,html body .about-copy h2,html body .service h3,html body .card h3{color:#E8EBEE!important;text-shadow:none!important}
-html body p,html body li,html body label,html body small,html body .section-head p,html body .service p,html body .card p,html body .hub-card span,html body .material span{color:#B5BDC5!important}
-html body header,html body nav,html body .navbar,html body .site-header,html body .topbar,html body .links.open{background:#090B0E!important;color:#E8EBEE!important;border-color:#343B43!important}
-html body header a,html body nav a,html body .navbar a,html body .site-header a,html body .topbar a,html body .links.open a{color:#E8EBEE!important}
-html body .hero,html body .page-hero,html body .banner,html body .why,html body .cta-section,html body .skyline-start,html body .projects-box,html body .callout,html body .contact-details,html body .visual,html body .logo-panel{background:linear-gradient(135deg,#171C22,#0C0F12)!important;color:#E8EBEE!important}
-html body .hero h1,html body .hero h2,html body .hero h3,html body .hero p,html body .hero li,html body .why h2,html body .why p,html body .projects-box h2,html body .projects-box p,html body .contact-details p,html body .contact-details a,html body .visual-label,html body .visual-label b,html body .visual-label span{color:#E8EBEE!important}
-html body .eyebrow,html body .section-head .eyebrow,html body .kicker,html body .section-kicker,html body .section-label,html body .tag,html body .num,html body .service .num,html body .detail small{color:#FF914D!important}
-html body section,html body .section,html body .content-section,html body .page-section,html body .home-hub,html body .services,html body .details,html body .process,html body .faq,html body .contact,html body .materials-section,html body .resources-section,html body .guide-section,html body .skyline-construction-film{background-color:#14181D!important;color:#E8EBEE!important}
-html body .home-hub,html body .services,html body .process,html body .materials-section,html body .resources-section,html body .guide-section,html body .band{background-color:#1A1F25!important}
-html body .card,html body .service,html body .service-card,html body .hub-card,html body .material,html body .material-card,html body .panel,html body .tool-card,html body .property-card,html body .listing-card,html body .resource-card,html body .feature-card,html body .content-card,html body .article-card,html body .contact-box,html body .form-card,html body .calculator-card,html body .result-card,html body .faq-list details,html body .stat-card,html body .step,html body .feature,html body .listing,html body .notice,html body .quick,html body .result,html body .filters,html body .featurebar,html body .toc,html body .note,html body .field,html body .tablewrap,html body .stats,html body .stat,html body .purpose-tab,html body .tab,html body .chip,html body .box{background:#20262D!important;color:#E8EBEE!important;border-color:#424B55!important}
-html body .card h1,html body .card h2,html body .card h3,html body .service h3,html body .hub-card b,html body .material b{color:#E8EBEE!important}
-html body .card p,html body .service p,html body .hub-card span,html body .material span{color:#B5BDC5!important}
-html body .btn,html body .button,html body .nav-cta,html body button,html body input[type=submit]{background:#F47721!important;color:#101317!important;border-color:#F47721!important}
-html body footer,html body .footer{background:#080A0D!important;color:#E8EBEE!important;border-color:#F47721!important}
-@media(max-width:850px){html body .links.open,html body .mobile-menu{background:#101419!important;color:#E8EBEE!important}html body .links.open a,html body .mobile-menu a{color:#E8EBEE!important}}
+body :where(button:hover,.btn:hover,.button:hover,a.button:hover,.nav-cta:hover,input[type=submit]:hover,input[type=button]:hover){background:#C5A66A!important;color:#292D2B!important;border-color:#C5A66A!important}
+body :where(.btn.outline,.btn.secondary,.button.secondary,.btn-outline){background:transparent!important;color:#C5A66A!important;border:1px solid #C5A66A!important;box-shadow:none!important}
+body :where(input,select,textarea){background:#292D2B!important;color:#F8F7F2!important;border:1px solid #075B40!important;accent-color:#C5A66A!important}
+body :where(input::placeholder,textarea::placeholder){color:#C5A66A!important}
+body :where(input:focus,select:focus,textarea:focus){outline:3px solid rgba(244,119,33,.18)!important;border-color:#C5A66A!important}
+body select option{background:#292D2B!important;color:#F8F7F2!important}
+body :where(table,thead,tbody,tr,td,th){border-color:#292D2B!important}
+body th{background:#292D2B!important;color:#F8F7F2!important}body td{background:#292D2B!important;color:#D7DDDA!important}
+body :where(footer,.footer){background:#292D2B!important;color:#F8F7F2!important;border-top:3px solid #C5A66A!important}
+body :where(footer,.footer) :where(p,span,b,strong,small,a){color:#D7DDDA!important}
+body :where(footer,.footer) a:hover{color:#C5A66A!important}
+body :where(.stat strong,.stats strong){color:#C5A66A!important}body :where(.stat small,.stats small){color:#D7DDDA!important}
+body :where(.visual-label,.visual-label span,.visual-label b,.skyline-silent-guide h2,.skyline-silent-guide p,.skyline-silent-guide b){color:#F8F7F2!important}
+body :where(.skyline-section-nav){background:#292D2B!important;border-color:#292D2B!important}
+body :where(.skyline-section-nav a){color:#F8F7F2!important}
+body :where(.skyline-section-nav a:hover){background:#292D2B!important;color:#C5A66A!important}
+body :where(.quick-actions a,.float-wa){background:#C5A66A!important;color:#292D2B!important}
+body :where(hr,.divider){border-color:#292D2B!important}body ::selection{background:#C5A66A!important;color:#292D2B!important}
+html body,html body main,html body article,html body aside{background-color:#292D2B!important;color:#F8F7F2!important}
+html body h1,html body h2,html body h3,html body h4,html body h5,html body h6,html body .section-title,html body .page-title,html body .section-head h2,html body .about-copy h2,html body .service h3,html body .card h3{color:#F8F7F2!important;text-shadow:none!important}
+html body p,html body li,html body label,html body small,html body .section-head p,html body .service p,html body .card p,html body .hub-card span,html body .material span{color:#D7DDDA!important}
+html body header,html body nav,html body .navbar,html body .site-header,html body .topbar,html body .links.open{background:#292D2B!important;color:#F8F7F2!important;border-color:#292D2B!important}
+html body header a,html body nav a,html body .navbar a,html body .site-header a,html body .topbar a,html body .links.open a{color:#F8F7F2!important}
+html body .hero,html body .page-hero,html body .banner,html body .why,html body .cta-section,html body .skyline-start,html body .projects-box,html body .callout,html body .contact-details,html body .visual,html body .logo-panel{background:linear-gradient(135deg,#292D2B,#292D2B)!important;color:#F8F7F2!important}
+html body .hero h1,html body .hero h2,html body .hero h3,html body .hero p,html body .hero li,html body .why h2,html body .why p,html body .projects-box h2,html body .projects-box p,html body .contact-details p,html body .contact-details a,html body .visual-label,html body .visual-label b,html body .visual-label span{color:#F8F7F2!important}
+html body .eyebrow,html body .section-head .eyebrow,html body .kicker,html body .section-kicker,html body .section-label,html body .tag,html body .num,html body .service .num,html body .detail small{color:#C5A66A!important}
+html body section,html body .section,html body .content-section,html body .page-section,html body .home-hub,html body .services,html body .details,html body .process,html body .faq,html body .contact,html body .materials-section,html body .resources-section,html body .guide-section,html body .skyline-construction-film{background-color:#292D2B!important;color:#F8F7F2!important}
+html body .home-hub,html body .services,html body .process,html body .materials-section,html body .resources-section,html body .guide-section,html body .band{background-color:#292D2B!important}
+html body .card,html body .service,html body .service-card,html body .hub-card,html body .material,html body .material-card,html body .panel,html body .tool-card,html body .property-card,html body .listing-card,html body .resource-card,html body .feature-card,html body .content-card,html body .article-card,html body .contact-box,html body .form-card,html body .calculator-card,html body .result-card,html body .faq-list details,html body .stat-card,html body .step,html body .feature,html body .listing,html body .notice,html body .quick,html body .result,html body .filters,html body .featurebar,html body .toc,html body .note,html body .field,html body .tablewrap,html body .stats,html body .stat,html body .purpose-tab,html body .tab,html body .chip,html body .box{background:#292D2B!important;color:#F8F7F2!important;border-color:#292D2B!important}
+html body .card h1,html body .card h2,html body .card h3,html body .service h3,html body .hub-card b,html body .material b{color:#F8F7F2!important}
+html body .card p,html body .service p,html body .hub-card span,html body .material span{color:#D7DDDA!important}
+html body .btn,html body .button,html body .nav-cta,html body button,html body input[type=submit]{background:#C5A66A!important;color:#292D2B!important;border-color:#C5A66A!important}
+html body footer,html body .footer{background:#292D2B!important;color:#F8F7F2!important;border-color:#C5A66A!important}
+@media(max-width:850px){html body .links.open,html body .mobile-menu{background:#292D2B!important;color:#F8F7F2!important}html body .links.open a,html body .mobile-menu a{color:#F8F7F2!important}}
 @media(prefers-reduced-motion:no-preference){body :where(.btn,.button,.service,.hub-card,.material,.card){transition:background .2s,border-color .2s,transform .2s,box-shadow .2s!important}}
