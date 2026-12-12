@@ -480,6 +480,185 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 }
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
 </style>
+
+<style id="skyline-homepage-rebuild-final-20261212">
+/* Clean homepage art direction: premium, bright, legible and responsive */
+:root{
+ --sk-pearl:#F8F7F2;--sk-emerald:#087A55;--sk-deep:#075B40;
+ --sk-gold:#C5A66A;--sk-silver:#D7DDDA;--sk-charcoal:#292D2B;
+}
+html body{background:var(--sk-pearl)!important;color:var(--sk-charcoal)!important}
+html body header{background:rgba(248,247,242,.97)!important;border-bottom:1px solid var(--sk-silver)!important;box-shadow:0 5px 22px rgba(7,91,64,.055)!important}
+html body header .brand,html body header .links,html body header .links a{color:var(--sk-deep)!important}
+html body header .brand small{color:#4E6259!important}
+html body header .brand img{background:#fff!important;border:1px solid var(--sk-silver)!important}
+html body .topbar{background:var(--sk-deep)!important;color:#fff!important}
+html body .topbar a{color:#fff!important}
+html body main section#home.sk-home-hero{
+ position:relative;isolation:isolate;overflow:hidden;min-height:0!important;
+ padding:clamp(58px,7vw,100px) 0 clamp(72px,8vw,112px)!important;
+ background:linear-gradient(120deg,#F8F7F2 0%,#F8F7F2 64%,#F0F2EC 100%)!important;
+ color:var(--sk-charcoal)!important;
+}
+html body main section#home.sk-home-hero:before{
+ content:"";position:absolute;z-index:-1;width:540px;height:540px;right:-230px;top:-250px;
+ border:1px solid rgba(8,122,85,.18);border-radius:50%;
+ box-shadow:0 0 0 34px rgba(8,122,85,.035),0 0 0 72px rgba(197,166,106,.05);
+}
+html body #home .sk-hero-grid{
+ width:min(1200px,calc(100% - 48px));display:grid!important;
+ grid-template-columns:minmax(0,1.02fr) minmax(360px,.98fr)!important;
+ align-items:center!important;gap:clamp(38px,6vw,86px)!important;
+}
+html body #home .sk-hero-copy{max-width:660px!important;padding:0!important;color:var(--sk-charcoal)!important}
+html body #home .sk-eyebrow{
+ display:flex;align-items:center;gap:12px;color:var(--sk-gold)!important;
+ font-size:11px!important;font-weight:800!important;letter-spacing:.2em!important;
+}
+html body #home .sk-eyebrow span{display:inline-block;width:34px;height:2px;background:var(--sk-gold)}
+html body #home .sk-hero-copy h1{
+ margin:23px 0 18px!important;font-family:Manrope,sans-serif!important;
+ font-size:clamp(48px,6.2vw,82px)!important;line-height:.99!important;
+ letter-spacing:-.065em!important;font-weight:800!important;color:var(--sk-deep)!important;
+ -webkit-text-fill-color:var(--sk-deep)!important;text-shadow:none!important;
+}
+html body #home .sk-hero-copy h1 em{font-style:normal!important;color:var(--sk-emerald)!important;-webkit-text-fill-color:var(--sk-emerald)!important}
+html body #home .sk-hero-copy h2{
+ margin:0 0 16px!important;font-size:clamp(19px,2vw,25px)!important;
+ line-height:1.4!important;font-weight:700!important;color:var(--sk-deep)!important;
+ -webkit-text-fill-color:var(--sk-deep)!important;
+}
+html body #home .sk-hero-copy .skyline-slogan{
+ margin:0 0 12px!important;color:var(--sk-emerald)!important;
+ -webkit-text-fill-color:var(--sk-emerald)!important;font-weight:800!important;
+}
+html body #home .sk-hero-copy>p:not(.skyline-slogan){
+ max-width:570px!important;margin:0 0 26px!important;color:var(--sk-charcoal)!important;
+ -webkit-text-fill-color:var(--sk-charcoal)!important;font-size:16px!important;line-height:1.85!important;
+}
+html body #home .sk-hero-actions{display:flex!important;gap:13px!important;flex-wrap:wrap!important}
+html body #home .sk-hero-actions .btn{
+ min-height:49px!important;padding:14px 20px!important;border-radius:5px!important;
+ font-size:12px!important;font-weight:800!important;letter-spacing:.025em!important;
+ box-shadow:0 8px 20px rgba(7,91,64,.12)!important;
+}
+html body #home .sk-hero-actions .btn.gold{background:var(--sk-emerald)!important;color:#fff!important;-webkit-text-fill-color:#fff!important;border:1px solid var(--sk-emerald)!important}
+html body #home .sk-hero-actions .btn.outline{background:transparent!important;color:var(--sk-deep)!important;-webkit-text-fill-color:var(--sk-deep)!important;border:1px solid var(--sk-gold)!important}
+html body #home .sk-whatsapp-link{
+ display:inline-flex!important;align-items:center;gap:8px;margin-top:17px!important;
+ padding:11px 14px!important;border:1px solid rgba(8,122,85,.22)!important;
+ border-radius:5px!important;background:#EAF1EB!important;color:var(--sk-deep)!important;
+ -webkit-text-fill-color:var(--sk-deep)!important;font-size:12px!important;font-weight:800!important;
+}
+html body #home .sk-trust-row{
+ display:flex!important;gap:0!important;flex-wrap:wrap!important;
+ margin-top:34px!important;padding-top:20px!important;border-top:1px solid var(--sk-silver)!important;
+}
+html body #home .sk-trust-row>div{display:flex!important;align-items:center!important;gap:10px!important;padding:0 18px!important;border-right:1px solid var(--sk-silver)!important}
+html body #home .sk-trust-row>div:first-child{padding-left:0!important}
+html body #home .sk-trust-row>div:last-child{border:0!important}
+html body #home .sk-trust-row strong{font-size:17px!important;color:var(--sk-gold)!important}
+html body #home .sk-trust-row span{font-size:11px!important;line-height:1.45!important;color:var(--sk-charcoal)!important;-webkit-text-fill-color:var(--sk-charcoal)!important}
+html body #home .sk-hero-visual{
+ position:relative!important;min-height:clamp(390px,43vw,560px)!important;
+ perspective:1200px!important;isolation:isolate!important;
+}
+html body #home .sk-blueprint-grid{
+ position:absolute!important;inset:4% 0 0 8%!important;border:1px solid rgba(8,122,85,.18)!important;
+ border-radius:18px!important;background-image:linear-gradient(rgba(8,122,85,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(8,122,85,.055) 1px,transparent 1px)!important;
+ background-size:25px 25px!important;transform:rotateY(-8deg) rotateX(3deg)!important;
+ box-shadow:18px 20px 0 rgba(8,122,85,.06)!important;
+}
+html body #home .sk-hero-image-frame{
+ position:absolute!important;inset:5% 5% 8% 8%!important;overflow:hidden!important;
+ border:9px solid #fff!important;border-radius:12px 12px 56px 12px!important;
+ transform:rotateY(-5deg) rotateX(2deg)!important;
+ box-shadow:0 28px 65px rgba(24,60,43,.19),0 0 0 1px rgba(197,166,106,.65)!important;
+}
+html body #home .sk-hero-image-frame img{width:100%!important;height:100%!important;object-fit:cover!important;filter:saturate(.82) contrast(1.04)!important}
+html body #home .sk-image-shade{position:absolute!important;inset:0!important;background:linear-gradient(145deg,rgba(7,91,64,.02),rgba(7,45,32,.25))!important}
+html body #home .sk-visual-label{
+ position:absolute!important;z-index:3!important;padding:11px 14px!important;
+ background:#fff!important;color:var(--sk-deep)!important;border:1px solid var(--sk-gold)!important;
+ border-radius:4px!important;font-size:10px!important;font-weight:800!important;letter-spacing:.12em!important;
+ box-shadow:0 10px 24px rgba(24,60,43,.12)!important;text-shadow:none!important;
+}
+html body #home .sk-label-top{top:1%!important;left:0!important}
+html body #home .sk-label-bottom{bottom:4%!important;left:0!important;display:flex!important;flex-direction:column!important;gap:3px!important}
+html body #home .sk-label-bottom b{font-size:22px!important;color:var(--sk-deep)!important}
+html body #home .sk-label-bottom span{font-size:9px!important;color:var(--sk-emerald)!important}
+html body #home .sk-floating-note{
+ position:absolute!important;z-index:4!important;right:0!important;bottom:15%!important;
+ display:flex!important;flex-direction:column!important;gap:5px!important;padding:16px 18px!important;
+ border:1px solid var(--sk-gold)!important;border-radius:5px!important;
+ background:var(--sk-deep)!important;box-shadow:0 16px 34px rgba(7,91,64,.22)!important;
+}
+html body #home .sk-floating-note strong{font-size:11px!important;letter-spacing:.1em!important;color:#fff!important}
+html body #home .sk-floating-note span{font-size:11px!important;color:#F8F7F2!important}
+html body #home .sk-gold-orbit{position:absolute!important;z-index:-1;right:0;top:0;width:100px;height:100px;border:1px solid rgba(197,166,106,.65)!important;border-radius:50%!important}
+html body main #skyline-experience{background:#F8F7F2!important;color:var(--sk-charcoal)!important}
+html body main #skyline-experience .sx-head h2,
+html body main #skyline-experience .sx-road-top h3,
+html body main #skyline-experience .sx-machine-copy h3,
+html body main #skyline-experience .sx-portal h3{color:var(--sk-deep)!important;-webkit-text-fill-color:var(--sk-deep)!important}
+html body main #skyline-experience .sx-head p,
+html body main #skyline-experience .sx-machine-copy p,
+html body main #skyline-experience .sx-portal p{color:var(--sk-charcoal)!important;-webkit-text-fill-color:var(--sk-charcoal)!important}
+html body main #skyline-experience .sx-hero-machine,
+html body main #skyline-experience .sx-road-panel,
+html body main #skyline-experience .sx-portal,
+html body main #skyline-experience .sx-timeline,
+html body main #skyline-experience .sx-explorer{background:#fff!important;color:var(--sk-charcoal)!important;border:1px solid var(--sk-silver)!important;box-shadow:0 14px 36px rgba(7,91,64,.07)!important}
+html body main #skyline-experience .sx-machine-copy,
+html body main #skyline-experience .sx-level-info{color:var(--sk-charcoal)!important}
+html body main #skyline-experience .sx-index,
+html body main #skyline-experience .sx-kicker{color:var(--sk-gold)!important}
+html body main #skyline-experience .sx-portal-btn{background:var(--sk-emerald)!important;color:#fff!important}
+html body main #skyline-experience .sx-phase{background:#F8F7F2!important;border:1px solid var(--sk-silver)!important}
+html body main #skyline-experience .sx-phase :is(b,strong,small){color:var(--sk-charcoal)!important}
+html body main #skyline-experience .sx-phase.active{border-color:var(--sk-gold)!important}
+html body main #skyline-experience .sx-level-info strong{color:var(--sk-deep)!important}
+html body main #skyline-experience .sx-road{background:var(--sk-deep)!important}
+html body main #skyline-experience .sx-road span{color:#fff!important}
+html body main #skyline-experience .sx-crane-scene,
+html body main #skyline-experience .sx-timeline-visual{background:linear-gradient(145deg,#F8F7F2,#E8EEEA)!important}
+html body main .section-head h2,
+html body main .about-copy h2{color:var(--sk-deep)!important;-webkit-text-fill-color:var(--sk-deep)!important}
+html body main .section-head p,
+html body main .about-copy p,
+html body main .service p,
+html body main .material span{color:#39443F!important;-webkit-text-fill-color:#39443F!important}
+html body main .service h3,
+html body main .material b,
+html body main .hub-card b{color:var(--sk-deep)!important;-webkit-text-fill-color:var(--sk-deep)!important}
+html body main .service,.html body main .material,.html body main .hub-card{background:#fff!important}
+html body main .why{background:var(--sk-deep)!important;color:#fff!important}
+html body main .why :is(h2,h3,b){color:#fff!important;-webkit-text-fill-color:#fff!important}
+html body main .why :is(p,span){color:#F1F4F0!important;-webkit-text-fill-color:#F1F4F0!important}
+html body main .contact-details,html body .footer{background:var(--sk-deep)!important;color:#fff!important}
+html body main .contact-details :is(small,a,span),html body .footer :is(a,b,span){color:#fff!important;-webkit-text-fill-color:#fff!important}
+@media(max-width:850px){
+ html body #home .sk-hero-grid{grid-template-columns:1fr!important;gap:30px!important}
+ html body #home .sk-hero-copy{max-width:760px!important}
+ html body #home .sk-hero-visual{min-height:420px!important;max-width:680px!important;width:100%!important;margin:auto!important}
+}
+@media(max-width:600px){
+ html body main section#home.sk-home-hero{padding:46px 0 60px!important}
+ html body #home .sk-hero-grid{width:calc(100% - 32px)!important;gap:28px!important}
+ html body #home .sk-hero-copy h1{font-size:clamp(43px,12vw,58px)!important;letter-spacing:-.055em!important}
+ html body #home .sk-hero-copy h2{font-size:19px!important}
+ html body #home .sk-hero-copy>p:not(.skyline-slogan){font-size:14px!important;line-height:1.8!important}
+ html body #home .sk-trust-row{gap:13px!important}
+ html body #home .sk-trust-row>div{padding:0 9px!important;gap:6px!important}
+ html body #home .sk-trust-row strong{font-size:14px!important}
+ html body #home .sk-trust-row span{font-size:9px!important}
+ html body #home .sk-hero-visual{min-height:340px!important}
+ html body #home .sk-hero-image-frame{inset:5% 3% 8% 5%!important;border-width:6px!important;border-radius:10px 10px 38px 10px!important}
+ html body #home .sk-label-top{font-size:8px!important;padding:9px 10px!important}
+ html body #home .sk-floating-note{right:0!important;bottom:13%!important;padding:11px 12px!important}
+ html body #home .sk-floating-note strong,html body #home .sk-floating-note span{font-size:9px!important}
+}
+</style>
 </head>
 <body>
 <div class="topbar"><div class="wrap"><span>ISLAMABAD & RAWALPINDI · PAKISTAN</span><span>Call / WhatsApp: <a href="tel:+923139826270">+92 313 9826270</a></span></div></div>
@@ -490,37 +669,36 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 </div></header>
 <main>
 <section class="hero sk-home-hero" id="home">
- <div class="wrap sk-hero-grid">
-  <div class="hero-content sk-hero-copy">
-   <div class="sk-eyebrow"><span></span> PRESTIGE · QUALITY · TRUST</div>
-   <h1>ARCHITECTURAL<br><em>EXCELLENCE.</em></h1>
-   <h2>Building better spaces. Creating lasting value.</h2>
-   <p class="skyline-slogan">Building Trust, Creating Excellence.</p>
-   <p>Construction, civil works, building-material sourcing and property support — coordinated for projects across Islamabad and Rawalpindi.</p>
-   <div class="actions sk-hero-actions">
-    <a class="btn gold" href="#services">Explore Our Services <b>→</b></a>
-    <a class="btn outline" href="#construction-in-action">Watch Project Videos <b>▷</b></a>
-   </div>
-   <a class="sk-whatsapp-link" href="https://whatsapp.com/channel/0029VbDsOAG96H4TxhWKRo0v" target="_blank" rel="noopener noreferrer">Follow SKYLINE on WhatsApp for material updates ↗</a>
-   <div class="sk-trust-row">
-    <div><strong>01</strong><span>Islamabad &amp;<br>Rawalpindi</span></div>
-    <div><strong>02</strong><span>Construction &amp;<br>Material Support</span></div>
-    <div><strong>03</strong><span>Direct Call &amp;<br>WhatsApp Support</span></div>
-   </div>
+  <div class="wrap sk-hero-grid">
+    <div class="hero-content sk-hero-copy">
+      <div class="sk-eyebrow"><span></span> SKYLINE CONSTRUCTION &amp; TRADING</div>
+      <h1>BUILDING<br><em>WITH PURPOSE.</em></h1>
+      <h2>Thoughtful construction. Reliable delivery.</h2>
+      <p class="skyline-slogan">Building Trust, Creating Excellence.</p>
+      <p>From construction and civil works to dependable building-material supply and property support — one coordinated partner for Islamabad and Rawalpindi.</p>
+      <div class="actions sk-hero-actions">
+        <a class="btn gold" href="#services">Explore our services <b>↗</b></a>
+        <a class="btn outline" href="#contact">Talk to our team <b>↗</b></a>
+      </div>
+      <a class="sk-whatsapp-link" href="https://whatsapp.com/channel/0029VbDsOAG96H4TxhWKRo0v" target="_blank" rel="noopener noreferrer">Follow our WhatsApp Channel for material updates ↗</a>
+      <div class="sk-trust-row">
+        <div><strong>01</strong><span>Islamabad &amp;<br>Rawalpindi</span></div>
+        <div><strong>02</strong><span>Construction &amp;<br>Material Supply</span></div>
+        <div><strong>03</strong><span>Clear, direct<br>communication</span></div>
+      </div>
+    </div>
+    <div class="sk-hero-visual">
+      <div class="sk-blueprint-grid"></div>
+      <div class="sk-hero-image-frame">
+        <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&amp;fit=crop&amp;w=1500&amp;q=90" alt="Contemporary residential architecture and landscaped exterior" fetchpriority="high">
+        <div class="sk-image-shade"></div>
+      </div>
+      <div class="sk-visual-label sk-label-top">DESIGN · ENGINEERING · DELIVERY</div>
+      <div class="sk-visual-label sk-label-bottom"><b>SKYLINE</b><span>BUILT ON TRUST</span></div>
+      <div class="sk-floating-note"><strong>BUILT AROUND YOU</strong><span>Planning · Quality · Care</span></div>
+      <div class="sk-gold-orbit"></div>
+    </div>
   </div>
-  <div class="sk-hero-visual">
-   <div class="sk-blueprint-grid"></div>
-   <div class="sk-hero-image-frame">
-    <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&amp;fit=crop&amp;w=1500&amp;q=90" alt="Contemporary luxury residence with architectural landscaping" fetchpriority="high">
-    <div class="sk-image-shade"></div>
-    <div class="sk-building-outline"><span></span><span></span><span></span></div>
-   </div>
-   <div class="sk-visual-label sk-label-top"><i></i> DESIGN · ENGINEERING · DELIVERY</div>
-   <div class="sk-visual-label sk-label-bottom"><b>SKYLINE</b><span>BUILT ON TRUST</span></div>
-   <div class="sk-floating-note"><strong>01 / 04</strong><span>Spaces shaped<br>with purpose</span></div>
-   <div class="sk-gold-orbit"></div>
-  </div>
- </div>
 </section>
 <section class="sx-experience" id="skyline-experience">
  <div class="wrap">
