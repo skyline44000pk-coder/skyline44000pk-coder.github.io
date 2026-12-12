@@ -1,1 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 120" role="img" aria-labelledby="title"><title id="title">SKYLINE</title><rect width="640" height="120" fill="#101317"/><text x="320" y="82" text-anchor="middle" fill="#E8EBEE" font-family="Arial,Helvetica,sans-serif" font-size="76" font-weight="800" letter-spacing="8">SKYLINE</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 120" role="img" aria-labelledby="title desc">
+<title id="title">SKYLINE Construction &amp; Trading</title>
+<desc id="desc">A clean typographic SKYLINE wordmark in emerald green with a muted gold accent and charcoal descriptor.</desc>
+<rect width="640" height="120" fill="none"/>
+<text x="320" y="72" text-anchor="middle" fill="#087A55" font-family="Arial,Helvetica,sans-serif" font-size="72" font-weight="800" letter-spacing="5">SKYLINE</text>
+<path d="M190 88H450" stroke="#C5A66A" stroke-width="2"/>
+<text x="320" y="108" text-anchor="middle" fill="#292D2B" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="600" letter-spacing="4">CONSTRUCTION &amp; TRADING</text>
+</svg>
