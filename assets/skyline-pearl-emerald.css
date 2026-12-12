@@ -159,3 +159,34 @@ html body .sk-home-hero{background:linear-gradient(115deg,#F8F7F2 0%,#F0F5EF 60%
 html body .sk-home-hero :is(h1,h2,h3,p,span,small){color:#292D2B!important;-webkit-text-fill-color:#292D2B!important}
 html body .sk-home-hero h1 em{color:#087A55!important;-webkit-text-fill-color:#087A55!important}
 html body .sk-home-hero .btn{color:#fff!important;-webkit-text-fill-color:#fff!important}
+
+
+/* SITE-WIDE FINAL LEGIBILITY ENFORCEMENT — Pearl White & Emerald */
+html,body{background:#F8F7F2!important;color:#292D2B!important}
+body main{background:#F8F7F2!important;color:#292D2B!important}
+body main>section:nth-of-type(odd){background:#F8F7F2!important}
+body main>section:nth-of-type(even){background:#FFFFFF!important}
+body main :is(h1,h2,h3,h4,h5,h6,.section-title,.page-title){color:#075B40!important;-webkit-text-fill-color:#075B40!important;opacity:1!important;text-shadow:none!important}
+body main :is(p,li,label,small,figcaption,dd,dt,legend,summary){color:#35443C!important;-webkit-text-fill-color:#35443C!important;opacity:1!important}
+body main :is(a:not(.btn):not(.button):not([class*="whatsapp"]),.text-link){color:#087A55!important;-webkit-text-fill-color:#087A55!important}
+body main :is(.card,.service,.service-card,.hub-card,.material,.material-card,.panel,.tool-card,.property-card,.listing-card,.resource-card,.feature-card,.content-card,.article-card,.form-card,.calculator-card,.result-card,.stat-card,.step,.feature,.listing,.notice,.quick,.result,.filters,details){
+ background:#FFFFFF!important;color:#292D2B!important;border-color:#D7DDDA!important
+}
+body main :is(.card,.service,.service-card,.hub-card,.material,.material-card,.panel,.tool-card,.property-card,.listing-card,.resource-card,.feature-card,.content-card,.article-card,.form-card,.calculator-card,.result-card,.stat-card,.step,.feature,.listing,.notice,.quick,.result,.filters,details) :is(h1,h2,h3,h4,h5,h6,strong,b){color:#075B40!important;-webkit-text-fill-color:#075B40!important}
+body main :is(.card,.service,.service-card,.hub-card,.material,.material-card,.panel,.tool-card,.property-card,.listing-card,.resource-card,.feature-card,.content-card,.article-card,.form-card,.calculator-card,.result-card,.stat-card,.step,.feature,.listing,.notice,.quick,.result,.filters,details) :is(p,li,small,label,span){color:#46554E!important;-webkit-text-fill-color:#46554E!important}
+body main :is(button,.btn,.button,a.button,input[type=submit],input[type=button]){background:#087A55!important;color:#FFFFFF!important;-webkit-text-fill-color:#FFFFFF!important;border-color:#087A55!important;opacity:1!important}
+body main :is(input,select,textarea){background:#FFFFFF!important;color:#292D2B!important;-webkit-text-fill-color:#292D2B!important;border:1px solid #AEBDB4!important}
+body main :is(input,textarea)::placeholder{color:#758179!important;-webkit-text-fill-color:#758179!important;opacity:1!important}
+body :is(header,.site-header,.navbar){background:#FFFFFF!important;color:#075B40!important;border-color:#D7DDDA!important}
+body :is(header,.site-header,.navbar) :is(a,span,strong,b,small){color:#075B40!important;-webkit-text-fill-color:#075B40!important}
+body :is(.topbar,.top,.announcement-bar,footer,.footer){background:#075B40!important;color:#FFFFFF!important}
+body :is(.topbar,.top,.announcement-bar,footer,.footer) :is(h1,h2,h3,h4,h5,h6,p,li,span,strong,b,small,a){color:#FFFFFF!important;-webkit-text-fill-color:#FFFFFF!important}
+/* Preserve intentionally dark showcase panels with high-contrast light lettering */
+body main :is(.sx-experience,.why,.contact-details,.visual,.callout,.skyline-silent-guide,.skyline-tutorial,.dark,.dark-section,.dark-panel,.hero-dark,.bg-dark,[data-theme=dark]){
+ color:#F8F7F2!important
+}
+body main :is(.sx-experience,.why,.contact-details,.visual,.callout,.skyline-silent-guide,.skyline-tutorial,.dark,.dark-section,.dark-panel,.hero-dark,.bg-dark,[data-theme=dark]) :is(h1,h2,h3,h4,h5,h6,p,li,label,small,span,strong,b,a){
+ color:#F8F7F2!important;-webkit-text-fill-color:#F8F7F2!important
+}
+body main .sx-experience :is(.sx-kicker,.sx-index,.sx-day strong,.sx-level-info strong){color:#D6B979!important;-webkit-text-fill-color:#D6B979!important}
+body main .skyline-feature-dock a{color:#FFFFFF!important;-webkit-text-fill-color:#FFFFFF!important}
