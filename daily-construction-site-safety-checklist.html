@@ -37,5 +37,6 @@
 const boxes=[...document.querySelectorAll('.check input')],progress=document.getElementById('progress');function update(){const n=boxes.filter(b=>b.checked).length;progress.textContent=n+' of '+boxes.length+' checks completed';}boxes.forEach(b=>b.addEventListener('change',update));document.getElementById('reset').addEventListener('click',()=>{boxes.forEach(b=>b.checked=false);update();});update();
 </script>
 
+
 <link rel="stylesheet" href="/assets/skyline-pearl-emerald.css?v=20261212-global-final">
 </body></html>
