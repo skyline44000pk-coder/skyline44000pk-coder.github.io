@@ -1,5 +1,5 @@
-const CACHE_NAME="skyline-app-v7";
-const APP_SHELL=["/","/index.html","/marketplace.html","/properties.html","/services.html","/materials-guide.html","/project-guide.html","/resources.html","/public-tools.html","/pakistan-guide.html","/property-tax.html","/construction-quotation.html","/manifest.webmanifest","/app-icon.svg","/app-icon.svg"];
+const CACHE_NAME="skyline-app-v8";
+const APP_SHELL=["/","/index.html","/marketplace.html","/properties.html","/services.html","/materials-guide.html","/project-guide.html","/resources.html","/public-tools.html","/pakistan-guide.html","/property-tax.html","/construction-quotation.html","/manifest.webmanifest","/app-icon.svg","/assets/skyline-pearl-emerald.css?v=20261212-premium1","/assets/skyline-wordmark.svg"];
 self.addEventListener("install",event=>{
   event.waitUntil(caches.open(CACHE_NAME).then(cache=>cache.addAll(APP_SHELL)).then(()=>self.skipWaiting()));
 });
