@@ -226,3 +226,85 @@ body main :is(button,.btn,.button,a.button,input[type=submit],input[type=button]
 }
 body main :is(input,select,textarea){background:#FFFFFF!important;color:#292D2B!important;-webkit-text-fill-color:#292D2B!important;border:1px solid #AEBDB4!important}
 body main :is(input,textarea)::placeholder{color:#758179!important;-webkit-text-fill-color:#758179!important;opacity:1!important}
+
+
+/* DELIVERY WITH PURPOSE — unified reference treatment across every page */
+html body,html body main,html body main>section,html body main>article,
+html body main>.band,html body main>.hero,html body main>.page-hero,
+html body main>.dark,html body main>.dark-section,html body main>.dark-panel,
+html body main>.visual,html body main>.why,html body main>.sx-experience,
+html body main>[data-theme="dark"],html body .page-content,html body .page-section,
+html body .content-section,html body .section-wrap,html body .main-content{
+  background-color:#F8F7F2!important;
+  background-image:none!important;
+  color:#292D2B!important;
+}
+html body{background:#F8F7F2!important;color:#292D2B!important}
+html body main :is(h1,h2,h3,h4,h5,h6,.section-title,.page-title,.eyebrow,.kicker,.section-kicker,.section-label){
+  color:#075B40!important;-webkit-text-fill-color:#075B40!important;text-shadow:none!important;opacity:1!important
+}
+html body main :is(p,li,label,small,figcaption,dd,dt,legend,summary,span){
+  color:#35443C!important;-webkit-text-fill-color:#35443C!important;opacity:1!important
+}
+html body main :is(a:not(.btn):not(.button):not([class*="whatsapp"]),.text-link){
+  color:#087A55!important;-webkit-text-fill-color:#087A55!important
+}
+html body main :is(.card,.service,.service-card,.hub-card,.material,.material-card,.panel,.tool-card,
+.property-card,.listing-card,.resource-card,.feature-card,.content-card,.article-card,.contact-box,
+.form-card,.calculator-card,.result-card,.stat-card,.step,.feature,.listing,.notice,.quick,.result,
+.filters,.faq details,details,.sx-road-panel,.sx-timeline,.sx-explorer){
+  background:#FFFFFF!important;background-image:none!important;color:#292D2B!important;
+  border:1px solid #D7DDDA!important;box-shadow:0 12px 30px rgba(7,91,64,.07)!important
+}
+html body main :is(.card,.service,.service-card,.hub-card,.material,.material-card,.panel,.tool-card,
+.property-card,.listing-card,.resource-card,.feature-card,.content-card,.article-card,.contact-box,
+.form-card,.calculator-card,.result-card,.stat-card,.step,.feature,.listing,.notice,.quick,.result,
+.filters,.faq details,details,.sx-road-panel,.sx-timeline,.sx-explorer) :is(h1,h2,h3,h4,h5,h6,strong,b){
+  color:#075B40!important;-webkit-text-fill-color:#075B40!important
+}
+html body main :is(.card,.service,.service-card,.hub-card,.material,.material-card,.panel,.tool-card,
+.property-card,.listing-card,.resource-card,.feature-card,.content-card,.article-card,.contact-box,
+.form-card,.calculator-card,.result-card,.stat-card,.step,.feature,.listing,.notice,.quick,.result,
+.filters,.faq details,details,.sx-road-panel,.sx-timeline,.sx-explorer) :is(p,li,small,label,span){
+  color:#46554E!important;-webkit-text-fill-color:#46554E!important
+}
+html body main :is(button,.btn,.button,a.button,input[type=submit],input[type=button],.whatsapp-btn){
+  background:#087A55!important;background-image:none!important;color:#FFFFFF!important;
+  -webkit-text-fill-color:#FFFFFF!important;border:1px solid #087A55!important;box-shadow:0 7px 18px rgba(8,122,85,.14)!important
+}
+html body main :is(input,select,textarea){background:#FFFFFF!important;color:#292D2B!important;-webkit-text-fill-color:#292D2B!important;border:1px solid #BFCBC4!important}
+html body main :is(input,textarea)::placeholder{color:#758179!important;-webkit-text-fill-color:#758179!important;opacity:1!important}
+html body :is(header,.site-header,.navbar,.topbar,.top,.announcement-bar,footer,.footer){
+  background:#F8F7F2!important;background-image:none!important;color:#075B40!important;
+  border-color:#D7DDDA!important;box-shadow:0 5px 22px rgba(7,91,64,.045)!important
+}
+html body :is(header,.site-header,.navbar,.topbar,.top,.announcement-bar,footer,.footer) :is(a,p,li,span,strong,b,small,h1,h2,h3,h4,h5,h6){
+  color:#075B40!important;-webkit-text-fill-color:#075B40!important
+}
+/* Match the DELIVERY WITH PURPOSE reference panel */
+html body main .sx-experience{
+  background:#F8F7F2!important;background-image:none!important;color:#292D2B!important
+}
+html body main .sx-experience :is(h1,h2,h3,h4,h5,h6){color:#075B40!important;-webkit-text-fill-color:#075B40!important}
+html body main .sx-experience :is(p,li,label,small,span,strong,b){color:#35443C!important;-webkit-text-fill-color:#35443C!important}
+html body main .sx-experience :is(.sx-road-panel,.sx-timeline,.sx-explorer,.sx-road-top){background:#FFFFFF!important;color:#292D2B!important;border-color:#D7DDDA!important}
+html body main .sx-experience .sx-road-top :is(h1,h2,h3,h4,p,span,small){color:#075B40!important;-webkit-text-fill-color:#075B40!important}
+html body main .sx-experience .sx-road-top h3 em,html body main .sx-experience .sx-head h2 em{color:#087A55!important;-webkit-text-fill-color:#087A55!important}
+html body main .sx-experience .sx-road{background:#087A55!important;color:#FFFFFF!important}
+html body main .sx-experience .sx-road span{color:#FFFFFF!important;-webkit-text-fill-color:#FFFFFF!important}
+html body main .sx-experience .sx-phase{background:#FFFFFF!important;border-color:#D7DDDA!important}
+html body main .sx-experience .sx-phase :is(strong,small,b){color:#075B40!important;-webkit-text-fill-color:#075B40!important}
+html body main .sx-experience .sx-phase.active{background:#E8F3ED!important;border-color:#C5A66A!important}
+html body main .sx-experience .sx-building button{background:#FFFFFF!important;color:#075B40!important;-webkit-text-fill-color:#075B40!important}
+html body main .sx-experience .sx-building button.selected{background:#087A55!important;color:#FFFFFF!important;-webkit-text-fill-color:#FFFFFF!important}
+html body main .sx-experience .sx-portal-btn{background:#C5A66A!important;color:#292D2B!important;-webkit-text-fill-color:#292D2B!important}
+html body main .sx-experience .sx-service-grid a{background:#FFFFFF!important;border:1px solid #D7DDDA!important}
+html body main .sx-experience .sx-service-grid a :is(strong,b,span){color:#075B40!important;-webkit-text-fill-color:#075B40!important}
+@media(prefers-reduced-motion:no-preference){
+ html body main :is(.card,.service,.service-card,.hub-card,.material-card,.tool-card,.property-card,.listing-card,.feature-card){
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease!important
+ }
+ html body main :is(.card,.service,.service-card,.hub-card,.material-card,.tool-card,.property-card,.listing-card,.feature-card):hover{
+  transform:translateY(-3px);box-shadow:0 18px 38px rgba(7,91,64,.12)!important;border-color:#C5A66A!important
+ }
+}
