@@ -507,3 +507,17 @@ body main .sx-experience .sx-building button.selected{
 .skyline-migrated-properties-3{font:800 38px Manrope;letter-spacing:-1.4px}
 
 .skyline-migrated-properties-4{padding-left:20px}
+
+/* Migrated former inline style attributes — site-wide palette audit 2026-12-12 */
+
+.skyline-migrated-resources-1{background:#F8F7F2}
+
+.skyline-migrated-resources-2{margin:18px 0}
+
+.skyline-migrated-resources-3{background:#F8F7F2}
+
+.skyline-migrated-resources-4{height:30px}
+
+.skyline-migrated-resources-5{padding-top:0}
+
+.skyline-migrated-index-1{margin:24px 0 0;color:var(--muted);font-size:13px;line-height:1.8}
