@@ -3108,6 +3108,59 @@ footer :is(a,p,span,b,small),.footer :is(a,p,span,b,small){color:#F8F7F2!importa
 img{max-width:100%}
 @media(max-width:760px){header .brand-wordmark{width:155px!important;height:42px!important;max-width:52vw!important}#home .sk-hero-grid{grid-template-columns:1fr!important}#home .sk-hero-visual{min-height:340px!important}#skyline-floating-whatsapp{right:12px!important;bottom:calc(12px + env(safe-area-inset-bottom))!important;padding:11px 14px!important}}
 </style>
+
+<style id="skyline-mobile-homepage-correction-20261212">
+/* Homepage mobile and visual correction: use the approved pearl/emerald palette */
+html,body{background:#F8F7F2!important;overflow-x:hidden!important}
+body>header{margin:0!important}
+body main{margin:0!important;padding:0!important;background:#F8F7F2!important}
+body main>section#home.sk-home-hero{
+ background:#F8F7F2!important;background-image:none!important;color:#292D2B!important;
+ margin:0!important;padding:clamp(28px,4vw,54px) 0 42px!important;min-height:0!important;
+}
+body main>section#home.sk-home-hero .wrap{width:min(1160px,calc(100% - 32px))!important}
+#home .sk-hero-grid{display:grid!important;grid-template-columns:minmax(0,1.02fr) minmax(280px,.98fr)!important;gap:clamp(22px,4vw,54px)!important;align-items:center!important}
+#home .hero-content{max-width:none!important;padding:0!important;min-height:0!important}
+#home .sk-hero-copy h1{font-size:clamp(38px,5vw,66px)!important;line-height:1.02!important;letter-spacing:-.045em!important;color:#075B40!important;margin:14px 0 16px!important}
+#home .sk-hero-copy h1 em{color:#087A55!important}
+#home .sk-eyebrow{font-size:10px!important;letter-spacing:.13em!important;color:#C5A66A!important}
+#home .sk-hero-copy h2{font-size:clamp(18px,2vw,25px)!important;line-height:1.3!important;color:#075B40!important;margin:0 0 13px!important}
+#home .sk-hero-copy>p{font-size:15px!important;line-height:1.7!important;color:#292D2B!important;margin:0 0 20px!important}
+#home .sk-hero-actions{display:flex!important;flex-wrap:wrap!important;gap:12px!important}
+#home .sk-hero-actions .btn{min-height:52px!important;padding:14px 18px!important;font-size:12px!important;font-weight:800!important;letter-spacing:.025em!important;border-radius:7px!important;white-space:normal!important;text-align:center!important;line-height:1.35!important}
+#home .sk-hero-actions .btn.gold{background:#087A55!important;color:#F8F7F2!important;border:2px solid #087A55!important}
+#home .sk-hero-actions .btn.outline{background:#075B40!important;color:#FFFFFF!important;-webkit-text-fill-color:#FFFFFF!important;border:2px solid #C5A66A!important;box-shadow:0 8px 22px rgba(7,91,64,.18)!important}
+#home .sk-hero-actions .btn.outline b{color:#FFFFFF!important}
+#home .sk-ai-prompt{margin-top:22px!important;padding:16px 18px!important;background:#FFFFFF!important;border:1px solid #D7DDDA!important;border-left:4px solid #087A55!important;border-radius:12px!important;box-shadow:0 12px 28px rgba(7,91,64,.08)!important}
+#home .sk-ai-prompt strong{display:block;color:#075B40!important;font-size:15px!important}
+#home .sk-ai-prompt span{display:block;color:#292D2B!important;font-size:13px!important;margin-top:5px!important}
+#home .sk-ai-prompt button{margin-top:12px!important;background:#087A55!important;color:#FFFFFF!important;border:0!important;border-radius:999px!important;padding:12px 18px!important;font-weight:800!important}
+#home .sk-hero-visual{display:block!important;position:relative!important;min-height:clamp(330px,40vw,510px)!important}
+#home .sk-hero-image-frame{position:absolute!important;inset:4% 4% 8% 7%!important;display:block!important;overflow:hidden!important;background:#E8EFEA!important;border:8px solid #FFFFFF!important;border-radius:18px 18px 58px 18px!important;box-shadow:0 22px 55px rgba(7,91,64,.2)!important}
+#home .sk-hero-image-frame img{display:block!important;width:100%!important;height:100%!important;object-fit:cover!important;opacity:1!important;visibility:visible!important}
+#home .sk-blueprint-grid{display:block!important}
+#home .sk-visual-label{background:#F8F7F2!important;color:#075B40!important;border:1px solid #C5A66A!important;box-shadow:0 8px 20px rgba(7,91,64,.12)!important}
+#home .sk-visual-label *{color:#075B40!important}
+#home .sk-floating-note{background:#075B40!important;color:#FFFFFF!important;border:1px solid #C5A66A!important}
+#home .sk-floating-note *{color:#FFFFFF!important}
+header .brand{display:flex!important;align-items:center!important;justify-content:flex-start!important;width:auto!important;max-width:55vw!important;height:auto!important;padding:0!important;background:transparent!important;border:0!important;box-shadow:none!important}
+header .brand-wordmark{display:block!important;width:160px!important;height:112px!important;max-width:55vw!important;object-fit:contain!important;border:0!important;border-radius:0!important;background:transparent!important}
+header .nav{min-height:88px!important;height:auto!important}
+@media(max-width:760px){
+ body main>section#home.sk-home-hero{padding:22px 0 32px!important}
+ #home .sk-hero-grid{grid-template-columns:1fr!important;gap:20px!important}
+ #home .hero-content{padding:0!important}
+ #home .sk-hero-copy h1{font-size:clamp(34px,9vw,48px)!important;line-height:1.02!important;margin:12px 0!important}
+ #home .sk-hero-copy h2{font-size:19px!important}
+ #home .sk-hero-copy>p{font-size:14px!important}
+ #home .sk-hero-actions{display:grid!important;grid-template-columns:1fr!important}
+ #home .sk-hero-actions .btn{width:100%!important;min-height:54px!important;font-size:13px!important}
+ #home .sk-hero-visual{min-height:330px!important;order:2!important}
+ #home .sk-hero-image-frame{inset:3% 3% 7% 4%!important;border-width:6px!important}
+ header .nav{min-height:78px!important;height:auto!important;padding-top:8px!important;padding-bottom:8px!important}
+ header .brand-wordmark{width:138px!important;height:98px!important;max-width:48vw!important}
+}
+</style>
 </body></html>
 
 <!-- SKYLINE Pages publish refresh: 2026-12-09 -->
