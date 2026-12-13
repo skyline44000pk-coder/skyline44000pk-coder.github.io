@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">SKYLINE modern 3D house illustration</title><desc id="desc">A premium two-storey contemporary villa with glass windows, balcony, landscaped garden and isometric architectural depth.</desc>
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#f7f8f4"/><stop offset="1" stop-color="#e8eee8"/></linearGradient>
+ <linearGradient id="wall" x2="1" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#dfe6e1"/></linearGradient>
+ <linearGradient id="side" x2="1" y2="1"><stop stop-color="#cbd6cf"/><stop offset="1" stop-color="#9cac9f"/></linearGradient>
+ <linearGradient id="roof" x2="1" y2="1"><stop stop-color="#3b4743"/><stop offset="1" stop-color="#172923"/></linearGradient>
+ <linearGradient id="glass" x2="1" y2="1"><stop stop-color="#9ec8c0"/><stop offset=".5" stop-color="#315b55"/><stop offset="1" stop-color="#173b35"/></linearGradient>
+ <linearGradient id="wood" x2="0" y2="1"><stop stop-color="#bd8954"/><stop offset="1" stop-color="#80512f"/></linearGradient>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%"><feGaussianBlur stdDeviation="18"/></filter>
+</defs>
+<rect width="1200" height="760" rx="34" fill="url(#sky)"/>
+<ellipse cx="610" cy="655" rx="450" ry="48" fill="#61766a" opacity=".22" filter="url(#shadow)"/>
+<path d="M90 625 600 505l510 120-505 112Z" fill="#d6ded7"/>
+<path d="m90 625 510 112v-24L90 602Z" fill="#b5c2b9"/>
+<path d="m600 737 510-112v-23L600 713Z" fill="#9eafa4"/>
+<!-- ground and garden -->
+<path d="m120 615 250-60 180 40-245 68Z" fill="#8aab83"/>
+<path d="m770 610 200-47 130 31-206 52Z" fill="#8aab83"/>
+<g fill="#397b55"><circle cx="190" cy="570" r="24"/><circle cx="220" cy="560" r="31"/><circle cx="250" cy="572" r="23"/><circle cx="950" cy="572" r="28"/><circle cx="988" cy="561" r="34"/><circle cx="1025" cy="575" r="25"/></g>
+<g fill="#6e9a68"><circle cx="204" cy="552" r="18"/><circle cx="239" cy="548" r="19"/><circle cx="972" cy="548" r="20"/><circle cx="1008" cy="546" r="19"/></g>
+<!-- lower floor volume -->
+<path d="m300 410 355-132 315 112-357 146Z" fill="#eef2ed"/>
+<path d="m300 410 313 126v151L300 555Z" fill="url(#wall)"/>
+<path d="m613 536 357-146v160L613 687Z" fill="url(#side)"/>
+<!-- lower windows -->
+<path d="m345 431 205 83v114l-205-83Z" fill="url(#glass)" stroke="#f8fbf8" stroke-width="12"/>
+<path d="m445 472 0 113M345 488l205 82" stroke="#d8e5df" stroke-width="7"/>
+<path d="m650 553 267-108v111L650 665Z" fill="url(#glass)" stroke="#f6f8f5" stroke-width="12"/>
+<path d="m783 499v111M650 609l267-108" stroke="#d8e5df" stroke-width="7"/>
+<!-- entrance -->
+<path d="m560 548 68 27v113l-68-27Z" fill="url(#wood)" stroke="#f8f6ef" stroke-width="8"/>
+<circle cx="612" cy="624" r="5" fill="#e5c28a"/>
+<!-- upper floor -->
+<path d="m375 275 280-105 273 96-286 108Z" fill="#f9faf7"/>
+<path d="m375 275 267 99v143L375 414Z" fill="url(#wall)"/>
+<path d="m642 374 286-108v148L642 520Z" fill="url(#side)"/>
+<!-- upper glazing -->
+<path d="m408 292 204 76v113l-204-76Z" fill="url(#glass)" stroke="#fff" stroke-width="11"/>
+<path d="m510 330v113M408 350l204 76" stroke="#dbe8e2" stroke-width="7"/>
+<path d="m668 373 220-83v104l-220 84Z" fill="url(#glass)" stroke="#fff" stroke-width="11"/>
+<path d="m778 331v105M668 425l220-83" stroke="#dbe8e2" stroke-width="7"/>
+<!-- balcony slab and glass -->
+<path d="m365 420 286 106 300-114-287-105Z" fill="#fff" opacity=".92"/>
+<path d="m383 421 268 98 277-105" fill="none" stroke="#aab8ae" stroke-width="8"/>
+<path d="m383 421 0 38 268 98 277-105v-36" fill="none" stroke="#8ba69a" stroke-width="5"/>
+<path d="m430 440 0 37M520 473v38M610 505v34M705 491v35M800 456v35" stroke="#eaf1ec" stroke-width="4"/>
+<!-- roof canopy -->
+<path d="m320 276 337-128 313 111-340 131Z" fill="url(#roof)"/>
+<path d="m320 276 310 114v21L320 297Z" fill="#263b34"/>
+<path d="m630 390 340-131v22L630 411Z" fill="#12271f"/>
+<path d="m355 267 302-113 266 96-302 114Z" fill="#dfe7e0" opacity=".25"/>
+<!-- wood soffit -->
+<path d="m375 295 255 94 295-113-257-94Z" fill="url(#wood)" opacity=".92"/>
+<path d="m410 299 220 82M470 276l220 82M530 253l220 82M590 231l220 82" stroke="#d7a16c" stroke-width="5" opacity=".65"/>
+<!-- architectural accents -->
+<path d="m300 410 0 145 28 12V421Z" fill="#34463e"/>
+<path d="m928 266 0 149 28-11V255Z" fill="#34463e"/>
+<path d="m642 536 0 151 22-9V527Z" fill="#52665b"/>
+<!-- plants -->
+<g fill="#397a51"><path d="M265 605q-45-55-22-94 43 39 22 94ZM266 606q-8-69 35-92 16 57-35 92ZM266 607q-54-26-57-68 52 7 57 68Z"/><path d="M1000 609q-42-58-16-99 40 42 16 99ZM1000 610q-6-69 39-88 13 57-39 88Z"/></g>
+<g fill="#dce7df"><ellipse cx="266" cy="614" rx="30" ry="10"/><ellipse cx="1000" cy="618" rx="29" ry="10"/></g>
+</svg>
