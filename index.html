@@ -738,7 +738,7 @@ body main a:not(.btn):not(.button){color:var(--sk-deep)}
   </div>
   <div class="sk-hero-visual">
    <div class="sk-blueprint-grid"></div>
-   <div class="sk-hero-image-frame"><img src="/assets/skyline-3d-house.svg" alt="Premium 3D illustration of a modern two-storey house" fetchpriority="high"><div class="sk-image-shade"></div></div>
+   <div class="sk-hero-image-frame"><img src="/assets/skyline-completed-villa-animation.webp?v=1" alt="SKYLINE animated transformation from construction foundation to completed modern villa" fetchpriority="high" decoding="async"><div class="sk-image-shade"></div></div>
    
    
    
@@ -3462,6 +3462,38 @@ main>section#home.sk-home-hero{display:block!important;min-height:0!important;ma
 }
 @media(prefers-reduced-motion:reduce){
  #home .sk-hero-image-frame,#home .sk-hero-image-frame img,#home .sk-hero-image-frame:after{animation:none!important;transform:none!important}
+}
+</style>
+
+
+<style id="skyline-approved-animated-house-final-20261213">
+/* Approved SKYLINE animated construction-to-completion hero */
+html body #home .sk-hero-visual{
+ min-height:clamp(480px,52vw,680px)!important;
+ aspect-ratio:4/5!important;
+ perspective:none!important;
+}
+html body #home .sk-blueprint-grid{display:none!important}
+html body #home .sk-hero-image-frame{
+ inset:0!important;overflow:hidden!important;
+ border:0!important;border-radius:14px!important;
+ background:#F8F7F2!important;
+ transform:none!important;
+ box-shadow:0 22px 54px rgba(7,91,64,.14),0 0 0 1px rgba(197,166,106,.55)!important;
+}
+html body #home .sk-hero-image-frame img{
+ display:block!important;width:100%!important;height:100%!important;
+ object-fit:contain!important;object-position:center!important;
+ filter:none!important;border-radius:14px!important;
+ animation:skylineVillaCamera 16s ease-in-out infinite alternate!important;
+}
+html body #home .sk-image-shade{display:none!important}
+@media(max-width:760px){
+ html body #home .sk-hero-visual{min-height:0!important;height:auto!important;aspect-ratio:4/5!important;margin-top:22px!important}
+ html body #home .sk-hero-image-frame{inset:0!important}
+}
+@media(prefers-reduced-motion:reduce){
+ html body #home .sk-hero-image-frame img{animation:none!important}
 }
 </style>
 
