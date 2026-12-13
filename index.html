@@ -3288,6 +3288,21 @@ img{max-width:100%}
  #home .sk-hero-visual{min-height:300px!important}
  #construction-in-action .cia-grid{grid-template-columns:1fr!important}
 }
+
+/* Final site-wide consistency pass: remove leftover dark/navy section treatments */
+html,body,#app,.site-shell{background:var(--sk-pearl)!important;color:var(--sk-charcoal)!important}
+main,main>section,main>div>section,main section:not(.skyline-community-bar){background-color:var(--sk-pearl)!important;color:var(--sk-charcoal)!important}
+main section:is(.why,.skyline-film,.sx-experience,.feature-hub,.skyline-construction-film){background:var(--sk-pearl)!important;color:var(--sk-charcoal)!important}
+main section :is(h1,h2,h3,h4,h5,h6,.section-title,.page-title,.title){color:var(--sk-deep)!important;-webkit-text-fill-color:var(--sk-deep)!important;text-shadow:none!important}
+main section :is(p,li,label,small,figcaption,dd,dt,legend,summary,span,.muted,.description,.subtitle){color:var(--sk-charcoal)!important;-webkit-text-fill-color:var(--sk-charcoal)!important}
+main section :is(.eyebrow,.sk-eyebrow,.scf-kicker,.sx-kicker,.num){color:var(--sk-emerald)!important;-webkit-text-fill-color:var(--sk-emerald)!important}
+main section :is(.card,.service-card,.hub-card,.material-card,.panel,.tool-card,.property-card,.listing-card,.resource-card,.feature-card,.content-card,.article-card,.form-card,.calculator-card,.result-card,.stat-card,.step,.feature,.listing,.notice,.filters,.sx-road-panel,.sx-timeline,.sx-explorer,.sx-level-info,.cia-card){background:#fff!important;background-image:none!important;color:var(--sk-charcoal)!important;border:1px solid var(--sk-silver)!important}
+main section :is(.card,.service-card,.hub-card,.material-card,.panel,.tool-card,.property-card,.listing-card,.resource-card,.feature-card,.content-card,.article-card,.form-card,.calculator-card,.result-card,.stat-card,.step,.feature,.listing,.notice,.filters,.sx-road-panel,.sx-timeline,.sx-explorer,.sx-level-info,.cia-card) :is(h1,h2,h3,h4,h5,h6,strong,b){color:var(--sk-deep)!important;-webkit-text-fill-color:var(--sk-deep)!important}
+main section :is(.btn,.button,button,input[type=submit],input[type=button],.whatsapp-btn,.sx-portal-btn){background:var(--sk-emerald)!important;color:#fff!important;-webkit-text-fill-color:#fff!important;border-color:var(--sk-emerald)!important}
+main section :is(.btn.outline,.button.secondary,button.secondary){background:#fff!important;color:var(--sk-deep)!important;-webkit-text-fill-color:var(--sk-deep)!important;border:1px solid var(--sk-gold)!important}
+main section :is(input,select,textarea){background:#fff!important;color:var(--sk-charcoal)!important;border:1px solid var(--sk-silver)!important}
+main section :is(input,select,textarea)::placeholder{color:#626A65!important;opacity:1!important}
+@media(max-width:760px){main section{padding-left:0; padding-right:0}main section .wrap{width:min(1160px,calc(100% - 32px))!important}}
 </style>
 
 </body></html>
