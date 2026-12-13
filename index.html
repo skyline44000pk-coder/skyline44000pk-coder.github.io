@@ -3420,6 +3420,51 @@ main>section#home.sk-home-hero{display:block!important;min-height:0!important;ma
  #home .sk-hero-image-frame img{aspect-ratio:1.3/1!important}
 }
 </style>
+
+<style id="skyline-finished-villa-motion-20261213">
+/* Cinematic motion for the completed SKYLINE villa */
+#home .sk-hero-visual{perspective:1400px!important;transform-style:preserve-3d!important}
+#home .sk-hero-image-frame{
+ transform-origin:50% 55%!important;
+ animation:skylineVillaFloat 8s ease-in-out infinite!important;
+ will-change:transform!important;
+}
+#home .sk-hero-image-frame img{
+ animation:skylineVillaCamera 16s ease-in-out infinite alternate!important;
+ transform-origin:52% 48%!important;
+ will-change:transform!important;
+ filter:saturate(.94) contrast(1.06) brightness(1.015)!important;
+}
+#home .sk-image-shade{
+ background:linear-gradient(118deg,rgba(255,255,255,.12) 0%,transparent 34%,rgba(7,91,64,.08) 100%)!important;
+ pointer-events:none!important;
+}
+#home .sk-hero-image-frame:after{
+ content:"";position:absolute;inset:0;pointer-events:none;z-index:2;
+ background:linear-gradient(112deg,transparent 34%,rgba(255,255,255,.22) 48%,transparent 61%);
+ transform:translateX(-115%);animation:skylineVillaSheen 10s ease-in-out infinite;
+}
+@keyframes skylineVillaFloat{
+ 0%,100%{transform:translate3d(0,0,0) rotateY(-5deg) rotateX(2deg)}
+ 50%{transform:translate3d(0,-9px,0) rotateY(-2deg) rotateX(1deg)}
+}
+@keyframes skylineVillaCamera{
+ 0%{transform:scale(1.015) translate3d(-.25%,.15%,0)}
+ 100%{transform:scale(1.085) translate3d(.35%,-.2%,0)}
+}
+@keyframes skylineVillaSheen{
+ 0%,35%{transform:translateX(-115%)}
+ 65%,100%{transform:translateX(115%)}
+}
+@media(max-width:760px){
+ #home .sk-hero-image-frame{animation:skylineVillaMobileFloat 8s ease-in-out infinite!important}
+ @keyframes skylineVillaMobileFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+}
+@media(prefers-reduced-motion:reduce){
+ #home .sk-hero-image-frame,#home .sk-hero-image-frame img,#home .sk-hero-image-frame:after{animation:none!important;transform:none!important}
+}
+</style>
+
 </body></html>
 
 <!-- SKYLINE Pages publish refresh: 2026-12-09 -->
