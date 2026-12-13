@@ -731,11 +731,10 @@ body main a:not(.btn):not(.button){color:var(--sk-deep)}
    <h1>BUILDING TRUST,<br><em>CREATING EXCELLENCE</em></h1>
    <h2>Construction, Civil Works &amp; Building Material Support</h2>
    <p>Practical construction services, civil works and building-material sourcing for projects across Islamabad and Rawalpindi.</p>
-   <div class="actions sk-hero-actions">
-    <a class="btn gold" href="#construction-in-action">Explore Our Projects <b>→</b></a>
-    <a class="btn outline" href="#construction-in-action">Watch Project Videos &amp; 3D Tour <b>▷</b></a>
+   <div class="actions sk-hero-actions" aria-label="Main homepage links">
+    <a class="btn gold" href="#services">OUR SERVICES <b>→</b></a>
+    <a class="btn outline" href="#construction-in-action">PROJECT VIDEOS <b>▷</b></a>
    </div>
-   <div class="sk-ai-prompt"><div><strong>✦ Skyline AI Assistant</strong><span>Ask anything: “Cost estimate for 5-marla luxury villa?”</span></div><button type="button" onclick="document.getElementById('skyline-ai-launcher')?.click()">Try Skyline AI Estimator ✦</button></div>
   </div>
   <div class="sk-hero-visual">
    <div class="sk-blueprint-grid"></div>
@@ -3382,6 +3381,20 @@ main>section#home.sk-home-hero{display:block!important;min-height:0!important;ma
  #construction-in-action .cia-grid{grid-template-columns:1fr!important}
 }
 @media(max-width:420px){#home .sk-hero-grid{width:calc(100% - 30px)!important}#home .sk-hero-visual{min-height:255px!important}#home .sk-hero-copy h1{font-size:36px!important}}
+</style>
+
+<style id="skyline-two-home-buttons-20261213">
+/* Homepage: exactly two prominent primary actions */
+#home .sk-hero-actions{display:flex!important;align-items:stretch!important;gap:12px!important;flex-wrap:nowrap!important;width:100%!important;margin:18px 0 12px!important}
+#home .sk-hero-actions .btn{flex:1 1 0!important;min-width:0!important;min-height:56px!important;padding:14px 18px!important;border-radius:8px!important;font:800 13px/1.25 Manrope,sans-serif!important;letter-spacing:.055em!important;text-align:center!important;white-space:normal!important;box-shadow:0 7px 18px rgba(7,91,64,.10)!important}
+#home .sk-hero-actions .btn.gold{background:#087A55!important;color:#fff!important;-webkit-text-fill-color:#fff!important;border:2px solid #087A55!important}
+#home .sk-hero-actions .btn.outline{background:#fff!important;color:#075B40!important;-webkit-text-fill-color:#075B40!important;border:2px solid #B89A5E!important}
+#home .sk-hero-actions .btn b{font-size:17px!important;margin-left:6px!important}
+#home .sk-hero-actions .btn:focus-visible{outline:3px solid #B89A5E!important;outline-offset:3px!important}
+@media(max-width:760px){
+ #home .sk-hero-actions{display:grid!important;grid-template-columns:1fr!important;gap:11px!important;margin:16px 0 8px!important}
+ #home .sk-hero-actions .btn{width:100%!important;min-height:54px!important;font-size:13px!important}
+}
 </style>
 </body></html>
 
