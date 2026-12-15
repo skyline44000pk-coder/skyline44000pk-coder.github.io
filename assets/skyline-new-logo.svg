@@ -1,1 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 220" role="img" aria-labelledby="t d"><title id="t">SKYLINE Construction &amp; Trading</title><desc id="d">Emerald green buildings with an upward growth arrow and SKYLINE wordmark.</desc><g fill="none" stroke="#087A55" stroke-width="9" stroke-linejoin="round"><path d="M52 128V53l53-32v107M105 21l52 29v78M157 50v78M180 128V72l43-27v83M223 45l35 22v61M275 128V39l47-28v117M322 11l43 24v93M365 35v93"/><path d="M22 155 164 78l54 37L410 15" stroke="#087A55" stroke-width="13"/><path d="m366 15 44 0 0 44" stroke-width="13"/></g><text x="24" y="194" fill="#075B40" font-family="Arial,Helvetica,sans-serif" font-size="48" font-weight="800" letter-spacing="4">SKYLINE</text><text x="410" y="191" fill="#7A9B8C" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="700" letter-spacing="2">CONSTRUCTION &amp; TRADING</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 700" role="img" aria-labelledby="title desc">
+<title id="title">SKYLINE Construction &amp; Trading</title>
+<desc id="desc">Three-dimensional emerald city skyline with an upward growth arrow, above the SKYLINE wordmark and Construction &amp; Trading descriptor.</desc>
+<defs>
+ <linearGradient id="emeraldA" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#075B40"/><stop offset=".55" stop-color="#087A55"/><stop offset="1" stop-color="#42B58A"/></linearGradient>
+ <linearGradient id="emeraldB" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#064B36"/><stop offset=".5" stop-color="#087A55"/><stop offset="1" stop-color="#9AE0C2"/></linearGradient>
+ <linearGradient id="mint" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#C8F0D9"/><stop offset="1" stop-color="#78B99B"/></linearGradient>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%"><feGaussianBlur in="SourceAlpha" stdDeviation="7"/><feOffset dx="2" dy="8"/><feComponentTransfer><feFuncA type="linear" slope=".28"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<g filter="url(#shadow)" stroke="#064B36" stroke-width="5" stroke-linejoin="round">
+ <path d="M120 400V205l105-68v263z" fill="url(#emeraldA)"/>
+ <path d="M225 137l31 18v245h-31z" fill="#A5E5C7" stroke="none"/>
+ <path d="M256 155V75l110-68v350H256z" fill="url(#emeraldB)"/>
+ <path d="M366 7l32 19v331h-32z" fill="#B5EBD0" stroke="none"/>
+ <path d="M398 350V180l90-55v225z" fill="url(#emeraldA)"/>
+ <path d="M488 125l30 18v225h-30z" fill="#9ADFC0" stroke="none"/>
+ <path d="M518 400V220l64-39v219z" fill="url(#emeraldB)"/>
+ <path d="M160 400l197-155 73 77 204-173-17 76-188 160-74-77-195 152z" fill="url(#emeraldA)"/>
+ <path d="M357 245l73 77-27 21-73-77z" fill="#B9EED4" stroke="none"/>
+ <path d="M430 322l204-173-17 76-188 160z" fill="#32A978" stroke="none"/>
+ <path d="M295 425l62-48 73 78 88-73v70l-88 75-73-78-62 48z" fill="url(#emeraldB)"/>
+</g>
+<g fill="#063F2F" opacity=".9">
+ <rect x="171" y="239" width="17" height="52" rx="2"/><rect x="300" y="94" width="18" height="58" rx="2"/>
+ <path d="M433 214h56v15h-56zm0 38h56v15h-56z"/>
+</g>
+<g fill="#075B40" font-family="Arial,Helvetica,sans-serif" font-weight="800" text-anchor="middle">
+ <text x="350" y="565" font-size="100" letter-spacing="2">SKYLINE</text>
+</g>
+<text x="350" y="620" fill="#83B99D" font-family="Arial,Helvetica,sans-serif" font-size="31" font-weight="700" letter-spacing="5" text-anchor="middle">CONSTRUCTION &amp; TRADING</text>
+</svg>
