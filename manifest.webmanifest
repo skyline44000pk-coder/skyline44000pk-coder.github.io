@@ -1,8 +1,8 @@
 {
   "id": "/",
-  "name": "SKYLINE CONSTRUCTION & TRADING",
-  "short_name": "SKYLINE",
-  "description": "Construction information, civil works, daily material rates and property resources for Islamabad and Rawalpindi, Pakistan.",
+  "name": "MUF CivilWorks",
+  "short_name": "MUF",
+  "description": "House construction, civil works, building materials and property resources in Islamabad and Rawalpindi, Pakistan.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
