@@ -1,4 +1,4 @@
-# SKYLINE AI deployment
+# MUF CivilWorks AI deployment
 
 This branch adds a public Urdu/English chat widget and a server-side Gemini API route.
 
