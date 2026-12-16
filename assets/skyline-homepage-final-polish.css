@@ -1,79 +1,79 @@
-/* SKYLINE homepage final visual polish — Pearl White & Emerald */
+/* MUF CivilWorks homepage final visual polish — Pearl White & Emerald */
 :root{
- --skyline-pearl:#F8F7F2;--skyline-emerald:#087A55;--skyline-emerald-dark:#075B40;
- --skyline-gold:#C5A66A;--skyline-silver:#D7DDDA;--skyline-charcoal:#292D2B;--skyline-muted:#087A55;
+ --MUF CivilWorks-pearl:#F8F7F2;--MUF CivilWorks-emerald:#087A55;--MUF CivilWorks-emerald-dark:#075B40;
+ --MUF CivilWorks-gold:#C5A66A;--MUF CivilWorks-silver:#D7DDDA;--MUF CivilWorks-charcoal:#292D2B;--MUF CivilWorks-muted:#087A55;
 }
-html,body{background:var(--skyline-pearl)!important;color:var(--skyline-charcoal)!important}
+html,body{background:var(--MUF CivilWorks-pearl)!important;color:var(--MUF CivilWorks-charcoal)!important}
 body{font-family:"DM Sans","Manrope",Arial,sans-serif!important}
-.topbar{background:var(--skyline-emerald-dark)!important;color:#F8F7F2!important}
+.topbar{background:var(--MUF CivilWorks-emerald-dark)!important;color:#F8F7F2!important}
 .topbar span,.topbar a{color:#F8F7F2!important}
-header{background:rgba(255,255,255,.97)!important;border-bottom:1px solid var(--skyline-silver)!important;box-shadow:0 6px 24px rgba(24,59,46,.07)!important}
-header .brand strong,header .brand small,header .links a{color:var(--skyline-emerald-dark)!important}
+header{background:rgba(255,255,255,.97)!important;border-bottom:1px solid var(--MUF CivilWorks-silver)!important;box-shadow:0 6px 24px rgba(24,59,46,.07)!important}
+header .brand strong,header .brand small,header .links a{color:var(--MUF CivilWorks-emerald-dark)!important}
 header .links a:hover{color:#C5A66A!important}
-header .nav-cta{background:var(--skyline-emerald)!important;color:#F8F7F2!important;border-color:var(--skyline-emerald)!important}
-header .menu{background:#F8F7F2!important;color:var(--skyline-emerald-dark)!important;border:1px solid var(--skyline-silver)!important}
-#home.sk-home-hero{background:linear-gradient(115deg,#F8F7F2 0%,#F8F7F2 58%,#F8F7F2 100%)!important;color:var(--skyline-charcoal)!important}
-#home .sk-eyebrow{color:var(--skyline-gold)!important}
-#home .sk-hero-copy h1{color:var(--skyline-charcoal)!important}
-#home .sk-hero-copy h1 em{color:var(--skyline-emerald)!important}
-#home .sk-hero-copy h2{color:var(--skyline-charcoal)!important}
-#home .sk-hero-copy>p:not(.skyline-slogan){color:#075B40!important}
-#home .skyline-slogan{display:block!important;margin:-4px 0 17px!important;color:var(--skyline-emerald-dark)!important;font-family:"Manrope","DM Sans",sans-serif!important;font-size:clamp(14px,1.5vw,17px)!important;font-weight:800!important;letter-spacing:.025em!important;line-height:1.5!important}
-#home .skyline-slogan:before{content:"";display:inline-block;width:24px;height:2px;background:var(--skyline-gold);vertical-align:middle;margin:0 10px 4px 0}
-#home .sk-hero-actions .btn.gold{background:var(--skyline-emerald)!important;color:#F8F7F2!important;border-color:var(--skyline-emerald)!important}
-#home .sk-hero-actions .btn.outline{background:rgba(255,255,255,.75)!important;color:var(--skyline-emerald-dark)!important;border:1px solid #D7DDDA!important}
-#home .sk-whatsapp-link{color:var(--skyline-emerald)!important;border-color:rgba(8,122,85,.3)!important}
-#home .sk-trust-row{border-color:var(--skyline-silver)!important}
-#home .sk-trust-row strong{color:var(--skyline-emerald)!important}
+header .nav-cta{background:var(--MUF CivilWorks-emerald)!important;color:#F8F7F2!important;border-color:var(--MUF CivilWorks-emerald)!important}
+header .menu{background:#F8F7F2!important;color:var(--MUF CivilWorks-emerald-dark)!important;border:1px solid var(--MUF CivilWorks-silver)!important}
+#home.sk-home-hero{background:linear-gradient(115deg,#F8F7F2 0%,#F8F7F2 58%,#F8F7F2 100%)!important;color:var(--MUF CivilWorks-charcoal)!important}
+#home .sk-eyebrow{color:var(--MUF CivilWorks-gold)!important}
+#home .sk-hero-copy h1{color:var(--MUF CivilWorks-charcoal)!important}
+#home .sk-hero-copy h1 em{color:var(--MUF CivilWorks-emerald)!important}
+#home .sk-hero-copy h2{color:var(--MUF CivilWorks-charcoal)!important}
+#home .sk-hero-copy>p:not(.MUF CivilWorks-slogan){color:#075B40!important}
+#home .MUF CivilWorks-slogan{display:block!important;margin:-4px 0 17px!important;color:var(--MUF CivilWorks-emerald-dark)!important;font-family:"Manrope","DM Sans",sans-serif!important;font-size:clamp(14px,1.5vw,17px)!important;font-weight:800!important;letter-spacing:.025em!important;line-height:1.5!important}
+#home .MUF CivilWorks-slogan:before{content:"";display:inline-block;width:24px;height:2px;background:var(--MUF CivilWorks-gold);vertical-align:middle;margin:0 10px 4px 0}
+#home .sk-hero-actions .btn.gold{background:var(--MUF CivilWorks-emerald)!important;color:#F8F7F2!important;border-color:var(--MUF CivilWorks-emerald)!important}
+#home .sk-hero-actions .btn.outline{background:rgba(255,255,255,.75)!important;color:var(--MUF CivilWorks-emerald-dark)!important;border:1px solid #D7DDDA!important}
+#home .sk-whatsapp-link{color:var(--MUF CivilWorks-emerald)!important;border-color:rgba(8,122,85,.3)!important}
+#home .sk-trust-row{border-color:var(--MUF CivilWorks-silver)!important}
+#home .sk-trust-row strong{color:var(--MUF CivilWorks-emerald)!important}
 #home .sk-trust-row span{color:#087A55!important}
-#home .sk-visual-label{background:rgba(248,247,242,.96)!important;color:var(--skyline-charcoal)!important;border-color:var(--skyline-silver)!important}
-#home .sk-label-bottom b{color:var(--skyline-emerald)!important}
-#home .sk-floating-note{background:var(--skyline-emerald-dark)!important;border-color:var(--skyline-gold)!important}
-#skyline-experience,.sx-experience{background:#F8F7F2!important;color:var(--skyline-charcoal)!important}
-.sx-head h2,.sx-road-top h3,.sx-level-info strong{color:var(--skyline-charcoal)!important}
-.sx-head p,.sx-machine-copy p,.sx-portal p{color:var(--skyline-muted)!important}
-.sx-hero-machine,.sx-portal{background:linear-gradient(125deg,#075B40,#087A55)!important;border-color:var(--skyline-gold)!important}
+#home .sk-visual-label{background:rgba(248,247,242,.96)!important;color:var(--MUF CivilWorks-charcoal)!important;border-color:var(--MUF CivilWorks-silver)!important}
+#home .sk-label-bottom b{color:var(--MUF CivilWorks-emerald)!important}
+#home .sk-floating-note{background:var(--MUF CivilWorks-emerald-dark)!important;border-color:var(--MUF CivilWorks-gold)!important}
+#MUF CivilWorks-experience,.sx-experience{background:#F8F7F2!important;color:var(--MUF CivilWorks-charcoal)!important}
+.sx-head h2,.sx-road-top h3,.sx-level-info strong{color:var(--MUF CivilWorks-charcoal)!important}
+.sx-head p,.sx-machine-copy p,.sx-portal p{color:var(--MUF CivilWorks-muted)!important}
+.sx-hero-machine,.sx-portal{background:linear-gradient(125deg,#075B40,#087A55)!important;border-color:var(--MUF CivilWorks-gold)!important}
 .sx-machine-copy h3,.sx-portal h3,.sx-machine-copy .sx-index,.sx-portal .sx-index{color:#F8F7F2!important}
 .sx-crane-scene,.sx-timeline-visual{background-color:#F8F7F2!important}
-.sx-road-panel,.sx-timeline,.sx-explorer,.sx-level-info{background:#F8F7F2!important;border-color:var(--skyline-silver)!important}
-.sx-service-grid a,.sk-service-card,.feature-hub-grid .hub-card{background:#F8F7F2!important;color:var(--skyline-charcoal)!important;border-color:var(--skyline-silver)!important}
-.sx-service-grid a strong,.sk-service-card h3,.feature-hub-grid .hub-card h3{color:var(--skyline-charcoal)!important}
-.sx-service-grid a>b,.sx-service-grid a span,.sk-service-card>a{color:var(--skyline-emerald)!important}
-main section{color:var(--skyline-charcoal)}
+.sx-road-panel,.sx-timeline,.sx-explorer,.sx-level-info{background:#F8F7F2!important;border-color:var(--MUF CivilWorks-silver)!important}
+.sx-service-grid a,.sk-service-card,.feature-hub-grid .hub-card{background:#F8F7F2!important;color:var(--MUF CivilWorks-charcoal)!important;border-color:var(--MUF CivilWorks-silver)!important}
+.sx-service-grid a strong,.sk-service-card h3,.feature-hub-grid .hub-card h3{color:var(--MUF CivilWorks-charcoal)!important}
+.sx-service-grid a>b,.sx-service-grid a span,.sk-service-card>a{color:var(--MUF CivilWorks-emerald)!important}
+main section{color:var(--MUF CivilWorks-charcoal)}
 main section:not(.why):not(.sx-hero-machine):not(.sx-portal) h2,
-main section:not(.why):not(.sx-hero-machine):not(.sx-portal) h3{color:var(--skyline-charcoal)}
-main section:not(.why):not(.sx-hero-machine):not(.sx-portal) p{color:var(--skyline-muted)}
-#about,#services,#materials,.services,.details,.process,.faq,.contact,.home-hub,.featured-showcase,.skyline-construction-film,#construction-in-action{background:#F8F7F2!important;color:var(--skyline-charcoal)!important}
-#about h2,#services h2,#materials h2,.section-head h2,.about-copy h2,.contact-main h2{color:var(--skyline-charcoal)!important}
-.service,.material,.hub-card,.contact-box,.faq-list details,.card,.panel{background:#F8F7F2!important;color:var(--skyline-charcoal)!important;border:1px solid var(--skyline-silver)!important;box-shadow:0 12px 32px rgba(34,62,49,.07)!important}
-.service h3,.material b,.hub-card b,.faq-list summary{color:var(--skyline-charcoal)!important}
-.service p,.material span,.hub-card span,.faq-list details p{color:var(--skyline-muted)!important}
+main section:not(.why):not(.sx-hero-machine):not(.sx-portal) h3{color:var(--MUF CivilWorks-charcoal)}
+main section:not(.why):not(.sx-hero-machine):not(.sx-portal) p{color:var(--MUF CivilWorks-muted)}
+#about,#services,#materials,.services,.details,.process,.faq,.contact,.home-hub,.featured-showcase,.MUF CivilWorks-construction-film,#construction-in-action{background:#F8F7F2!important;color:var(--MUF CivilWorks-charcoal)!important}
+#about h2,#services h2,#materials h2,.section-head h2,.about-copy h2,.contact-main h2{color:var(--MUF CivilWorks-charcoal)!important}
+.service,.material,.hub-card,.contact-box,.faq-list details,.card,.panel{background:#F8F7F2!important;color:var(--MUF CivilWorks-charcoal)!important;border:1px solid var(--MUF CivilWorks-silver)!important;box-shadow:0 12px 32px rgba(34,62,49,.07)!important}
+.service h3,.material b,.hub-card b,.faq-list summary{color:var(--MUF CivilWorks-charcoal)!important}
+.service p,.material span,.hub-card span,.faq-list details p{color:var(--MUF CivilWorks-muted)!important}
 .why{background:linear-gradient(120deg,#075B40,#087A55)!important;color:#F8F7F2!important}
 .why h2,.why h3,.why b{color:#F8F7F2!important}.why p,.why span{color:#D7DDDA!important}
 .contact-details{background:linear-gradient(145deg,#075B40,#087A55)!important;color:#F8F7F2!important}
 .contact-details .detail small{color:#D7DDDA!important}.contact-details .detail a,.contact-details .detail span{color:#F8F7F2!important}
-footer,.footer{background:#075B40!important;color:#F8F7F2!important;border-top:2px solid var(--skyline-gold)!important}
+footer,.footer{background:#075B40!important;color:#F8F7F2!important;border-top:2px solid var(--MUF CivilWorks-gold)!important}
 footer p,footer span,footer small,.footer p,.footer span,.footer small{color:#F8F7F2!important}
 footer a,.footer a{color:#D7DDDA!important}
-button,.btn,.button,input[type=submit]{background:var(--skyline-emerald)!important;color:#F8F7F2!important;border-color:var(--skyline-emerald)!important}
+button,.btn,.button,input[type=submit]{background:var(--MUF CivilWorks-emerald)!important;color:#F8F7F2!important;border-color:var(--MUF CivilWorks-emerald)!important}
 a:focus-visible,button:focus-visible{outline:3px solid rgba(197,166,106,.75)!important;outline-offset:3px}
 @media(max-width:600px){
  #home .sk-hero-copy h1{font-size:clamp(42px,11.8vw,58px)!important;letter-spacing:-.055em!important}
- #home .skyline-slogan{font-size:14px!important;margin-bottom:14px!important}
+ #home .MUF CivilWorks-slogan{font-size:14px!important;margin-bottom:14px!important}
  #home .sk-hero-visual{min-height:350px!important}
  header .brand img{width:145px!important;height:46px!important;max-width:48vw!important}
  .sx-experience{padding:60px 0!important}
 }
 
 /* Final correction: make every homepage section and the fixed quick-navigation match the approved brand */
-.skyline-feature-dock{
+.MUF CivilWorks-feature-dock{
  background:rgba(255,255,255,.97)!important;border:1px solid #D7DDDA!important;
  box-shadow:0 12px 36px rgba(25,66,48,.16)!important;border-radius:14px!important;
 }
-.skyline-feature-dock a{color:#075B40!important}
-.skyline-feature-dock a:hover,.skyline-feature-dock a:focus-visible{background:#F8F7F2!important;color:#075B40!important;outline:2px solid #C5A66A!important}
-.skyline-feature-dock a.sfd-primary{background:#087A55!important;color:#F8F7F2!important}
-.skyline-feature-dock .sfd-icon{color:inherit!important}
+.MUF CivilWorks-feature-dock a{color:#075B40!important}
+.MUF CivilWorks-feature-dock a:hover,.MUF CivilWorks-feature-dock a:focus-visible{background:#F8F7F2!important;color:#075B40!important;outline:2px solid #C5A66A!important}
+.MUF CivilWorks-feature-dock a.sfd-primary{background:#087A55!important;color:#F8F7F2!important}
+.MUF CivilWorks-feature-dock .sfd-icon{color:inherit!important}
 #services{background:#F8F7F2!important;padding:76px 0!important}
 #services .section-head{max-width:760px;margin:0 auto 34px!important;text-align:center!important}
 #services .section-head .eyebrow{color:#087A55!important}
@@ -89,5 +89,5 @@ a:focus-visible,button:focus-visible{outline:3px solid rgba(197,166,106,.75)!imp
  #services{padding:54px 0!important}
  #services .sk-service-grid{grid-template-columns:1fr!important;gap:12px!important}
  #services .sk-service-card{padding:21px!important}
- .skyline-feature-dock{width:calc(100% - 16px)!important;background:rgba(255,255,255,.98)!important}
+ .MUF CivilWorks-feature-dock{width:calc(100% - 16px)!important;background:rgba(255,255,255,.98)!important}
 }
