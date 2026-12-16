@@ -1,116 +1,116 @@
-/* SKYLINE | Pearl White & Emerald — premium global design system
+/* MUF CivilWorks | Pearl White & Emerald — premium global design system
    Palette: pearl #F8F7F2, emerald #087A55, muted gold #C5A66A,
    soft silver #D7DDDA, deep charcoal #292D2B.
    Intentionally preserves page-specific layout and functionality. */
 :root{
- --skyline-pearl:#F8F7F2;--skyline-emerald:#087A55;--skyline-emerald-dark:#075B40;
- --skyline-emerald-soft:#F8F7F2;--skyline-gold:#C5A66A;--skyline-silver:#D7DDDA;
- --skyline-charcoal:#292D2B;--skyline-muted:#087A55;--skyline-white:#F8F7F2;
- --brand:var(--skyline-emerald);--accent:var(--skyline-gold);
- --navy:var(--skyline-emerald-dark);--navy2:var(--skyline-emerald);
- --gold:var(--skyline-gold);--gold2:#C5A66A;--ink:var(--skyline-charcoal);
- --muted:var(--skyline-muted);--paper:var(--skyline-pearl);--white:#F8F7F2;
- --line:var(--skyline-silver);--shadow:0 16px 42px rgba(34,62,49,.09);
- color-scheme:light;accent-color:var(--skyline-emerald);
+ --MUF CivilWorks-pearl:#F8F7F2;--MUF CivilWorks-emerald:#087A55;--MUF CivilWorks-emerald-dark:#075B40;
+ --MUF CivilWorks-emerald-soft:#F8F7F2;--MUF CivilWorks-gold:#C5A66A;--MUF CivilWorks-silver:#D7DDDA;
+ --MUF CivilWorks-charcoal:#292D2B;--MUF CivilWorks-muted:#087A55;--MUF CivilWorks-white:#F8F7F2;
+ --brand:var(--MUF CivilWorks-emerald);--accent:var(--MUF CivilWorks-gold);
+ --navy:var(--MUF CivilWorks-emerald-dark);--navy2:var(--MUF CivilWorks-emerald);
+ --gold:var(--MUF CivilWorks-gold);--gold2:#C5A66A;--ink:var(--MUF CivilWorks-charcoal);
+ --muted:var(--MUF CivilWorks-muted);--paper:var(--MUF CivilWorks-pearl);--white:#F8F7F2;
+ --line:var(--MUF CivilWorks-silver);--shadow:0 16px 42px rgba(34,62,49,.09);
+ color-scheme:light;accent-color:var(--MUF CivilWorks-emerald);
 }
 *{box-sizing:border-box}
-html{background:var(--skyline-pearl);scroll-behavior:smooth;scroll-padding-top:100px}
-body{background:var(--skyline-pearl);color:var(--skyline-charcoal);font-family:"DM Sans","Manrope",Arial,sans-serif}
-h1,h2,h3,h4,h5,h6,.section-title,.page-title{font-family:"Manrope","DM Sans",Arial,sans-serif;color:var(--skyline-charcoal);letter-spacing:-.025em}
-p,li,label,small,figcaption,dd,dt{color:var(--skyline-muted)}
-a{color:var(--skyline-emerald);text-decoration:none;transition:color .2s ease,background-color .2s ease}
+html{background:var(--MUF CivilWorks-pearl);scroll-behavior:smooth;scroll-padding-top:100px}
+body{background:var(--MUF CivilWorks-pearl);color:var(--MUF CivilWorks-charcoal);font-family:"DM Sans","Manrope",Arial,sans-serif}
+h1,h2,h3,h4,h5,h6,.section-title,.page-title{font-family:"Manrope","DM Sans",Arial,sans-serif;color:var(--MUF CivilWorks-charcoal);letter-spacing:-.025em}
+p,li,label,small,figcaption,dd,dt{color:var(--MUF CivilWorks-muted)}
+a{color:var(--MUF CivilWorks-emerald);text-decoration:none;transition:color .2s ease,background-color .2s ease}
 a:hover{color:#C5A66A}
-::selection{background:var(--skyline-emerald);color:#F8F7F2}
+::selection{background:var(--MUF CivilWorks-emerald);color:#F8F7F2}
 :focus-visible{outline:3px solid rgba(197,166,106,.72);outline-offset:3px}
 
 /* Brand bars and navigation */
-.topbar,.top,.announcement-bar{background:var(--skyline-emerald-dark);color:#F8F7F2}
+.topbar,.top,.announcement-bar{background:var(--MUF CivilWorks-emerald-dark);color:#F8F7F2}
 .topbar a,.top a,.announcement-bar a{color:#F8F7F2}
-header,.site-header,.navbar{background:rgba(255,255,255,.96);color:var(--skyline-charcoal);border-bottom:1px solid var(--skyline-silver);box-shadow:0 5px 24px rgba(32,58,44,.06);backdrop-filter:blur(14px)}
-header a,.site-header a,.navbar a{color:var(--skyline-charcoal)}
-header a:hover,.site-header a:hover,.navbar a:hover{color:var(--skyline-emerald)}
-header .brand,.site-header .brand,.navbar .brand{color:var(--skyline-emerald)}
+header,.site-header,.navbar{background:rgba(255,255,255,.96);color:var(--MUF CivilWorks-charcoal);border-bottom:1px solid var(--MUF CivilWorks-silver);box-shadow:0 5px 24px rgba(32,58,44,.06);backdrop-filter:blur(14px)}
+header a,.site-header a,.navbar a{color:var(--MUF CivilWorks-charcoal)}
+header a:hover,.site-header a:hover,.navbar a:hover{color:var(--MUF CivilWorks-emerald)}
+header .brand,.site-header .brand,.navbar .brand{color:var(--MUF CivilWorks-emerald)}
 .brand-wordmark{display:block;max-width:100%;height:auto;object-fit:contain}
 .brand img,.logo img,.site-logo img{display:block!important;width:166px!important;height:52px!important;max-width:44vw!important;object-fit:contain!important;border:0!important;border-radius:0!important;padding:0!important;background:transparent!important}
-.nav-cta,.topbar .nav-cta{background:var(--skyline-emerald)!important;color:#F8F7F2!important;border:1px solid var(--skyline-emerald)!important}
-.nav-cta:hover{background:var(--skyline-emerald-dark)!important;color:#F8F7F2!important}
+.nav-cta,.topbar .nav-cta{background:var(--MUF CivilWorks-emerald)!important;color:#F8F7F2!important;border:1px solid var(--MUF CivilWorks-emerald)!important}
+.nav-cta:hover{background:var(--MUF CivilWorks-emerald-dark)!important;color:#F8F7F2!important}
 
 /* Page surfaces: keep existing image composition and structural layout */
-main{color:var(--skyline-charcoal)}
-main>section,.section,.content-section,.page-section,.main-content,.page-content{color:var(--skyline-charcoal)}
+main{color:var(--MUF CivilWorks-charcoal)}
+main>section,.section,.content-section,.page-section,.main-content,.page-content{color:var(--MUF CivilWorks-charcoal)}
 main>section:nth-of-type(even),.section:nth-of-type(even),.content-section:nth-of-type(even){background-color:#F8F7F2}
-.hero,.page-hero,.banner,.skyline-start,.callout,.cta-section{
- background-color:var(--skyline-pearl);color:var(--skyline-charcoal);border-color:var(--skyline-silver)
+.hero,.page-hero,.banner,.MUF CivilWorks-start,.callout,.cta-section{
+ background-color:var(--MUF CivilWorks-pearl);color:var(--MUF CivilWorks-charcoal);border-color:var(--MUF CivilWorks-silver)
 }
-.hero h1,.hero h2,.hero h3,.hero p,.hero li,.page-hero h1,.page-hero h2{color:var(--skyline-charcoal)}
-.hero .eyebrow,.hero .kicker,.eyebrow,.kicker,.section-kicker,.section-label,.tag,.num{color:var(--skyline-emerald)}
-.hero em,.hero strong,.accent,.highlight{color:var(--skyline-emerald)}
+.hero h1,.hero h2,.hero h3,.hero p,.hero li,.page-hero h1,.page-hero h2{color:var(--MUF CivilWorks-charcoal)}
+.hero .eyebrow,.hero .kicker,.eyebrow,.kicker,.section-kicker,.section-label,.tag,.num{color:var(--MUF CivilWorks-emerald)}
+.hero em,.hero strong,.accent,.highlight{color:var(--MUF CivilWorks-emerald)}
 .sk-home-hero{background:linear-gradient(115deg,#F8F7F2 0%,#F8F7F2 60%,#F8F7F2 100%)!important}
-.sk-hero-copy h1{color:var(--skyline-charcoal)!important}
-.sk-hero-copy h1 em{color:var(--skyline-emerald)!important}
+.sk-hero-copy h1{color:var(--MUF CivilWorks-charcoal)!important}
+.sk-hero-copy h1 em{color:var(--MUF CivilWorks-emerald)!important}
 .sk-hero-copy p{color:#075B40!important}
 .sk-blueprint-grid{opacity:.12}
-.sk-visual-label{background:rgba(248,247,242,.92);color:var(--skyline-charcoal);border:1px solid var(--skyline-silver)}
-.sk-visual-label b{color:var(--skyline-emerald)}
-.sk-trust-row strong{color:var(--skyline-emerald)}
-.sk-whatsapp-link{color:var(--skyline-emerald)!important}
+.sk-visual-label{background:rgba(248,247,242,.92);color:var(--MUF CivilWorks-charcoal);border:1px solid var(--MUF CivilWorks-silver)}
+.sk-visual-label b{color:var(--MUF CivilWorks-emerald)}
+.sk-trust-row strong{color:var(--MUF CivilWorks-emerald)}
+.sk-whatsapp-link{color:var(--MUF CivilWorks-emerald)!important}
 
 /* Cards, service tiles and content panels */
 .card,.service,.service-card,.hub-card,.material,.material-card,.panel,.tool-card,
 .property-card,.listing-card,.resource-card,.feature-card,.content-card,.article-card,
 .contact-box,.form-card,.calculator-card,.result-card,.stat-card,.step,.feature,.listing,
 .notice,.quick,.result,.filters,.featurebar,.toc,.tablewrap,.stat{
- background:#F8F7F2;color:var(--skyline-charcoal);border:1px solid var(--skyline-silver);
+ background:#F8F7F2;color:var(--MUF CivilWorks-charcoal);border:1px solid var(--MUF CivilWorks-silver);
  box-shadow:0 10px 28px rgba(34,62,49,.065)
 }
 .card h1,.card h2,.card h3,.service h2,.service h3,.service-card h2,.service-card h3,
 .hub-card h2,.hub-card h3,.material h2,.material h3,.tool-card h2,.tool-card h3,
-.property-card h2,.property-card h3{color:var(--skyline-charcoal)}
+.property-card h2,.property-card h3{color:var(--MUF CivilWorks-charcoal)}
 .card p,.service p,.service-card p,.hub-card p,.material p,.tool-card p,
-.property-card p,.listing-card p{color:var(--skyline-muted)}
+.property-card p,.listing-card p{color:var(--MUF CivilWorks-muted)}
 .card:hover,.service:hover,.service-card:hover,.hub-card:hover,.material-card:hover,
 .tool-card:hover,.property-card:hover,.listing-card:hover,.feature-card:hover{
  border-color:rgba(8,122,85,.42);box-shadow:0 18px 38px rgba(34,62,49,.11)
 }
-.hub-card.primary,.primary-card,.feature-primary{background:var(--skyline-emerald-dark)!important;border-color:var(--skyline-gold)!important;color:#F8F7F2}
+.hub-card.primary,.primary-card,.feature-primary{background:var(--MUF CivilWorks-emerald-dark)!important;border-color:var(--MUF CivilWorks-gold)!important;color:#F8F7F2}
 .hub-card.primary :is(h1,h2,h3,p,span,b,strong,small),.primary-card :is(h1,h2,h3,p,span,b,strong,small){color:#F8F7F2}
 
 /* Buttons */
 button,.btn,.button,a.button,input[type=submit],input[type=button],.scf-play{
- background:var(--skyline-emerald);color:#F8F7F2;border:1px solid var(--skyline-emerald);
+ background:var(--MUF CivilWorks-emerald);color:#F8F7F2;border:1px solid var(--MUF CivilWorks-emerald);
  box-shadow:0 7px 18px rgba(8,122,85,.13);transition:transform .2s ease,box-shadow .2s ease,background .2s ease
 }
 button:hover,.btn:hover,.button:hover,a.button:hover,input[type=submit]:hover,input[type=button]:hover,.scf-play:hover{
- background:var(--skyline-emerald-dark);color:#F8F7F2;border-color:var(--skyline-gold);box-shadow:0 11px 24px rgba(8,122,85,.18)
+ background:var(--MUF CivilWorks-emerald-dark);color:#F8F7F2;border-color:var(--MUF CivilWorks-gold);box-shadow:0 11px 24px rgba(8,122,85,.18)
 }
-.btn.gold,.button.gold,.btn-primary{background:var(--skyline-emerald)!important;color:#F8F7F2!important;border-color:var(--skyline-emerald)!important}
-.btn.outline,.btn.secondary,.button.secondary,.btn-outline{background:transparent!important;color:var(--skyline-emerald)!important;border:1px solid var(--skyline-emerald)!important;box-shadow:none!important}
-.btn.outline:hover,.btn.secondary:hover,.button.secondary:hover,.btn-outline:hover{background:var(--skyline-emerald-soft)!important;color:var(--skyline-emerald-dark)!important}
+.btn.gold,.button.gold,.btn-primary{background:var(--MUF CivilWorks-emerald)!important;color:#F8F7F2!important;border-color:var(--MUF CivilWorks-emerald)!important}
+.btn.outline,.btn.secondary,.button.secondary,.btn-outline{background:transparent!important;color:var(--MUF CivilWorks-emerald)!important;border:1px solid var(--MUF CivilWorks-emerald)!important;box-shadow:none!important}
+.btn.outline:hover,.btn.secondary:hover,.button.secondary:hover,.btn-outline:hover{background:var(--MUF CivilWorks-emerald-soft)!important;color:var(--MUF CivilWorks-emerald-dark)!important}
 
 /* Forms, tables, notices */
-input,select,textarea{background:#F8F7F2;color:var(--skyline-charcoal);border:1px solid #D7DDDA;accent-color:var(--skyline-emerald)}
+input,select,textarea{background:#F8F7F2;color:var(--MUF CivilWorks-charcoal);border:1px solid #D7DDDA;accent-color:var(--MUF CivilWorks-emerald)}
 input::placeholder,textarea::placeholder{color:#C5A66A}
-input:focus,select:focus,textarea:focus{outline:3px solid rgba(8,122,85,.13);border-color:var(--skyline-emerald)}
-select option{background:#F8F7F2;color:var(--skyline-charcoal)}
-table,th,td{border-color:var(--skyline-silver)}
-th{background:var(--skyline-emerald-soft);color:var(--skyline-charcoal)}
-td{background:#F8F7F2;color:var(--skyline-charcoal)}
-hr,.divider{border-color:var(--skyline-silver)}
-.badge,.pill,.status-badge{border-color:var(--skyline-silver)}
+input:focus,select:focus,textarea:focus{outline:3px solid rgba(8,122,85,.13);border-color:var(--MUF CivilWorks-emerald)}
+select option{background:#F8F7F2;color:var(--MUF CivilWorks-charcoal)}
+table,th,td{border-color:var(--MUF CivilWorks-silver)}
+th{background:var(--MUF CivilWorks-emerald-soft);color:var(--MUF CivilWorks-charcoal)}
+td{background:#F8F7F2;color:var(--MUF CivilWorks-charcoal)}
+hr,.divider{border-color:var(--MUF CivilWorks-silver)}
+.badge,.pill,.status-badge{border-color:var(--MUF CivilWorks-silver)}
 
 /* Footer */
-footer,.footer{background:var(--skyline-emerald-dark);color:#F8F7F2;border-top:3px solid var(--skyline-gold)}
+footer,.footer{background:var(--MUF CivilWorks-emerald-dark);color:#F8F7F2;border-top:3px solid var(--MUF CivilWorks-gold)}
 footer :is(p,span,b,strong,small,li),.footer :is(p,span,b,strong,small,li){color:#F8F7F2}
 footer a,.footer a{color:#F8F7F2}
 footer a:hover,.footer a:hover{color:#F8F7F2}
-.quick-actions a,.float-wa{background:var(--skyline-emerald)!important;color:#F8F7F2!important}
+.quick-actions a,.float-wa{background:var(--MUF CivilWorks-emerald)!important;color:#F8F7F2!important}
 
 /* Mobile: preserve layout, improve tap targets and prevent horizontal overflow */
 img,video,iframe{max-width:100%}
 @media(max-width:850px){
- .links.open,.mobile-menu{background:#F8F7F2!important;color:var(--skyline-charcoal)!important;border:1px solid var(--skyline-silver);box-shadow:0 16px 34px rgba(34,62,49,.14)}
- .links.open a,.mobile-menu a{color:var(--skyline-charcoal)!important}
- .links.open a:hover,.mobile-menu a:hover{color:var(--skyline-emerald)!important;background:var(--skyline-emerald-soft)}
+ .links.open,.mobile-menu{background:#F8F7F2!important;color:var(--MUF CivilWorks-charcoal)!important;border:1px solid var(--MUF CivilWorks-silver);box-shadow:0 16px 34px rgba(34,62,49,.14)}
+ .links.open a,.mobile-menu a{color:var(--MUF CivilWorks-charcoal)!important}
+ .links.open a:hover,.mobile-menu a:hover{color:var(--MUF CivilWorks-emerald)!important;background:var(--MUF CivilWorks-emerald-soft)}
 }
 @media(max-width:540px){
  .brand img,.logo img,.site-logo img{width:132px!important;height:44px!important;max-width:40vw!important}
@@ -137,7 +137,7 @@ html body :is(header,.site-header,.navbar){background:#F8F7F2!important;color:#2
 html body :is(header,.site-header,.navbar) :is(a,span,strong,b,small){color:#292D2B!important;-webkit-text-fill-color:#292D2B!important}
 html body :is(.topbar,.top,.announcement-bar,footer,.footer){background:#075B40!important;color:#F8F7F2!important}
 html body :is(.topbar,.top,.announcement-bar,footer,.footer) :is(h1,h2,h3,h4,h5,h6,p,li,span,strong,b,small,a){color:#F8F7F2!important;-webkit-text-fill-color:#F8F7F2!important}
-html body :is(.hero,.page-hero,.banner,.callout,.cta-section,.skyline-start) :is(h1,h2,h3,h4,p,li,small){color:#075B40!important;-webkit-text-fill-color:#075B40!important}
+html body :is(.hero,.page-hero,.banner,.callout,.cta-section,.MUF CivilWorks-start) :is(h1,h2,h3,h4,p,li,small){color:#075B40!important;-webkit-text-fill-color:#075B40!important}
 html body :is(.dark,.dark-section,.dark-panel,.hero-dark,.bg-dark,[data-theme=dark]) :is(h1,h2,h3,h4,h5,h6,p,li,label,small,span,strong,b,a){color:#F8F7F2!important;-webkit-text-fill-color:#F8F7F2!important}
 html body .sx-experience{background:linear-gradient(180deg,#292D2B 0%,#292D2B 48%,#292D2B 100%)!important;color:#F8F7F2!important}
 html body .sx-experience :is(h1,h2,h3,h4,h5,h6){color:#F8F7F2!important;-webkit-text-fill-color:#F8F7F2!important}
@@ -182,18 +182,18 @@ body :is(header,.site-header,.navbar) :is(a,span,strong,b,small){color:#075B40!i
 body :is(.topbar,.top,.announcement-bar,footer,.footer){background:#075B40!important;color:#F8F7F2!important}
 body :is(.topbar,.top,.announcement-bar,footer,.footer) :is(h1,h2,h3,h4,h5,h6,p,li,span,strong,b,small,a){color:#F8F7F2!important;-webkit-text-fill-color:#F8F7F2!important}
 /* Preserve intentionally dark showcase panels with high-contrast light lettering */
-body main :is(.sx-experience,.why,.contact-details,.visual,.callout,.skyline-silent-guide,.skyline-tutorial,.dark,.dark-section,.dark-panel,.hero-dark,.bg-dark,[data-theme=dark]){
+body main :is(.sx-experience,.why,.contact-details,.visual,.callout,.MUF CivilWorks-silent-guide,.MUF CivilWorks-tutorial,.dark,.dark-section,.dark-panel,.hero-dark,.bg-dark,[data-theme=dark]){
  color:#F8F7F2!important
 }
-body main :is(.sx-experience,.why,.contact-details,.visual,.callout,.skyline-silent-guide,.skyline-tutorial,.dark,.dark-section,.dark-panel,.hero-dark,.bg-dark,[data-theme=dark]) :is(h1,h2,h3,h4,h5,h6,p,li,label,small,span,strong,b,a){
+body main :is(.sx-experience,.why,.contact-details,.visual,.callout,.MUF CivilWorks-silent-guide,.MUF CivilWorks-tutorial,.dark,.dark-section,.dark-panel,.hero-dark,.bg-dark,[data-theme=dark]) :is(h1,h2,h3,h4,h5,h6,p,li,label,small,span,strong,b,a){
  color:#F8F7F2!important;-webkit-text-fill-color:#F8F7F2!important
 }
 body main .sx-experience :is(.sx-kicker,.sx-index,.sx-day strong,.sx-level-info strong){color:#C5A66A!important;-webkit-text-fill-color:#C5A66A!important}
-body main .skyline-feature-dock a{color:#F8F7F2!important;-webkit-text-fill-color:#F8F7F2!important}
+body main .MUF CivilWorks-feature-dock a{color:#F8F7F2!important;-webkit-text-fill-color:#F8F7F2!important}
 
 
 /* 2026-12-12: TRUE SITE-WIDE PEARL WHITE BACKGROUND — all pages and sections */
-:root{color-scheme:light!important;--skyline-pearl:#F8F7F2;--skyline-emerald:#087A55;--skyline-deep-emerald:#075B40;--skyline-charcoal:#292D2B;--skyline-silver:#D7DDDA}
+:root{color-scheme:light!important;--MUF CivilWorks-pearl:#F8F7F2;--MUF CivilWorks-emerald:#087A55;--MUF CivilWorks-deep-emerald:#075B40;--MUF CivilWorks-charcoal:#292D2B;--MUF CivilWorks-silver:#D7DDDA}
 html,body{background:#F8F7F2!important;background-image:none!important;color:#292D2B!important}
 body,body main,body main>*,body main>section,body main>div,
 body main article,body main .page,body main .page-section,body main .section,
@@ -317,7 +317,7 @@ html body .page-section,html body .content-section,html body .section-wrap,
 html body .hero,html body .page-hero,html body .banner,html body .dark,
 html body .dark-section,html body .dark-panel,html body .hero-dark,
 html body .bg-dark,html body [data-theme="dark"],html body .sx-experience,
-html body .why,html body .visual,html body .callout,html body .skyline-feature-dock {
+html body .why,html body .visual,html body .callout,html body .MUF CivilWorks-feature-dock {
   background-color:#F8F7F2!important;
   background-image:none!important;
   color:#292D2B!important;
@@ -379,17 +379,17 @@ html body main .sx-experience .sx-phase.active {background:#F8F7F2!important;bor
 
 
 /* =========================================================
-   SKYLINE SITE-WIDE PALETTE ENFORCEMENT — 2026-12-12
+   MUF CivilWorks SITE-WIDE PALETTE ENFORCEMENT — 2026-12-12
    Exact approved Pearl White & Emerald system.
    Preserve layout, content and functionality; normalize visuals.
    ========================================================= */
 :root{
-  --skyline-pearl:#F8F7F2;
-  --skyline-emerald:#087A55;
-  --skyline-deep-emerald:#075B40;
-  --skyline-gold:#C5A66A;
-  --skyline-silver:#D7DDDA;
-  --skyline-text:#292D2B;
+  --MUF CivilWorks-pearl:#F8F7F2;
+  --MUF CivilWorks-emerald:#087A55;
+  --MUF CivilWorks-deep-emerald:#075B40;
+  --MUF CivilWorks-gold:#C5A66A;
+  --MUF CivilWorks-silver:#D7DDDA;
+  --MUF CivilWorks-text:#292D2B;
 }
 html,body{
   background:#F8F7F2!important;
@@ -500,202 +500,202 @@ body main .sx-experience .sx-building button.selected{
 
 /* Migrated former inline style attributes — site-wide palette audit 2026-12-12 */
 
-.skyline-migrated-properties-1{color:var(--gold2)}
+.MUF CivilWorks-migrated-properties-1{color:var(--gold2)}
 
-.skyline-migrated-properties-2{grid-template-columns:1fr 1fr}
+.MUF CivilWorks-migrated-properties-2{grid-template-columns:1fr 1fr}
 
-.skyline-migrated-properties-3{font:800 38px Manrope;letter-spacing:-1.4px}
+.MUF CivilWorks-migrated-properties-3{font:800 38px Manrope;letter-spacing:-1.4px}
 
-.skyline-migrated-properties-4{padding-left:20px}
+.MUF CivilWorks-migrated-properties-4{padding-left:20px}
 
 /* Migrated former inline style attributes — site-wide palette audit 2026-12-12 */
 
-.skyline-migrated-resources-1{background:#F8F7F2}
+.MUF CivilWorks-migrated-resources-1{background:#F8F7F2}
 
-.skyline-migrated-resources-2{margin:18px 0}
+.MUF CivilWorks-migrated-resources-2{margin:18px 0}
 
-.skyline-migrated-resources-3{background:#F8F7F2}
+.MUF CivilWorks-migrated-resources-3{background:#F8F7F2}
 
-.skyline-migrated-resources-4{height:30px}
+.MUF CivilWorks-migrated-resources-4{height:30px}
 
-.skyline-migrated-resources-5{padding-top:0}
+.MUF CivilWorks-migrated-resources-5{padding-top:0}
 
-.skyline-migrated-index-1{margin:24px 0 0;color:var(--muted);font-size:13px;line-height:1.8}
+.MUF CivilWorks-migrated-index-1{margin:24px 0 0;color:var(--muted);font-size:13px;line-height:1.8}
 
-.skyline-migrated-pakistan-guide-1{padding-top:18px;scroll-margin-top:100px}
+.MUF CivilWorks-migrated-pakistan-guide-1{padding-top:18px;scroll-margin-top:100px}
 
-.skyline-migrated-pakistan-guide-2{padding:24px 0 10px}
+.MUF CivilWorks-migrated-pakistan-guide-2{padding:24px 0 10px}
 
-.skyline-migrated-pakistan-guide-3{background:linear-gradient(135deg,#292D2B,#292D2B);color:#F8F7F2;border:1px solid #C5A66A;border-radius:12px;padding:22px;box-shadow:0 14px 34px #292D2B18}
+.MUF CivilWorks-migrated-pakistan-guide-3{background:linear-gradient(135deg,#292D2B,#292D2B);color:#F8F7F2;border:1px solid #C5A66A;border-radius:12px;padding:22px;box-shadow:0 14px 34px #292D2B18}
 
-.skyline-migrated-pakistan-guide-4{color:#D7DDDA;font-size:10px;font-weight:800;letter-spacing:2px}
+.MUF CivilWorks-migrated-pakistan-guide-4{color:#D7DDDA;font-size:10px;font-weight:800;letter-spacing:2px}
 
-.skyline-migrated-pakistan-guide-5{font:800 clamp(23px,4vw,34px) Manrope;margin:8px 0;color:#F8F7F2}
+.MUF CivilWorks-migrated-pakistan-guide-5{font:800 clamp(23px,4vw,34px) Manrope;margin:8px 0;color:#F8F7F2}
 
-.skyline-migrated-pakistan-guide-6{font-size:12px;color:#D7DDDA;margin:0 0 16px}
+.MUF CivilWorks-migrated-pakistan-guide-6{font-size:12px;color:#D7DDDA;margin:0 0 16px}
 
-.skyline-migrated-pakistan-guide-7{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px}
+.MUF CivilWorks-migrated-pakistan-guide-7{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px}
 
-.skyline-migrated-pakistan-guide-8{background:#F8F7F212;border:1px solid #F8F7F226;padding:14px;border-radius:8px}
+.MUF CivilWorks-migrated-pakistan-guide-8{background:#F8F7F212;border:1px solid #F8F7F226;padding:14px;border-radius:8px}
 
-.skyline-migrated-pakistan-guide-9{font:800 clamp(23px,4vw,32px) Manrope;color:#D7DDDA}
+.MUF CivilWorks-migrated-pakistan-guide-9{font:800 clamp(23px,4vw,32px) Manrope;color:#D7DDDA}
 
-.skyline-migrated-pakistan-guide-10{font-size:11px;color:#F8F7F2;font-weight:700}
+.MUF CivilWorks-migrated-pakistan-guide-10{font-size:11px;color:#F8F7F2;font-weight:700}
 
-.skyline-migrated-pakistan-guide-11{font-size:10px;color:#D7DDDA}
+.MUF CivilWorks-migrated-pakistan-guide-11{font-size:10px;color:#D7DDDA}
 
-.skyline-migrated-pakistan-guide-12{background:#F8F7F212;border:1px solid #F8F7F226;padding:14px;border-radius:8px}
+.MUF CivilWorks-migrated-pakistan-guide-12{background:#F8F7F212;border:1px solid #F8F7F226;padding:14px;border-radius:8px}
 
-.skyline-migrated-pakistan-guide-13{font:800 clamp(23px,4vw,32px) Manrope;color:#D7DDDA}
+.MUF CivilWorks-migrated-pakistan-guide-13{font:800 clamp(23px,4vw,32px) Manrope;color:#D7DDDA}
 
-.skyline-migrated-pakistan-guide-14{font-size:11px;color:#F8F7F2;font-weight:700}
+.MUF CivilWorks-migrated-pakistan-guide-14{font-size:11px;color:#F8F7F2;font-weight:700}
 
-.skyline-migrated-pakistan-guide-15{font-size:10px;color:#D7DDDA}
+.MUF CivilWorks-migrated-pakistan-guide-15{font-size:10px;color:#D7DDDA}
 
-.skyline-migrated-pakistan-guide-16{background:#F8F7F212;border:1px solid #F8F7F226;padding:14px;border-radius:8px}
+.MUF CivilWorks-migrated-pakistan-guide-16{background:#F8F7F212;border:1px solid #F8F7F226;padding:14px;border-radius:8px}
 
-.skyline-migrated-pakistan-guide-17{font:800 clamp(23px,4vw,32px) Manrope;color:#C5A66A}
+.MUF CivilWorks-migrated-pakistan-guide-17{font:800 clamp(23px,4vw,32px) Manrope;color:#C5A66A}
 
-.skyline-migrated-pakistan-guide-18{font-size:11px;color:#F8F7F2;font-weight:700}
+.MUF CivilWorks-migrated-pakistan-guide-18{font-size:11px;color:#F8F7F2;font-weight:700}
 
-.skyline-migrated-pakistan-guide-19{font-size:10px;color:#D7DDDA}
+.MUF CivilWorks-migrated-pakistan-guide-19{font-size:10px;color:#D7DDDA}
 
-.skyline-migrated-pakistan-guide-20{background:#F8F7F212;border:1px solid #F8F7F226;padding:14px;border-radius:8px}
+.MUF CivilWorks-migrated-pakistan-guide-20{background:#F8F7F212;border:1px solid #F8F7F226;padding:14px;border-radius:8px}
 
-.skyline-migrated-pakistan-guide-21{font:800 clamp(23px,4vw,32px) Manrope;color:#D7DDDA}
+.MUF CivilWorks-migrated-pakistan-guide-21{font:800 clamp(23px,4vw,32px) Manrope;color:#D7DDDA}
 
-.skyline-migrated-pakistan-guide-22{font-size:11px;color:#F8F7F2;font-weight:700}
+.MUF CivilWorks-migrated-pakistan-guide-22{font-size:11px;color:#F8F7F2;font-weight:700}
 
-.skyline-migrated-pakistan-guide-23{font-size:10px;color:#D7DDDA}
+.MUF CivilWorks-migrated-pakistan-guide-23{font-size:10px;color:#D7DDDA}
 
-.skyline-migrated-pakistan-guide-24{display:flex;gap:9px;flex-wrap:wrap;margin-top:16px}
+.MUF CivilWorks-migrated-pakistan-guide-24{display:flex;gap:9px;flex-wrap:wrap;margin-top:16px}
 
-.skyline-migrated-pakistan-guide-25{background:#C5A66A;color:#292D2B;padding:9px 12px;border-radius:5px;font-size:11px;font-weight:800}
+.MUF CivilWorks-migrated-pakistan-guide-25{background:#C5A66A;color:#292D2B;padding:9px 12px;border-radius:5px;font-size:11px;font-weight:800}
 
-.skyline-migrated-pakistan-guide-26{background:#F8F7F218;color:#F8F7F2;border:1px solid #F8F7F255;padding:9px 12px;border-radius:5px;font-size:11px;font-weight:800}
+.MUF CivilWorks-migrated-pakistan-guide-26{background:#F8F7F218;color:#F8F7F2;border:1px solid #F8F7F255;padding:9px 12px;border-radius:5px;font-size:11px;font-weight:800}
 
-.skyline-migrated-pakistan-guide-27{background:#F8F7F218;color:#F8F7F2;border:1px solid #F8F7F255;padding:9px 12px;border-radius:5px;font-size:11px;font-weight:800}
+.MUF CivilWorks-migrated-pakistan-guide-27{background:#F8F7F218;color:#F8F7F2;border:1px solid #F8F7F255;padding:9px 12px;border-radius:5px;font-size:11px;font-weight:800}
 
-.skyline-migrated-pakistan-guide-28{background:#F8F7F218;color:#F8F7F2;border:1px solid #F8F7F255;padding:9px 12px;border-radius:5px;font-size:11px;font-weight:800}
+.MUF CivilWorks-migrated-pakistan-guide-28{background:#F8F7F218;color:#F8F7F2;border:1px solid #F8F7F255;padding:9px 12px;border-radius:5px;font-size:11px;font-weight:800}
 
-.skyline-migrated-pakistan-guide-29{background:#F8F7F2;border:1px solid #D7DDDA;border-radius:8px;padding:15px;margin-top:12px;font-size:12px;color:#075B40}
+.MUF CivilWorks-migrated-pakistan-guide-29{background:#F8F7F2;border:1px solid #D7DDDA;border-radius:8px;padding:15px;margin-top:12px;font-size:12px;color:#075B40}
 
-.skyline-migrated-pakistan-guide-30{color:#292D2B}
+.MUF CivilWorks-migrated-pakistan-guide-30{color:#292D2B}
 
-.skyline-migrated-pakistan-guide-31{font-weight:800;margin:8px 0 6px}
+.MUF CivilWorks-migrated-pakistan-guide-31{font-weight:800;margin:8px 0 6px}
 
-.skyline-migrated-pakistan-guide-32{display:none}
+.MUF CivilWorks-migrated-pakistan-guide-32{display:none}
 
-.skyline-migrated-pakistan-guide-33{display:none}
+.MUF CivilWorks-migrated-pakistan-guide-33{display:none}
 
-.skyline-migrated-pakistan-guide-34{max-width:760px;margin-top:14px}
+.MUF CivilWorks-migrated-pakistan-guide-34{max-width:760px;margin-top:14px}
 
-.skyline-migrated-pakistan-guide-35{font-size:11px;color:#087A55;margin-top:8px}
+.MUF CivilWorks-migrated-pakistan-guide-35{font-size:11px;color:#087A55;margin-top:8px}
 
-.skyline-migrated-pakistan-guide-36{margin-top:38px}
+.MUF CivilWorks-migrated-pakistan-guide-36{margin-top:38px}
 
-.skyline-migrated-pakistan-guide-37{max-width:760px}
+.MUF CivilWorks-migrated-pakistan-guide-37{max-width:760px}
 
-.skyline-migrated-pakistan-guide-38{display:block;font-size:12px;font-weight:700;margin:10px 0}
+.MUF CivilWorks-migrated-pakistan-guide-38{display:block;font-size:12px;font-weight:700;margin:10px 0}
 
-.skyline-migrated-pakistan-guide-39{display:block;width:100%;padding:13px;border:1px solid #D7DDDA;margin-top:6px;font:inherit}
+.MUF CivilWorks-migrated-pakistan-guide-39{display:block;width:100%;padding:13px;border:1px solid #D7DDDA;margin-top:6px;font:inherit}
 
-.skyline-migrated-pakistan-guide-40{display:block;font-size:12px;font-weight:700;margin:10px 0}
+.MUF CivilWorks-migrated-pakistan-guide-40{display:block;font-size:12px;font-weight:700;margin:10px 0}
 
-.skyline-migrated-pakistan-guide-41{display:block;width:100%;padding:13px;border:1px solid #D7DDDA;margin-top:6px;font:inherit}
+.MUF CivilWorks-migrated-pakistan-guide-41{display:block;width:100%;padding:13px;border:1px solid #D7DDDA;margin-top:6px;font:inherit}
 
-.skyline-migrated-pakistan-guide-42{display:block;font-size:12px;font-weight:700;margin:10px 0}
+.MUF CivilWorks-migrated-pakistan-guide-42{display:block;font-size:12px;font-weight:700;margin:10px 0}
 
-.skyline-migrated-pakistan-guide-43{display:block;width:100%;padding:13px;border:1px solid #D7DDDA;margin-top:6px;font:inherit}
+.MUF CivilWorks-migrated-pakistan-guide-43{display:block;width:100%;padding:13px;border:1px solid #D7DDDA;margin-top:6px;font:inherit}
 
-.skyline-migrated-pakistan-guide-44{border:0;cursor:pointer;margin-top:8px}
+.MUF CivilWorks-migrated-pakistan-guide-44{border:0;cursor:pointer;margin-top:8px}
 
-.skyline-migrated-pakistan-guide-45{font-size:11px;color:#087A55}
+.MUF CivilWorks-migrated-pakistan-guide-45{font-size:11px;color:#087A55}
 
-.skyline-migrated-pakistan-guide-46{padding:10px 12px;background:#F8F7F2;border:1px solid #D7DDDA;border-radius:6px;color:#075B40;font-size:12px}
+.MUF CivilWorks-migrated-pakistan-guide-46{padding:10px 12px;background:#F8F7F2;border:1px solid #D7DDDA;border-radius:6px;color:#075B40;font-size:12px}
 
-.skyline-migrated-pakistan-guide-47{background:#F8F7F2;border:1px solid #D7DDDA;border-left:4px solid #C5A66A;border-radius:8px;padding:16px;margin:10px 0;color:#292D2B}
+.MUF CivilWorks-migrated-pakistan-guide-47{background:#F8F7F2;border:1px solid #D7DDDA;border-left:4px solid #C5A66A;border-radius:8px;padding:16px;margin:10px 0;color:#292D2B}
 
-.skyline-migrated-pakistan-guide-48{font-size:17px}
+.MUF CivilWorks-migrated-pakistan-guide-48{font-size:17px}
 
-.skyline-migrated-pakistan-guide-49{margin:5px 0;color:#087A55}
+.MUF CivilWorks-migrated-pakistan-guide-49{margin:5px 0;color:#087A55}
 
-.skyline-migrated-pakistan-guide-50{display:inline-block;background:#F8F7F2;border:1px solid #D7DDDA;padding:5px 8px;border-radius:5px;font-size:11px}
+.MUF CivilWorks-migrated-pakistan-guide-50{display:inline-block;background:#F8F7F2;border:1px solid #D7DDDA;padding:5px 8px;border-radius:5px;font-size:11px}
 
-.skyline-migrated-pakistan-guide-51{margin:5px 0}
+.MUF CivilWorks-migrated-pakistan-guide-51{margin:5px 0}
 
-.skyline-migrated-pakistan-guide-52{font-size:11px;color:#087A55;margin:5px 0}
+.MUF CivilWorks-migrated-pakistan-guide-52{font-size:11px;color:#087A55;margin:5px 0}
 
-.skyline-migrated-pakistan-guide-53{font-size:12px;color:#292D2B;margin:8px 0}
+.MUF CivilWorks-migrated-pakistan-guide-53{font-size:12px;color:#292D2B;margin:8px 0}
 
-.skyline-migrated-pakistan-guide-54{display:inline-block;background:#292D2B;color:#F8F7F2;padding:9px 12px;border-radius:4px;font-weight:700}
+.MUF CivilWorks-migrated-pakistan-guide-54{display:inline-block;background:#292D2B;color:#F8F7F2;padding:9px 12px;border-radius:4px;font-weight:700}
 
-.skyline-migrated-pakistan-guide-55{background:#F8F7F2;border:1px solid #D7DDDA;border-radius:8px;padding:14px;margin:10px 0;color:#292D2B}
+.MUF CivilWorks-migrated-pakistan-guide-55{background:#F8F7F2;border:1px solid #D7DDDA;border-radius:8px;padding:14px;margin:10px 0;color:#292D2B}
 
-.skyline-migrated-pakistan-guide-56{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.MUF CivilWorks-migrated-pakistan-guide-56{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
 
-.skyline-migrated-pakistan-guide-57{padding:9px 11px;background:#292D2B;color:#F8F7F2;border-radius:5px;font-weight:700;font-size:12px}
+.MUF CivilWorks-migrated-pakistan-guide-57{padding:9px 11px;background:#292D2B;color:#F8F7F2;border-radius:5px;font-weight:700;font-size:12px}
 
-.skyline-migrated-pakistan-guide-58{padding:15px;background:#F8F7F2;border:1px solid #D7DDDA;border-radius:8px;margin:10px 0;color:#292D2B}
+.MUF CivilWorks-migrated-pakistan-guide-58{padding:15px;background:#F8F7F2;border:1px solid #D7DDDA;border-radius:8px;margin:10px 0;color:#292D2B}
 
-.skyline-migrated-pakistan-guide-59{margin:6px 0 12px;color:#087A55}
+.MUF CivilWorks-migrated-pakistan-guide-59{margin:6px 0 12px;color:#087A55}
 
-.skyline-migrated-pakistan-guide-60{display:flex;gap:8px;flex-wrap:wrap}
+.MUF CivilWorks-migrated-pakistan-guide-60{display:flex;gap:8px;flex-wrap:wrap}
 
-.skyline-migrated-pakistan-guide-61{padding:9px 11px;background:#292D2B;color:#F8F7F2;border-radius:5px;font-weight:700;font-size:12px}
+.MUF CivilWorks-migrated-pakistan-guide-61{padding:9px 11px;background:#292D2B;color:#F8F7F2;border-radius:5px;font-weight:700;font-size:12px}
 
-.skyline-migrated-public-tools-1{color:var(--gold2)}
+.MUF CivilWorks-migrated-public-tools-1{color:var(--gold2)}
 
-.skyline-migrated-public-tools-2{border-top:4px solid #C5A66A;background:linear-gradient(120deg,#F8F7F2,#F8F7F2)}
+.MUF CivilWorks-migrated-public-tools-2{border-top:4px solid #C5A66A;background:linear-gradient(120deg,#F8F7F2,#F8F7F2)}
 
-.skyline-migrated-public-tools-3{padding-top:0}
+.MUF CivilWorks-migrated-public-tools-3{padding-top:0}
 
-.skyline-migrated-public-tools-4{padding-top:0}
+.MUF CivilWorks-migrated-public-tools-4{padding-top:0}
 
-.skyline-migrated-public-tools-5{margin-top:18px}
+.MUF CivilWorks-migrated-public-tools-5{margin-top:18px}
 
-.skyline-migrated-public-tools-6{padding-top:0}
+.MUF CivilWorks-migrated-public-tools-6{padding-top:0}
 
-.skyline-migrated-public-tools-7{background:#C5A66A}
+.MUF CivilWorks-migrated-public-tools-7{background:#C5A66A}
 
-.skyline-migrated-public-tools-8{color:white}
+.MUF CivilWorks-migrated-public-tools-8{color:white}
 
-.skyline-migrated-public-tools-9{color:#D7DDDA}
+.MUF CivilWorks-migrated-public-tools-9{color:#D7DDDA}
 
-.skyline-migrated-public-tools-10{margin-top:20px}
+.MUF CivilWorks-migrated-public-tools-10{margin-top:20px}
 
-.skyline-migrated-public-tools-11{padding-top:0}
+.MUF CivilWorks-migrated-public-tools-11{padding-top:0}
 
-.skyline-migrated-property-tax-1{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+.MUF CivilWorks-migrated-property-tax-1{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
 
-.skyline-migrated-property-tax-2{color:#D7DDDA}
+.MUF CivilWorks-migrated-property-tax-2{color:#D7DDDA}
 
-.skyline-migrated-property-tax-3{display:flex;gap:14px;flex-wrap:wrap;font-size:12px}
+.MUF CivilWorks-migrated-property-tax-3{display:flex;gap:14px;flex-wrap:wrap;font-size:12px}
 
-.skyline-migrated-property-tax-4{color:#D7DDDA}
+.MUF CivilWorks-migrated-property-tax-4{color:#D7DDDA}
 
-.skyline-migrated-property-tax-5{color:#F8F7F2}
+.MUF CivilWorks-migrated-property-tax-5{color:#F8F7F2}
 
-.skyline-migrated-property-tax-6{color:#F8F7F2}
+.MUF CivilWorks-migrated-property-tax-6{color:#F8F7F2}
 
-.skyline-migrated-government-services-1{margin-top:24px}
+.MUF CivilWorks-migrated-government-services-1{margin-top:24px}
 
-.skyline-migrated-construction-quotation-1{grid-column:1/-1}
+.MUF CivilWorks-migrated-construction-quotation-1{grid-column:1/-1}
 
-.skyline-migrated-twin-cities-material-rates-2026-11-23-1{margin-top:14px;font-size:12px;display:flex;gap:18px;flex-wrap:wrap}
+.MUF CivilWorks-migrated-twin-cities-material-rates-2026-11-23-1{margin-top:14px;font-size:12px;display:flex;gap:18px;flex-wrap:wrap}
 
-.skyline-migrated-twin-cities-material-rates-2026-11-23-2{color:#F8F7F2}
+.MUF CivilWorks-migrated-twin-cities-material-rates-2026-11-23-2{color:#F8F7F2}
 
-.skyline-migrated-twin-cities-material-rates-2026-11-23-3{color:#F8F7F2}
+.MUF CivilWorks-migrated-twin-cities-material-rates-2026-11-23-3{color:#F8F7F2}
 
-.skyline-migrated-twin-cities-material-rates-2026-11-23-4{color:#F8F7F2}
+.MUF CivilWorks-migrated-twin-cities-material-rates-2026-11-23-4{color:#F8F7F2}
 
-.skyline-migrated-twin-cities-material-rates-2026-11-24-1{margin-top:14px;font-size:12px;display:flex;gap:18px;flex-wrap:wrap}
+.MUF CivilWorks-migrated-twin-cities-material-rates-2026-11-24-1{margin-top:14px;font-size:12px;display:flex;gap:18px;flex-wrap:wrap}
 
-.skyline-migrated-twin-cities-material-rates-2026-11-24-2{color:#F8F7F2}
+.MUF CivilWorks-migrated-twin-cities-material-rates-2026-11-24-2{color:#F8F7F2}
 
-.skyline-migrated-twin-cities-material-rates-2026-11-24-3{color:#F8F7F2}
+.MUF CivilWorks-migrated-twin-cities-material-rates-2026-11-24-3{color:#F8F7F2}
 
-.skyline-migrated-twin-cities-material-rates-2026-11-24-4{color:#F8F7F2}
+.MUF CivilWorks-migrated-twin-cities-material-rates-2026-11-24-4{color:#F8F7F2}
 
-.skyline-migrated-skyline-premium-website-1{font-size:11px}
+.MUF CivilWorks-migrated-MUF CivilWorks-premium-website-1{font-size:11px}
