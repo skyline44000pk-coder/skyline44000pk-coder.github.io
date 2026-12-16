@@ -1,0 +1,46 @@
+/* MUF CivilWorks — unified orange-led theme, 16 Dec 2026 */
+:root{
+ --muf-orange:#F47721;--muf-orange-deep:#D95D12;--muf-orange-light:#FF9A55;
+ --muf-charcoal:#242424;--muf-white:#FFFDF9;--muf-border:#E8D6C9;
+ --muf-ink:#292929;--muf-muted:#625D58;
+ --navy:#242424;--navy2:#242424;--gold:#F47721;--gold2:#FF9A55;
+ --ink:#292929;--muted:#625D58;--paper:#FFFDF9;--white:#FFFDF9;--line:#E8D6C9;
+ color-scheme:light;
+}
+html{scroll-behavior:smooth}
+html body{background:#FFFDF9!important;color:#292929!important}
+body,main{color:#292929}
+body :is(h1,h2,h3,h4,h5,h6){color:#242424!important;-webkit-text-fill-color:#242424!important}
+body :is(p,li,label,small,figcaption,summary,.muted,.hint){color:#4D4945}
+body a:not(.btn):not(.button):not(.cta):not(.navcta):not(.nav-cta){color:#D95D12}
+body :is(header,.top,.topbar,.top-bar,.navbar,.nav-wrap,.site-header){background:#242424!important;color:#FFFDF9!important;border-color:#F47721!important}
+body :is(header,.top,.topbar,.top-bar,.navbar,.nav-wrap,.site-header) :is(a,span,strong,small){color:#FFFDF9}
+body :is(header,.top,.topbar,.top-bar,.navbar,.nav-wrap,.site-header) a:hover{color:#FF9A55!important}
+body :is(.hero,.page-hero,.banner,.title-band,.hero-section){background:linear-gradient(125deg,#242424 0%,#35302C 72%,#4A3022 100%)!important;border-color:#F47721!important;color:#FFFDF9!important}
+body :is(.hero,.page-hero,.banner,.title-band,.hero-section) :is(h1,h2,h3,p,span,small,.eyebrow,.kicker){color:#FFFDF9!important;-webkit-text-fill-color:#FFFDF9!important}
+body :is(.hero,.page-hero,.banner,.title-band,.hero-section) :is(.eyebrow,.kicker,.tag){color:#FF9A55!important;-webkit-text-fill-color:#FF9A55!important}
+body :is(button,.btn,.button,.cta,.navcta,.nav-cta,.submit,.primary,.btn-primary){background:#F47721!important;border:1px solid #F47721!important;color:#FFFDF9!important;-webkit-text-fill-color:#FFFDF9!important;box-shadow:0 5px 14px rgba(217,93,18,.14)}
+body :is(button,.btn,.button,.cta,.navcta,.nav-cta,.submit,.primary,.btn-primary):hover{background:#D95D12!important;border-color:#D95D12!important;color:#FFFDF9!important}
+body :is(.btn.outline,.outline,.secondary,.btn-secondary){background:#FFFDF9!important;border:1px solid #F47721!important;color:#D95D12!important;-webkit-text-fill-color:#D95D12!important}
+body :is(.card,.service,.hub-card,.material,.panel,.tool-card,.property-card,.listing-card,.listing,.calc-card,.formbox,.notice,.step,.faq details,.result,.totals,.listing-demo,.demo-note,.quick,.toc){background:#FFFDF9!important;color:#292929!important;border-color:#E8D6C9!important}
+body :is(.card,.service,.hub-card,.material,.panel,.tool-card,.property-card,.listing-card,.listing,.calc-card,.formbox,.notice,.step,.faq details,.result,.totals) :is(h2,h3,h4,strong,b){color:#242424!important;-webkit-text-fill-color:#242424!important}
+body :is(.card,.service,.hub-card,.material,.panel,.tool-card,.property-card,.listing-card,.listing,.calc-card,.formbox,.notice,.step,.faq details,.result,.totals) :is(p,li,small,label){color:#4D4945!important;-webkit-text-fill-color:#4D4945!important}
+body :is(input,select,textarea){background:#FFFDF9!important;color:#292929!important;-webkit-text-fill-color:#292929!important;border:1px solid #E8D6C9!important}
+body :is(input,select,textarea):focus{outline:2px solid #F47721!important;outline-offset:1px}
+body :is(table th,thead th){background:#242424!important;color:#FFFDF9!important;border-color:#F47721!important}
+body :is(table td,table tr){border-color:#E8D6C9!important}
+body :is(.tabs .active,.tab.active,.purpose-tab.active,[aria-pressed="true"]){background:#F47721!important;color:#FFFDF9!important;border-color:#F47721!important}
+body :is(.section-nav,.quick,.toc){border-color:#E8D6C9!important}
+body :is(.section-nav a,.quick a,.toc a){color:#D95D12!important;border-color:#E8D6C9!important}
+body :is(.section-nav a:hover,.quick a:hover,.toc a:hover){background:#F47721!important;color:#FFFDF9!important}
+body :is(footer,.footer,.site-footer){background:#242424!important;color:#FFFDF9!important;border-top:3px solid #F47721!important}
+body :is(footer,.footer,.site-footer) :is(p,span,strong,small,a){color:#FFFDF9!important}
+body :is(footer,.footer,.site-footer) a:hover{color:#FF9A55!important}
+body :is(.silent-guide,.tutorial,.feature-dock,.dept-visual,.skyline-silent-guide,.skyline-tutorial,.skyline-feature-dock){background:#242424!important;border-color:#F47721!important;color:#FFFDF9!important}
+body :is(.silent-guide,.tutorial,.feature-dock,.dept-visual,.skyline-silent-guide,.skyline-tutorial,.skyline-feature-dock) :is(h2,h3,p,span,b,small,a){color:#FFFDF9!important}
+body :is(.silent-guide,.tutorial,.feature-dock,.skyline-silent-guide,.skyline-tutorial,.skyline-feature-dock) :is(.st-kicker,.ssg-kicker,.eyebrow){color:#FF9A55!important}
+body :is(.ssg-number,.ssg-progress span,.st-btn,.ssg-controls button.primary,.feature-dock a.sfd-primary){background:#F47721!important;color:#FFFDF9!important;border-color:#F47721!important}
+body :is(.badge,.chip,.tag,.eyebrow){border-color:#F47721}
+body :is(.badge,.chip,.tag){background:#FFF0E5!important;color:#B84B0B!important}
+body hr{border-color:#E8D6C9}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
