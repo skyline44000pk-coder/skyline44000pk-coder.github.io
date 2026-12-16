@@ -1,5 +1,5 @@
-/* SKYLINE HOMEPAGE — premium editorial layout and interactive construction showcase.
-   Companion to skyline-pearl-emerald.css; uses the approved Pearl White & Emerald palette. */
+/* MUF CivilWorks HOMEPAGE — premium editorial layout and interactive construction showcase.
+   Companion to MUF CivilWorks-pearl-emerald.css; uses the approved Pearl White & Emerald palette. */
 :root{--sx-pearl:#F8F7F2;--sx-green:#087A55;--sx-green-dark:#075B40;--sx-gold:#C5A66A;--sx-silver:#D7DDDA;--sx-ink:#292D2B;--sx-muted:#087A55}
 .sk-home-hero{min-height:unset!important;display:block!important;position:relative;overflow:hidden;padding:0!important;background:linear-gradient(115deg,#F8F7F2 0%,#F8F7F2 58%,#F8F7F2 100%)!important}
 .sk-home-hero:before{width:520px!important;height:520px!important;right:-170px!important;top:-190px!important;border-color:rgba(197,166,106,.26)!important;box-shadow:0 0 0 42px rgba(197,166,106,.035),0 0 0 84px rgba(197,166,106,.025)!important}
@@ -51,7 +51,7 @@
 .sx-machine-copy p,.sx-portal p{font-size:13px;line-height:1.7;color:rgba(255,255,255,.78);max-width:300px}
 .sx-link{margin-top:15px;color:#D7DDDA!important;font-size:10px;font-weight:800;letter-spacing:.13em;border-bottom:1px solid rgba(241,222,181,.5);padding-bottom:7px}
 .sx-crane-scene{position:relative;min-height:390px;overflow:hidden;background:linear-gradient(160deg,#F8F7F2 0%,#D7DDDA 48%,#C5A66A 100%)}
-.sx-skyline-grid{position:absolute;inset:0;background-image:linear-gradient(rgba(8,122,85,.12) 1px,transparent 1px),linear-gradient(90deg,rgba(8,122,85,.12) 1px,transparent 1px);background-size:34px 34px;opacity:.5}
+.sx-MUF CivilWorks-grid{position:absolute;inset:0;background-image:linear-gradient(rgba(8,122,85,.12) 1px,transparent 1px),linear-gradient(90deg,rgba(8,122,85,.12) 1px,transparent 1px);background-size:34px 34px;opacity:.5}
 .sx-crane-mast{position:absolute;left:51%;bottom:0;width:13px;height:84%;background:linear-gradient(90deg,#C5A66A,#D7DDDA 48%,#C5A66A);box-shadow:0 0 0 1px rgba(75,70,49,.2)}
 .sx-crane-mast:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(135deg,transparent 0 17px,rgba(80,69,46,.55) 18px 20px,transparent 21px 35px)}
 .sx-crane-boom{position:absolute;left:18%;top:18%;width:69%;height:9px;background:linear-gradient(#D7DDDA,#C5A66A);transform:rotate(-1deg);transform-origin:left center;box-shadow:0 5px 12px rgba(38,57,44,.14)}
@@ -131,8 +131,8 @@
 .sk-service-icon svg{width:32px;height:32px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
 .sk-service-card .num{font-size:9px;letter-spacing:.15em;font-weight:800}.sk-service-card h3{font:700 18px "Manrope";margin:10px 0;color:var(--sx-ink)}
 .sk-service-card p{font-size:12px;line-height:1.7;flex:1}.sk-service-card>a{font-size:11px;font-weight:800;color:var(--sx-green)}
-.skyline-guide-cta{display:flex;align-items:center;justify-content:space-between;gap:25px;margin:40px auto;padding:30px;background:var(--sx-green-dark);color:#F8F7F2;border-left:4px solid var(--sx-gold)}
-.skyline-guide-cta h2,.skyline-guide-cta p{color:#F8F7F2}.skyline-guide-cta p{opacity:.82;font-size:13px;line-height:1.7}.skyline-guide-cta a{padding:13px 18px;background:var(--sx-gold);color:#292D2B;font-size:10px;font-weight:800;white-space:nowrap}
+.MUF CivilWorks-guide-cta{display:flex;align-items:center;justify-content:space-between;gap:25px;margin:40px auto;padding:30px;background:var(--sx-green-dark);color:#F8F7F2;border-left:4px solid var(--sx-gold)}
+.MUF CivilWorks-guide-cta h2,.MUF CivilWorks-guide-cta p{color:#F8F7F2}.MUF CivilWorks-guide-cta p{opacity:.82;font-size:13px;line-height:1.7}.MUF CivilWorks-guide-cta a{padding:13px 18px;background:var(--sx-gold);color:#292D2B;font-size:10px;font-weight:800;white-space:nowrap}
 /* Responsive */
 @media(max-width:900px){
  .sk-hero-grid{grid-template-columns:1fr!important;gap:26px;padding:58px 0 54px}
@@ -180,6 +180,6 @@
  .feature-hub,.sk-services{padding:58px 0}
  .feature-hub-grid .hub-photo{height:180px}
  .sk-service-card{min-height:0}
- .skyline-guide-cta{align-items:flex-start;flex-direction:column;margin:24px 14px;padding:22px}
- .skyline-guide-cta a{white-space:normal}
+ .MUF CivilWorks-guide-cta{align-items:flex-start;flex-direction:column;margin:24px 14px;padding:22px}
+ .MUF CivilWorks-guide-cta a{white-space:normal}
 }
